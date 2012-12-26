@@ -1,0 +1,89 @@
+## Adding your configuration to this list
+
+```bash
+# clone the wiki
+$ git clone git@github.com:gvalkov/conky.wiki.git
+$ cd conky.wiki/configs
+
+# add your conkyrc, a screenshot and any other scripts that might be
+# needed. Make sure that your screenshots is called screenshot.png and
+# that you put all files in a sub-directory.
+
+# create a thumbnail
+$ make $username/screenshot-thumb.png
+
+# add your config to ../User-Configs.md. Example
+# [![screenshot](configs/$username/screenshot-thumb.png)](configs/$username/screenshot.png)
+# * [conkyrc](configs/$username/script.lua)
+# * [script.lua](configs/$username/script.lua)
+
+# commit and push
+$ git add $username ../User-Configs.md
+$ git commit -m 'conky is awesome because of people like me' 
+$ git push origin HEAD
+```
+
+
+## Contributred configs
+
+### brenden
+[![screenshot](configs/brenden/screenshot-thumb.png)](configs/brenden/screenshot.png)
+* [conkyrc](configs/brenden/conkyrc)
+
+### ke49
+[![screenshot](configs/ke49/screenshot-thumb.png)](configs/ke49/screenshot.png)
+* [conkyrc](configs/ke49/conkyrc)
+
+
+### unnamed01
+[![screenshot](configs/unnamed01/screenshot-thumb.png)](configs/unnamed01/screenshot.png)
+* [conkyrc](configs/unnamed01/conkyrc)
+* [metar.py](configs/unnamed01/metar.py)
+* [gmail.pl](configs/unnamed01/gmail.pl)
+* [fah_status.sh](configs/unnamed01/fah_status.sh)
+
+### gon
+[![screenshot](configs/gon/screenshot-thumb.png)](configs/gon/screenshot.png)
+* [xmms.sh](configs/gon/xmms.sh)
+* [conkyrc](configs/gon/conkyrc)
+
+### ze
+[![screenshot](configs/ze/screenshot-thumb.png)](configs/ze/screenshot.png)
+* [conkyrc](configs/ze/conkyrc)
+* [lastsync.pl](configs/ze/lastsync.pl)
+* [fahprogress.pl](configs/ze/fahprogress.pl)
+
+### drphibes
+[![screenshot](configs/drphibes/screenshot-thumb.png)](configs/drphibes/screenshot.png)
+* [conkyrc](configs/drphibes/conkyrc)
+* [imap_status.sh](configs/drphibes/imap_status.sh)
+
+### jc
+[![screenshot](configs/jc/screenshot-thumb.png)](configs/jc/screenshot.png)
+* [conkryrc](configs/jc/conkryrc)
+
+### vert
+[![screenshot](configs/vert/screenshot-thumb.png)](configs/vert/screenshot.png)
+* [conkyrc](configs/vert/conkyrc)
+
+### hellfire
+[![screenshot](configs/hellfire/screenshot-thumb.png)](configs/hellfire/screenshot.png)
+* [emerge-progress.sh](configs/hellfire/emerge-progress.sh)
+* [weather.tar.gz](configs/hellfire/weather.tar.gz)
+* [conkyrc](configs/hellfire/conkyrc)
+* [conky-rss.sh](configs/hellfire/conky-rss.sh)
+* [lastsync.pl](configs/hellfire/lastsync.pl)
+* [emerge-current.sh](configs/hellfire/emerge-current.sh)
+* [emerge-status.sh](configs/hellfire/emerge-status.sh)
+
+### i8k
+[![screenshot](configs/i8k/screenshot-thumb.png)](configs/i8k/screenshot.png)
+* [conkyrc](configs/i8k/conkyrc)
+
+### citi
+[![screenshot](configs/citi/screenshot-thumb.png)](configs/citi/screenshot.png)
+* [conkyrc](configs/citi/conkyrc)
+
+
+### dlab
+[![screenshot](configs/dlab/screenshot-thumb.png)](configs/dlab/screenshot.png)

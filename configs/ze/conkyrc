@@ -1,0 +1,30 @@
+background		no
+use_xft			yes
+xftfont			Courier:size=12
+double_buffer		yes
+update_interval		2
+alignment		top_left
+gap_x			10
+gap_y			10
+no_buffers		yes
+minimum_size 		365x500
+pad_percents		3
+
+TEXT
+${color #FF0000}$nodename - $sysname $kernel
+${color #0000FF}Uptime: $uptime
+RAM: $memperc% ${membar 8}
+Swap:$swapperc% ${swapbar 8}
+CPU: $cpu% ${cpubar 8}
+CPU Temp: ${acpitemp}C
+${color #FFFF00}/       ${fs_used /}/${fs_size /}${alignr}${fs_used_perc /}%
+${fs_bar 8 /}
+/home   ${fs_used /home}/${fs_size /home}${alignr}${fs_used_perc /home}%
+${fs_bar 8 /home}
+${color #00FF00}Down: ${downspeedf eth0}k/s ${alignr}${totaldown eth0} total
+${downspeedgraph eth0}
+${color #00FF00}Up: ${upspeedf eth0}k/s ${alignr}${totalup eth0} total
+${upspeedgraph eth0}
+${color #33FFFF}F@H: ${execi 60 /usr/local/bin/fahprogress.pl}% ${execi 300 grep "Download time:" /opt/foldingathome/client1/unitinfo.txt | cut -c16-}
+${execibar 60 /usr/local/bin/fahprogress.pl}
+Last sync: ${execi 300 /usr/local/bin/lastsync.pl}

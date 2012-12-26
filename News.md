@@ -1,0 +1,22 @@
+* I'm thinking of [asking a stand][fosdem1] for conky on
+  [FOSDEM][fosdem2], if you are coming and want to help us man the
+  stand, contact me (garo in the #conky irc-channel). I'll ask for a
+  stand if there are enough volunteers. (Even if you don't want to
+  volunteer, you're still welcome to visit ofcourse)
+
+* A change of conkyrc syntax in master branch of git:
+  [conky2rc format](Conky2rc_format)
+
+* You can always read about the newest patches in the [Changelog](Changelog)
+
+* Linux Magazine published [a 2-page article about Conky][linuxmag]
+  (PDF) where it's called *"one of the best maintained, and definitely
+  one of the most useful, programs in the world of open source"*.
+
+* **New:** [What's new in Conky 1.8.0](Conky1.8.0)
+
+* Previous: [What's new in Conky 1.7.2](Conky1.7.2)
+
+[fosdem1]:  http://www.fosdem.org/2011/call_for_stands
+[fosdem2]:  http://www.fosdem.org
+[linuxmag]: http://www.linux-magazine.com/w3/issue/100/086-087_conky.pdf
