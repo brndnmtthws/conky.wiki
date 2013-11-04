@@ -1,5 +1,3 @@
-# Home
-
 Welcome to **Conky** - a free, light-weight system monitor for X, that
 displays any kind of information on your desktop.
 
