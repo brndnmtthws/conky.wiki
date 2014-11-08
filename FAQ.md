@@ -160,7 +160,7 @@ should not be hard to add NetBSD support, all you need is just
 uncomment appropriate lines in `configure.ac` and `Makefile.am` and
 then add empty stubs for missing functions to
 `src/{net,open}bsd.c`. If you're really willing to make Conky work,
-please mail to [novel!FreeBSD.org](mailto:novel!FreeBSD.org).
+please mail to [novel@FreeBSD.org](mailto:novel@FreeBSD.org).
 
 
 ## My question wasn't answered here.  Where can I get help?
