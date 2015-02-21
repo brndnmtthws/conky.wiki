@@ -1,4 +1,3 @@
-* [Home](wiki/)
 * About
   * [News](wiki/News)
   * [What is Conky?](wiki/What-Is-Conky%3F)
