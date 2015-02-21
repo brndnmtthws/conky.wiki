@@ -24,6 +24,10 @@ displays any kind of information on your desktop.
 ### Tutorial
   * HOW TO: using lua scripts in conky
     * [Part 1: How does a lua script work](wiki/Using-Lua-scripts-in-conky:-How-does-a-lua-script-work)
+    * [Part 2: Displaying stuff in conky](wiki/Using-Lua-scripts-in-conky:-Displaying-stuff-in-conky)
+    * [Part 3: Drawing lines](wiki/Using-Lua-scripts-in-conky:-Drawing-lines)
+    * [Part 4: Drawing rectangles, cirlces and arcs](wiki/Using-Lua-scripts-in-conky:-Drawing-rectangles,-cirlces-and-arcs)
+    * [Part 5: Using Lua scripts in conky: Making a bar meter and a circle meter](wiki/Using-Lua-scripts-in-conky:-Making-a-bar-meter-and-a-circle-meter)
 
 ### Configs
   * [Default Config](wiki/Default-Config) - Default config that ships with **Conky**
