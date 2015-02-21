@@ -17,7 +17,7 @@
   * [Lua API](wiki/Lua-API)
 * Tutorial
   * HOW TO: using lua scripts in conky
-    * [Part 1: How does a lua script work](Using-Lua-scripts-in-conky---How-does-a-lua-script-work)
+    * [Part 1: How does a lua script work](wiki/Using-Lua-scripts-in-conky:-How-does-a-lua-script-work)
 * Configs
   * [Default Config](wiki/Default-Config)
   * [User Configs](wiki/User-Configs)
