@@ -22,8 +22,8 @@ displays any kind of information on your desktop.
   * [Lua API](wiki/Lua-API)
 
 ### Tutorial
-  * HOW TO : using lua scripts in conky
-    * [Part 1: how does a lua script work](HOW-TO-:-using-lua-scripts-in-conky-(Part-1))
+  * HOW TO: using lua scripts in conky
+    * [Part 1: How does a lua script work](Using-Lua-scripts-in-conky---How-does-a-lua-script-work)
 
 ### Configs
   * [Default Config](wiki/Default-Config) - Default config that ships with **Conky**
