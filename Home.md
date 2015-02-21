@@ -21,6 +21,10 @@ displays any kind of information on your desktop.
   * [1.x Settings](wiki/Settings-1.x)
   * [Lua API](wiki/Lua-API)
 
+### Tutorial
+  * HOW TO : using lua scripts in conky
+    * [Part 1: how does a lua script work](HOW-TO-:-using-lua-scripts-in-conky-(Part-1))
+
 ### Configs
   * [Default Config](wiki/Default-Config) - Default config that ships with **Conky**
   * [User Configs](wiki/User-Configs) - User-submitted configs
