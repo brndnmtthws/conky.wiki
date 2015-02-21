@@ -2,7 +2,7 @@
 ---
 # How does a lua script work
 
-This wiki page is a references: [part 1 - how does a lua script work](http://crunchbang.org/forums/viewtopic.php?id=17246)
+This wiki page references: [part 1 - how does a lua script work](http://crunchbang.org/forums/viewtopic.php?id=17246)
 
 In conky there are several lua related settings and objects
 primarily for using lua script there are 2 settings:
