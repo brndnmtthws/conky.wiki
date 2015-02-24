@@ -1,4 +1,4 @@
-#=====================================================================================
+`#=====================================================================================
 #                               aurora
 # Date    : 23/02/2015
 # Author  : Erik Dubois at http://www.erikdubois.be
@@ -146,5 +146,14 @@ ${offset 50}${font Ubuntu:size=12,weight:normal}${color2}${top name 5}${alignr}$
 ${offset 50}${font Ubuntu:size=12,weight:normal}${color2}${top name 6}${alignr}${top cpu 6}%
 
 
+
+
+
+
+
+
+
+
+
 ${font Ubuntu:size=12,weight:bold}${color5}CPU Usage over Time
-${color}${cpugraph 40,300 77B753 EF5A29 -t}
+${color}${cpugraph 40,300 77B753 EF5A29 -t}`
