@@ -1,5 +1,7 @@
 ## Compiling from source
 
+### Conky 1.x
+
 If you want to compile Conky yourself, make sure you have gcc, glibc,
 gettext, autoconf, automake and the libraries for the features you
 want and run:
@@ -19,9 +21,14 @@ you want it on a more 'sane' place, run the following as root:
 $ make install
 ```
 
+### Conky 2.x
+
 Conky 2 will use cmake instead of autotools which means you won't need
-autoconf and automake anymore but you'll need cmake. Building conky
-will work like this:
+autoconf and automake anymore but you'll need cmake.
+
+You will need the tolua library ([Ref.](https://github.com/antonio-malcolm/conky-configs/wiki/How-To-Compile-Conky-And-Its-Lua-Bindings-From-Source)), which can be installed for Linux with `apt-get install libtolua-dev libtolua++5.1-dev`.
+
+Then, building conky will work like this:
 
 ```bash
 $ mkdir build
@@ -29,7 +36,7 @@ $ cd build
 $ ccmake ..
 # this will launch a curses-based UI where you can configure
 # everything, when you are ready you can build as usual:
-$ make
+$ make  # This will compile conky in the `src` subdirectory
 $ make install
 ```
 
