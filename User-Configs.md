@@ -24,7 +24,7 @@ $ git push origin HEAD
 ```
 
 
-## Contributred configs
+## Contributed configs
 
 ### brenden
 [![screenshot](configs/brenden/screenshot-thumb.png)](configs/brenden/screenshot.png)
