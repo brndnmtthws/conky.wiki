@@ -122,3 +122,13 @@ For Foresight Linux or any other rPath-based distro:
 ```bash
 $ sudo conary update conky
 ```
+
+### [NixOS](https://nixos.org)
+
+Same as installing anything else on NixOS:
+
+```bash
+$ nix-env -i conky
+```
+
+At the time of writing (`Fri Apr 15 12:42:19 PDT 2016`) it looks like only `conky-1.10.1` is available. Once somebody updates it to version 2, if you don't see the update you can try to update your packages on Nix with `nix-channel --update`.
