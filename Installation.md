@@ -26,7 +26,7 @@ $ make install
 Conky 2 will use cmake instead of autotools which means you won't need
 autoconf and automake anymore but you'll need cmake.
 
-You will need the tolua library ([Ref.](https://github.com/antonio-malcolm/conky-configs/wiki/How-To-Compile-Conky-And-Its-Lua-Bindings-From-Source)), which can be installed for Linux with `apt-get install libtolua-dev libtolua++5.1-dev`.
+You will need the tolua library ([Ref.](https://github.com/antonio-malcolm/conky-configs/wiki/How-To-Compile-Conky-And-Its-Lua-Bindings-From-Source)), which can be installed for Linux with `apt-get install libtolua-dev libtolua++5.1-dev`. You also need the following development packages if you keep the default cmake configuration: `apt-get install libx11-dev libxft-dev libxdamage-dev libncurses5-dev libxinerama-dev`.
 
 Then, building conky will work like this:
 
