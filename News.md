@@ -13,9 +13,8 @@
   (PDF) where it's called *"one of the best maintained, and definitely
   one of the most useful, programs in the world of open source"*.
 
-* **New:** [What's new in Conky 1.8.0](Conky1.8.0)
+* **Releases:** [Here is an overview of all current and previous releases.](https://github.com/brndnmtthws/conky/releases)
 
-* Previous: [What's new in Conky 1.7.2](Conky1.7.2)
 
 [fosdem1]:  http://www.fosdem.org/2011/call_for_stands
 [fosdem2]:  http://www.fosdem.org
