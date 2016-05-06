@@ -1,7 +1,4 @@
-This is a list of all configuration settings that are available in the most recent git 
-version of conky. Configuration settings should be placed like this in the
-config file:
-
+Settings are used to make configure conky, settings may only be used in the configuration section of your configuration file. Depending on your used build flags not all options listed below are available. Use conky -v to see the enabled options for your conky installation. If you want to alter your options you have to recompile conky. When you installed conky as a package you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
 
 ## 1.9 and earlier versions
 
@@ -31,7 +28,7 @@ The new syntax is in lua so if you know lua you can also write your
 configfile in other ways, if you don't know lua follow the rules
 below:
 
- * Start the settings with `conky.config = {` and end them with `}`.
+ * Start the settings with `conky.config = {` and end them with `};`.
 
  * A setting begins with its name, is followed by a `=` and ends with
    the arguments(s) between `'` or `"`.
@@ -39,18 +36,23 @@ below:
  * Settings without arguments can have `"yes"` or `"no"` as
    arguments or you can use true or false without `'` or `"`.
 
- * Settings should be seperated by a `,`.
+ * Settings should be separated by a `,`.
 
  * You should not use quotes when the argument is a number or a
    boolean. 
 
 Example:
-
-    conky.config={ update_interval=10, out_to_console=true, out_to_stderr="no"}
+```
+conky.config={
+update_interval=10,
+out_to_console=true,
+out_to_stderr="no"
+};
+```
 
 ***
 
-Use the man page, `man conky`, to list al the available options for your conky version. Alternatively you can also use the .html documentation pages. 
+Use the man page, `man conky`, to list al the available options. Alternatively you can also use the .html documentation pages. 
 
 <html>
 <head>
