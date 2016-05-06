@@ -12,3 +12,20 @@ If your code is ready and tested on your system you are ready to make a pull req
    * [/extras/vim/](https://github.com/brndnmtthws/conky/tree/master/extras/vim/syntax)
  * If you have introduced or altered settings and/or variables make sure to update the documentation! A small example in the documentation is also encouraged.
   * [/doc/](https://github.com/brndnmtthws/conky/tree/master/doc)
+ * When you add a build flag make sure to update the ['static void print_version(void)'](https://github.com/brndnmtthws/conky/blob/master/src/conky.cc) function with your new flag.
+ * When you add a new console command make sure to update the [`static void print_help(const char *prog_name)`](https://github.com/brndnmtthws/conky/blob/master/src/conky.cc) function with your new command. (and the documentation [/doc/](https://github.com/brndnmtthws/conky/tree/master/doc))
+
+# Reporting a bug
+If you report a bug please provide all related information about your system, conky installation and config file. When you provide a config file please try to make a minimal example. The following config is a good starting point for testing a single variable. Use `conky -c /PATH/TO/CONFIG`.
+
+```
+conky.config = {
+    out_to_x = false,
+    out_to_console = true,
+};
+
+
+conky.text = [[
+
+]];
+```
