@@ -1,10 +1,9 @@
-This is a list of all configuration settings that are available in the
-most recent git version of conky, this list is automatically updated
-daily. Configuration settings should be placed like this in the
+This is a list of all configuration settings that are available in the most recent git 
+version of conky (1.10). Configuration settings should be placed like this in the
 config file:
 
 
-## Old syntax
+## 1.9 and earlier versions
 
  * The configuration settings should be at the start of the
    configfile.
@@ -26,7 +25,7 @@ Example:
     TEXT
 
 
-## New syntax (Conky 2.0 and higher)
+## 1.10 and later versions
 
 The new syntax is in lua so if you know lua you can also write your
 configfile in other ways, if you don't know lua follow the rules
@@ -49,5 +48,3 @@ Example:
 
     conky.config={ update_interval=10, out_to_console=true, out_to_stderr="no"}
 
-
-# TODO: Add setting listing
