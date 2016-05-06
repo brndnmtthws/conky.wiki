@@ -1,8 +1,8 @@
 # Command Line Options
 
-This is a list of all options on the command line that are available
-in the most recent git version (1.10) of conky, this list is automatically
-updated daily:
+This is a list of all options on the command line that are available for the current release.
+
+Example: `conky -p 5 -c /PATH/TO/CONFIG` will wait 5 seconds and launch the conky config of the specified path.
 
        -v, --version             version
        -q, --quiet               quiet mode
@@ -25,4 +25,4 @@ updated daily:
        -i COUNT                  number of times to update Conky (and quit)
        -p, --pause=SECS          pause for SECS seconds at startup before doing anything
 
-Last updated: 05/05/2016
+Last updated: 06/05/2016 (1.10.2)
