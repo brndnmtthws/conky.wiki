@@ -1,6 +1,6 @@
 ## Compiling from source
 
-### Conky 1.x
+### 1.9 and earlier versions
 
 If you want to compile Conky yourself, make sure you have gcc, glibc,
 gettext, autoconf, automake and the libraries for the features you
@@ -21,7 +21,7 @@ you want it on a more 'sane' place, run the following as root:
 $ make install
 ```
 
-### Conky 2.x
+### 1.10 and later versions
 
 Conky 2 will use cmake instead of autotools which means you won't need
 autoconf and automake anymore but you'll need cmake.
