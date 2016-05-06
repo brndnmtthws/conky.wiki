@@ -1,7 +1,7 @@
 # Command Line Options
 
 This is a list of all options on the command line that are available
-in the most recent git version of conky, this list is automatically
+in the most recent git version (1.10) of conky, this list is automatically
 updated daily:
 
        -v, --version             version
@@ -25,4 +25,4 @@ updated daily:
        -i COUNT                  number of times to update Conky (and quit)
        -p, --pause=SECS          pause for SECS seconds at startup before doing anything
 
-TODO: Autogenerate
+Last updated: 05/05/2016
