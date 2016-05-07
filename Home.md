@@ -27,7 +27,7 @@ displays any kind of information on your desktop.
     * [Part 5: Using Lua scripts in conky: Making a bar meter and a circle meter](wiki/Using-Lua-scripts-in-conky:-Making-a-bar-meter-and-a-circle-meter)
 
 * Lua tips and tricks
-   * [Lua tips and tricks](/wiki/Lua-tips-and-tricks)
+   * [Lua tips and tricks](wiki/Lua-tips-and-tricks)
 
 ### Configs
   * [Default Config](wiki/Default-Config) - Default config that ships with **Conky**
