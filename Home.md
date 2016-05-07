@@ -26,6 +26,9 @@ displays any kind of information on your desktop.
     * [Part 4: Drawing rectangles, cirlces and arcs](wiki/Using-Lua-scripts-in-conky:-Drawing-rectangles,-cirlces-and-arcs)
     * [Part 5: Using Lua scripts in conky: Making a bar meter and a circle meter](wiki/Using-Lua-scripts-in-conky:-Making-a-bar-meter-and-a-circle-meter)
 
+* Lua tips and tricks
+   * [Lua tips and tricks](/wiki/Lua-tips-and-tricks)
+
 ### Configs
   * [Default Config](wiki/Default-Config) - Default config that ships with **Conky**
   * [User Configs](wiki/User-Configs) - User-submitted configs
