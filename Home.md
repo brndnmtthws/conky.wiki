@@ -16,7 +16,8 @@ displays any kind of information on your desktop.
   * [Variables](wiki/Configuration-Variables) - **Conky**'s variables which can be used in your configuration file.
   * [Lua](wiki/Lua-API) - **Conky**'s Lua API.
 
-//TODO
+##### Specific usage
+  * [GNU Screen](wiki/GNU Screen) - **Conky** with GNU screen.
 
 ### Tutorial
   * HOW TO: using lua scripts in conky
