@@ -18,13 +18,6 @@ displays any kind of information on your desktop.
 
 //TODO
 
-### Reference
-  * [2.x Objects](wiki/Objects-2.x)
-  * [2.x Settings](wiki/Settings-2.x)
-  * [1.x Objects](wiki/Objects-1.x)
-  * [1.x Settings](wiki/Settings-1.x)
-  * [Lua API](wiki/Lua-API)
-
 ### Tutorial
   * HOW TO: using lua scripts in conky
     * [Part 1: How does a lua script work](wiki/Using-Lua-scripts-in-conky:-How-does-a-lua-script-work)
