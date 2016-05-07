@@ -1,8 +1,8 @@
+This tutorial has been written by mrpeachy and was posed on [Crunchbang](http://crunchbang.org/forums/viewtopic.php?id=17246) all credit goes to him. The tutorial was slightly adapted for conky 1.10 and onwards.
+
 # Using Lua scripts in conky (Part 1)
 ---
-# How does a lua script work
-
-This wiki page references: [part 1 - how does a lua script work](http://crunchbang.org/forums/viewtopic.php?id=17246)
+# How does a lua script work?
 
 In conky there are several lua related settings and objects
 primarily for using lua script there are 2 settings:
@@ -10,11 +10,11 @@ primarily for using lua script there are 2 settings:
     lua_load
     lua_draw_hook
 
-that come before TEXT.
+these come in the `conky.config={ ... }` section.
 
 `lua_load` is where you give conky the location of the script to use
 
-eg. `lua_load /home/username/scripts/script.lua`
+eg. `lua_load  = '/home/username/scripts/script.lua'`
 
 so that one is pretty easy to understand
 the second line `lua_draw_hook` (can be `lua_draw_hook_pre` or `lua_draw_hook_post`)
@@ -122,7 +122,7 @@ now `internet` will have a value of 1 or 0 depending on the outcome of `if_up`
 
 **NOTE** The value of `updates` in the example script is the number of times that conky has updated as set by this line in your conkyrc
 
-    update_interval 1
+    update_interval  = 1,
 
 It was set using `conky_parse` to read the conky object `${updates}`, 
 so if you have your interval set to `1` (i.e. every second), you are going to wait 5 seconds from the time conky starts to the time you see anything from lua if you are using the `if updates>5` line.
