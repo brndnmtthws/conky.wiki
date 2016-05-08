@@ -19,6 +19,9 @@ displays any kind of information on your desktop.
 ##### Specific usage
   * [GNU Screen](wiki/GNU Screen) - **Conky** with GNU screen.
 
+##### Documentation for previous versions
+  * [Configuration settings and variables](wiki/Legacy-Documentation) - **Conky**'s documentation for version 1.9.1 and previous versions.
+
 ### Tutorial
   * HOW TO: using lua scripts in conky
     * [Part 1: How does a lua script work](wiki/Using-Lua-scripts-in-conky:-How-does-a-lua-script-work)
