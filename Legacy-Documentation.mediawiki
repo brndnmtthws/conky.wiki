@@ -1,6 +1,6 @@
 <h1>Configure Conky</h1>
 
-Table of settings and variables to configure Conky with.
+Table of settings and variables to configure Conky with. This only applies for conky version 1.9.1 and previous versions.
 
 <ul>
 <li> <a href="#configsettings">Config settings</a> </li>
