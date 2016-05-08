@@ -1,6 +1,6 @@
 If you want to contribute to the development of conky you are very welcome and you can always look at one of the current issues or features requests [here](https://github.com/brndnmtthws/conky/issues). You are also welcomed to add new features you would like to see in conky.
 
-Not much into programming but still want to help? You can always help expanding this wiki, improve the documentation or make new scripts.
+Not much into programming but still want to help? You can always help expanding this wiki, improve the documentation (adding a small example or add build flag info to the options), make new scripts or make a tutorial. Anything to improve conky is much appreciated!
 
 # Making a pull request
 If your code is ready and tested on your system you are ready to make a pull request!
@@ -10,10 +10,10 @@ If your code is ready and tested on your system you are ready to make a pull req
  * If you have added new variables or setting make sure to update the syntax highlights:
    * [/extras/nano/](https://github.com/brndnmtthws/conky/blob/master/extras/nano/conky.nanorc)
    * [/extras/vim/](https://github.com/brndnmtthws/conky/tree/master/extras/vim/syntax)
- * If you have introduced or altered settings and/or variables make sure to **update the documentation**! A small example in the documentation is also encouraged.
+ * If you have introduced or altered settings and/or variables make sure to **update the documentation**! A small example in the documentation is also encouraged. Do not forget to mention default values or required build flags if this applies to your change.
   * [/doc/](https://github.com/brndnmtthws/conky/tree/master/doc)
  * When you add a build flag make sure to update the ['static void print_version(void)'](https://github.com/brndnmtthws/conky/blob/master/src/conky.cc) function with your new flag.
- * When you add a new console command make sure to update the [`static void print_help(const char *prog_name)`](https://github.com/brndnmtthws/conky/blob/master/src/conky.cc) function with your new command. (and the documentation [/doc/](https://github.com/brndnmtthws/conky/tree/master/doc))
+ * When you add a new console command make sure to update the [`static void print_help(const char *prog_name)`](https://github.com/brndnmtthws/conky/blob/master/src/conky.cc) function with your new command.
 
 # Reporting a bug
 When you expiernce a bug you can make a new issue. If you report a bug please provide all related information about your system, conky installation and config file. Do **NOT forget to close the issue** if the problem was resolved! When you provide a config file please try to make a minimal example. The following config is a good starting point for testing a single variable. Use `conky -c /PATH/TO/CONFIG`.
