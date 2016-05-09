@@ -29,7 +29,16 @@ displays any kind of information on your desktop.
     * [Part 3: Drawing lines](wiki/Using-Lua-scripts-in-conky:-Drawing-lines)
     * [Part 4: Drawing rectangles, cirlces and arcs](wiki/Using-Lua-scripts-in-conky:-Drawing-rectangles,-cirlces-and-arcs)
     * [Part 5: Making a bar meter and a circle meter](wiki/Using-Lua-scripts-in-conky:-Making-a-bar-meter-and-a-circle-meter)
-    * [Part 6: Borders and if statements: Some more drawing calculations and if statements](wiki/Using-Lua-scripts-in conky:-Borders-and-if-statements)
+    * [Part 6: Borders and if statements](wiki/Using-Lua-scripts-in conky:-Borders-and-if-statements)
+    * [Part 7: Alarm colors and complex if statements](wiki/Using-Lua-scripts-in conky:-Alarm-colors-and-complex-if-statements)
+    * [Part 8: Functions](wiki/Using-Lua-scripts-in conky:-Functions)
+    * [Part 9: Function parameters](wiki/Using-Lua-scripts-in conky:-Function-parameters)
+    * [Part 10: Table parameters](wiki/Using-Lua-scripts-in conky:-Table-parameters)
+    * [Part 11: For-loops and CPU chart](wiki/Using-Lua-scripts-in conky:-For-loops-and-cpu-chart)
+    * [Part 12: Clock and circular things](wiki/Using-Lua-scripts-in conky:-Clock-and-circular-things)
+    * [Part 13: Useful functions and code](wiki/Using-Lua-scripts-in conky:-Useful-functions-and-code)
+    * [Part 14: CLI commands, timers and line editing](wiki/Using-Lua-scripts-in conky:-CLI-commands-timers-and-line-editing)
+
 
 * Lua tips and tricks
    * [Lua tips and tricks](wiki/Lua-tips-and-tricks)
