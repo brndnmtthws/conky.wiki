@@ -1,12 +1,11 @@
-# Borders and if statements
+# Using Lua scripts in conky (Part 6)
 
 ---
-
 
 ## Some more drawing calculations and if statements
 
 so we have our bar indicator
-ive moved the value setting and max_value setting up into the settings part of the code
+i have moved the value setting and max_value setting up into the settings part of the code
 and put "`bar_`" in front of each just to keep to my naming convention :)
 ```
 --SETTINGS FOR CPU INDICATOR BAR
@@ -42,12 +41,12 @@ cairo_fill (cr)
 ```
 
 but we want to jazz it up a bit and add a few additional features
- *  we want the ability to draw a border around our indicator
+*  we want the ability to draw a border around our indicator
    * we want the border to be optional
    * we want the ability to set the border color and border line thickness
 * we want the ability to set an "alarm" value for the bar so that:
    * when the value we feed the bar bar reaches or goes past a certain point the bar changes to a different color
-- we want to be able to specify the alarm value and the color the bar changes to
+   * we want to be able to specify the alarm value and the color the bar changes to
 
 ### adding an border
 in our settings section we need some new options
@@ -60,7 +59,7 @@ border_blue=1
 border_alpha=1
 --set border thickness
 border_width=10
-``
+```
 i tend to use number switches for options like this, 1=yes i want it, 0=no i dont but you could just as well use text answers `bar_border="yes" --set "yes" for border or "no" for no border`
 the downside is that "Yes" is not the same as "yes" when we come to use a comparison later on
 
@@ -144,4 +143,4 @@ other options for comparisons are:
  * <= less than or equal to
  * ~= not equal to
 
-we'll get to a more complicated if later on
+we will get to a more complicated if later on
