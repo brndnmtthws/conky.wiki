@@ -82,12 +82,12 @@ using either of the above code examples  we are going to:
 
 but lets look closer at what and how those things are set.
 
-[b]font names[/b] must be set within quotes 
+**font names** must be set within quotes 
 but note in the first example, once the font has been set to a string, the string itself is called without quotes
 
 the same goes for plain text which must also be in quotes
 
-numbers do not require quotes as for font_size
+numbers do not require quotes as for `font_size`
 
 another thing to note is how i have set my strings
 **xpos,ypos=100,100**
