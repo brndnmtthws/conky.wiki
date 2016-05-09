@@ -29,6 +29,7 @@ displays any kind of information on your desktop.
     * [Part 3: Drawing lines](wiki/Using-Lua-scripts-in-conky:-Drawing-lines)
     * [Part 4: Drawing rectangles, cirlces and arcs](wiki/Using-Lua-scripts-in-conky:-Drawing-rectangles,-cirlces-and-arcs)
     * [Part 5: Using Lua scripts in conky: Making a bar meter and a circle meter](wiki/Using-Lua-scripts-in-conky:-Making-a-bar-meter-and-a-circle-meter)
+    * [Part 6: Borders and if statements: Some more drawing calculations and if statements](wiki/Borders-and-if-statements:-Some-more-drawing-calculations-and-if-statements)
 
 * Lua tips and tricks
    * [Lua tips and tricks](wiki/Lua-tips-and-tricks)
