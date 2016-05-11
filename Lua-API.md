@@ -14,7 +14,9 @@ conky.config = {
 ```
 This will load the Lua file `cpu_graph.lua` and call the Lua function `conky_main_graph` before it updates the text section of the config. For safety all the functions you want to be callable from within conky must start with `conky_` this prefix must not be added when calling your Lua function from your conky configuration (see the example). You can load multiple scripts separated by spaces. See [Configuration](/wiki/Configuration-Settings) for all available options.
 
-Do you want to ge started with Lua? [Here](/wiki/Using-Lua-scripts-in-conky:-How-does-a-lua-script-work) is a tutorial.
+You can load multiple scripts, just make sure the `conky_` functions within the Lua scripts have a unique name.
+
+Do you want to ge started with Lua? [Here](wiki/Using-Lua-scripts-in-conky:-How-does-a-lua-script-work) is a tutorial.
 
 When your scripts are finished don't forget to share them!
 
