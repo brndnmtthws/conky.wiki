@@ -131,7 +131,8 @@ in many script, you may see a separate function to turn hexadecimal color codes 
 I'll discuss other function in a separate part of the guide so for now lets look at the direct way.
 
 For example, you can open up gimp and use it to get a color you like:
-[[https://github.com/brndnmtthws/conky/extras/wiki/LuaTut/pickcolor.png]]
+
+![](http://en.zimagez.com/miniature/screenshotfedbe72853dc84448e6e966cfce4ceee.png)
 
 here i have picked an orangey color and you can see in the window the various values for the color
 for this purpose look at the RGB values
