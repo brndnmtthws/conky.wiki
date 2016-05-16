@@ -1,4 +1,8 @@
-This tutorial has been written by mrpeachy and was posed on [Crunchbang](http://crunchbang.org/forums/viewtopic.php?id=17246) all credit goes to him. The tutorial was slightly adapted for conky 1.10 and onwards.
+This tutorial has been written by mrpeachy and was posed on [Crunchbang](http://crunchbang.org/forums/viewtopic.php?id=17246) all credit goes to him. The tutorial was slightly adapted for conky 1.10 and onwards. The Lua syntax did not change between conky 1.9 and 1.10 so the scripts themselves are usable in both.
+
+**The tutorial could use a rewrite with proper punctuation and sometimes more explanation, if you feel like helping out please feel free to edit/expand this tutorial! Much appreciated.**
+
+The tutorial is friendly for people new to programming, besides this tutorial a good learning point are Lua scripts from other people.
 
 # Using Lua scripts in conky (Part 1)
 ---
