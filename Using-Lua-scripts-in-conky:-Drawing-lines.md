@@ -145,7 +145,8 @@ close path tells cairo that the lines should be joined together at the ends to m
 
 this is what you get without close_path on the left and with close_path on the right
 this is using the default MITER line join also
-[[https://github.com/brndnmtthws/conky/extras/wiki/LuaTut/closepath1.png]]
+
+![](http://en.zimagez.com/miniature/screenshotd1385fb1f682885980eb5c32de2d92db.png)
 
 **NOTE** as soon as you set `cairo_close_path` the setting for line cap type becomes redundant, as there are no longer any line ends
 
@@ -191,7 +192,8 @@ The fill fills in only the triangle bound by the coordinates we set.
 _for example i could specify all 3 sides of the triangle, close_path and then `cairo_fill` and i will still get a filled in triangle!_  lua code can be quite forgiving
 
 here is stroke vs fill
-[[https://github.com/brndnmtthws/conky/extras/wiki/LuaTut/closepath2.png]]
+
+![](http://en.zimagez.com/miniature/screenshot74ce64e8f05b1e53d368b432f26b8d97.png)
 
 and if you want the shape outlined and filled (for example in different colors)
 we would first use `cairo_fill_preserve` (instead of just `cairo_fill`), then set our second color and use cairo_stroke to draw the outline
