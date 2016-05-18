@@ -28,7 +28,7 @@ The new syntax is in lua so if you know lua you can also write your
 configfile in other ways, if you don't know lua follow the rules
 below:
 
- * Start the settings with `conky.config = {` and end them with `};`.
+ * Start the settings with `conky.config = {` and end them with `};`. (the `;` is not required)
 
  * A setting begins with its name, is followed by a `=` and ends with
    the arguments(s) between `'` or `"`.
@@ -36,17 +36,20 @@ below:
  * Settings without arguments can have `"yes"` or `"no"` as
    arguments or you can use true or false without `'` or `"`.
 
- * Settings should be separated by a `,`.
+ * Settings should be separated by a `,`. The last setting should not have an `,` at the end, although the syntax is forgiving.
 
  * You should not use quotes when the argument is a number or a
    boolean. 
+
+ * Templates now use the `[[ ]]` brackets.
 
 Example:
 ```
 conky.config={
 update_interval=10,
 out_to_console=true,
-out_to_stderr="no"
+out_to_stderr="no",
+template0 = [[${top_mem name \1}${alignr}${top_mem mem \1}%]]
 };
 ```
 
