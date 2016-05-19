@@ -9,9 +9,24 @@ Unfortunately the convert script is not flawless, you might still need to tweak 
 
 ***
 
-The most noticeable changes are the settings section, all the settings are now place in `conky.config = { settings here };` and the text is place in `conky.text = [[ text section ]];`.
+* The most noticeable changes are the settings section, all the settings are now place in `conky.config = { settings here };` and the text is place in `conky.text = [[ text section ]];`.
 
-The values in the config section are separated by a `,` and comments start with `-- this is a comment`. Colors do not use the `#` any more, so `#DCDCDC` becomes `DCDCDC`.
+* The values in the config section are separated by a `,` 
+
+* Comments start with `-- this is a comment`. You can have multiline comments by using:
+```
+--[[
+your
+text
+]]
+```
+This is the Lua syntax of writing comments.
+
+* Some variables have had subtile changes, for example the rss variable updates now in seconds instead of minutes. If you experience any wierd behaviour with your new config i advice to check out the manual for a possible change in variable syntax. Some variables are also not available anymore in conky 1.10 eg. `${pre_exec ...}`. When you still can not find the correct solution you might want to try the `-D` or `-DD` flag when you start conky in your terminal eg. `conky -DD -c /PATH/TO/CONFIG` . This will run conky in debug mode giving you an insight into what conky is doing at the moment.
+
+* Colors do not use the `#` any more, so `#DCDCDC` becomes `DCDCDC`. eg. `${color 'DCDCDC'}` or `color0 = 'DCDCDC'`
+
+***
 
 Also take a look here: [Settings](wiki/Configuration-Variables) and [Variables](wiki/Configuration-Variables). If you want an example of a new syntax config, take a look at the [default conky config](wiki/Default-Config).
 
