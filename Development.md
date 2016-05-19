@@ -16,7 +16,9 @@ If your code is ready and tested on your system you are ready to make a pull req
  * When you add a new console command make sure to update the [`static void print_help(const char *prog_name)`](https://github.com/brndnmtthws/conky/blob/master/src/conky.cc) function with your new command.
 
 # Reporting a bug
-When you expiernce a bug you can make a new issue. If you report a bug please provide all related information about your system, conky installation and config file. Do **NOT forget to close the issue** if the problem was resolved! When you provide a config file please try to make a minimal example. The following config is a good starting point for testing a single variable. Use `conky -c /PATH/TO/CONFIG`.
+When you expiernce a bug you can make a new issue. If you report a bug please provide all related information about your system, conky installation and config file. Do **NOT forget to close the issue** if the problem was resolved! 
+
+When you provide a config file please try to make a minimal example. The following config is a good starting point for testing a single variable. Use `conky -c /PATH/TO/CONFIG`. 
 
 ```
 conky.config = {
@@ -29,3 +31,5 @@ conky.text = [[
 
 ]];
 ```
+
+A great help to see what conky is doing, is to use the `-D` (debug) or `-DD` (extra debug) flags when you run conky. eg. `conky -DD -c /PATH/TO/CONFIG` 
