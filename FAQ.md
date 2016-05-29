@@ -40,6 +40,9 @@ this problem:
   by adding `double_buffer yes` to your `~/.conkyrc` file. Conky's
   double-buffer option uses the X double-buffer extension to provide a
   flicker-free Conky.
+  When you have problems with a disappearing conky or desktop use this
+  option to bring the conky window everytime on top of the desktop.
+  `own_window_hints='below'`
 
 * Conky can run in windowed mode, meaning that instead of drawing the
   root window it draws to its own window. You can move this window
