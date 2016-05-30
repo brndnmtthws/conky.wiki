@@ -1,4 +1,4 @@
-Settings are used to make configure conky, settings may only be used in the configuration section of your configuration file. Depending on your used build flags not all options listed below are available. Use conky -v to see the enabled options for your conky installation. If you want to alter your options you have to recompile conky. When you installed conky as a package you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
+Settings are used to configure conky, settings may only be used in the configuration section of your configuration file. Depending on your used build flags not all options listed below are available. Use conky -v to see the enabled options for your conky installation. If you want to alter your options you have to recompile conky. When you installed conky as a package you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
 
 ## 1.9 and earlier versions
 
