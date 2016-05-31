@@ -28,5 +28,5 @@ This is the Lua syntax of writing comments.
 
 ***
 
-Also take a look here: [Settings](wiki/Configuration-Variables) and [Variables](wiki/Configuration-Variables). If you want an example of a new syntax config, take a look at the [default conky config](wiki/Default-Config).
+Also take a look here: [Settings](https://github.com/brndnmtthws/conky/wiki/Configuration-Variables) and [Variables](https://github.com/brndnmtthws/conky/wiki/Configuration-Variables). If you want an example of a new syntax config, take a look at the [default conky config](https://github.com/brndnmtthws/conky/wiki/Default-Config).
 
