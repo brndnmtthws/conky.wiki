@@ -24,7 +24,7 @@ This is the Lua syntax of writing comments.
 
 * Some variables have had subtile changes, for example the rss variable updates now in seconds instead of minutes. If you experience any wierd behaviour with your new config i advice to check out the manual for a possible change in variable syntax. Some variables are also not available anymore in conky 1.10 eg. `${pre_exec ...}`. When you still can not find the correct solution you might want to try the `-D` or `-DD` flag when you start conky in your terminal eg. `conky -DD -c /PATH/TO/CONFIG` . This will run conky in debug mode giving you an insight into what conky is doing at the moment.
 
-* Colors do not use the `#` any more, so `#DCDCDC` becomes `DCDCDC`. eg. `${color 'DCDCDC'}` or `color0 = 'DCDCDC'`
+* Colors do not use the `#` any more, so `#DCDCDC` becomes `DCDCDC`. eg. `${color DCDCDC}` or `color0 = 'DCDCDC'`
 
 ***
 
