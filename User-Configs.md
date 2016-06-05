@@ -1,4 +1,4 @@
-When your conky config is finished you can spread the love! Share them on sites like [**DeviantArt.com**](www.deviantart.com), [Gnome-look.org](http://gnome-look.org), [Bunsenlabs](https://forums.bunsenlabs.org/viewforum.php?id=9) or any other site you would like!
+When your conky config is finished you can spread the love! Share them on sites like [**DeviantArt.com**](http://www.deviantart.com), [Gnome-look.org](http://gnome-look.org), [Bunsenlabs](https://forums.bunsenlabs.org/viewforum.php?id=9) or any other site you would like!
 
 ## Adding your configuration to this list
 
