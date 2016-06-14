@@ -2,6 +2,8 @@ Settings are used to configure the way conky looks and behaves.  Some examples o
 
 Depending on how your installation of conky was compiled, not all of the options listed below may be available. Use `conky -v` to see the enabled options of your conky installation. If you want to alter your options, you have to recompile conky. If you installed conky as a package, you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
 
+# Configuration File Syntax
+
 ## 1.9 and earlier versions
 
  * The configuration settings should be located at the beginning of the configfile.
@@ -49,7 +51,7 @@ template0 = [[${top_mem name \1}${alignr}${top_mem mem \1}%]]
 
 ***
 
-##Configuration Settings
+# Configuration Settings
 
 Note: To see the complete list of settings that are available in your version of conky, use the man page (`man conky`).
 
