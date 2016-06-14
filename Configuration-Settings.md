@@ -55,7 +55,7 @@ template0 = [[${top_mem name \1}${alignr}${top_mem mem \1}%]]
 
 ***
 
-Use the man page, `man conky`, to list al the available options. Alternatively you can also use the .html documentation pages. 
+Note: The following list of settings are also accessible from conky's man page (`man conky`) and [this HTML page](http://conky.sourceforge.net/config_settings.html).
 
 <html>
 <head>
