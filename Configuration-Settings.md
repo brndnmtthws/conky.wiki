@@ -1,18 +1,17 @@
-Settings are used to configure conky, settings may only be used in the configuration section of your configuration file. Depending on your used build flags not all options listed below are available. Use conky -v to see the enabled options for your conky installation. If you want to alter your options you have to recompile conky. When you installed conky as a package you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
+Settings are used to configure the way conky looks and behaves.  Some examples of settings are font color, update interval, and screen position. Settings must be located in the configuration section of your configuration file.
+
+Depending on how your installation of conky was compiled, not all of the options listed below may be available. Use `conky -v` to see the enabled options of your conky installation. If you want to alter your options, you have to recompile conky. If you installed conky as a package, you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
 
 ## 1.9 and earlier versions
 
- * The configuration settings should be at the start of the
-   configfile.
+ * The configuration settings should be located at the beginning of the configfile.
 
- * Each configuration setting has to be on a separate line, that line
-   must start with the name of the setting followed by a space and the
-   argument(s). Settings without argument(s) have the word `yes` or
-   `no` as argument to specify if they should be set or not.
- 
+ * Each configuration setting must be on a separate line.
+
+ * Each line begins with the name of the setting, followed by a space, followed by the setting's argument(s). Settings without arguments use the word `yes` or `no` as an argument to specify if they should be set or not.
+
  * The configuration settings should be followed by a line that only
-   contains the word `TEXT` (If there are no configuration settings,
-   the configfile should start with this line).
+   contains the word `TEXT` (see [[Configuration Variables]]). If there are no configuration settings, the configfile should start with this line.
 
 Example:
 
@@ -24,22 +23,17 @@ Example:
 
 ## 1.10 and later versions
 
-The new syntax is in lua so if you know lua you can also write your
-configfile in other ways, if you don't know lua follow the rules
-below:
+The new configfile uses [Lua](http://www.lua.org/) syntax.
 
- * Start the settings with `conky.config = {` and end them with `};`. (the `;` is not required)
+ * Start the settings with `conky.config = {` and end them with `};`.
 
- * A setting begins with its name, is followed by a `=` and ends with
-   the arguments(s) between `'` or `"`.
+ * Each setting begins with its name, followed by a `=`, followed by the argument(s).
 
- * Settings without arguments can have `"yes"` or `"no"` as
-   arguments or you can use true or false without `'` or `"`.
+ * Each setting's argument(s) must be enclosed in single or double quotes (unless the argument is a boolean or a number).
 
- * Settings should be separated by a `,`. The last setting should not have an `,` at the end, although the syntax is forgiving.
+ * Settings without arguments can have `"yes"` or `"no"` as arguments (alternatively, you can use `true` or `false`).
 
- * You should not use quotes when the argument is a number or a
-   boolean. 
+ * Settings should be separated by a comma. The last setting should not have a comma at the end, although the syntax is forgiving.
 
  * Templates now use the `[[ ]]` brackets.
 
@@ -55,12 +49,13 @@ template0 = [[${top_mem name \1}${alignr}${top_mem mem \1}%]]
 
 ***
 
-Note: The following list of settings are also accessible from conky's man page (`man conky`) and [this HTML page](http://conky.sourceforge.net/config_settings.html).
+##Configuration Settings
+
+Note: To see the complete list of settings that are available in your version of conky, use the man page (`man conky`).
 
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>Configuration Settings</title>
 </head>
 <body bgcolor="#FFFFFF"><table cellpadding="3">
 <tr bgcolor="#eecfa1">
