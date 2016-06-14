@@ -1,14 +1,17 @@
-Variables are used to make conky display information, variables may only be used in the text section of your configuration. Depending on your used build flags not all options listed below are available. Use `conky -v` to see the enabled options for your conky installation. If you want to alter your options you have to recompile conky. When you installed conky as a package you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
+Variables are used to make conky display information.  They can only be used in the text section of your configuration.
 
-# **1.9 and earlier versions**
+Depending on how your installation of conky was compiled, not all of the options listed below may be available. Use `conky -v` to see the enabled options of your conky installation. If you want to alter your options, you have to recompile conky. If you installed conky as a package, you can contact the maintainer of said package and ask to add a build flag or compile conky from source.
 
- * The variables should be used inside the text section, that's
-   everything after the `TEXT` line that ends the configuration
-   settings.
+# Configuration File Syntax
+
+## 1.9 and earlier versions
+
+ * The variables should be used inside the text section--that is, everything after the `TEXT` line that ends the [[configuration settings|Configuration Settings]].
  
- * Variables without an argument should be written like this
-   `$variable`. Variables that have arguments should be written
-   like this `${variable argument1 argument2}`.
+ * Variables _without_ arguments should be written like this: `$variable`
+
+ * Variables _with_ arguments should be written
+   like this: `${variable argument1 argument2}`
 
 Example:
 
@@ -16,18 +19,17 @@ Example:
     I am on ${wireless_ap wlan0} and there
     are $user_number users on my system
 
-# **1.10 and later versions**
+## 1.10 and later versions
 
-The new syntax is in lua so if you know lua you can also write your
-configfile in other ways, if you don't know lua follow the rules
-below:
+These versions use [Lua](http://www.lua.org/) syntax.
 
  * The variables should be used inside the text section. Start the text
    section with `conky.text = [[ and end it with ]]`.
  
- * Variables without a argument should be written like this
-   `$variable`. Variables that have arguments should be written like
-   this `${variable argument1 argument2}`<br/>
+ * Variables _without_ arguments should be written like this: `$variable`
+
+ * Variables _with_ arguments should be written
+   like this: `${variable argument1 argument2}`
 
 Example:
 
@@ -37,11 +39,14 @@ Example:
     ]]
 
 ***
-Use the man page, man conky, to list al the available variables for your conky version. Alternatively you can also use the .html documentation pages. 
+
+# Configuration Variables
+
+Note: To see the complete list of variables that are available in your version of conky, see the man page (`man conky`). Alternatively, you can use the [.html documentation pages](http://conky.sourceforge.net/documentation.html).
+
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>Conky Objects</title>
 </head>
 <body bgcolor="#FFFFFF"><table cellpadding="3">
 <tr bgcolor="#eecfa1">
