@@ -69,40 +69,34 @@ Note: To see the complete list of settings that are available in your version of
         bottom_middle, middle_left, middle_middle, middle_right, or
         none (also can be abreviated as tl, tr, tm, bl, br, bm, ml,
         mm, mr). See also gap_x and gap_y.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">append_file</td>
-<td>Append the file given as argument. 
-        <p></p>
+<td>Append the file given as argument.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">background</td>
 <td>Boolean value, if true, Conky will be forked to
-        background when started. 
-        <p></p>
+        background when started.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">border_inner_margin</td>
 <td>Inner border margin in pixels (the margin between
-        the border and text). 
-        <p></p>
+        the border and text).
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">border_outer_margin</td>
 <td>Outer border margin in pixels (the margin between
-        the border and the edge of the window). 
-        <p></p>
+        the border and the edge of the window).
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">border_width</td>
-<td>Border width in pixels. 
-        <p></p>
+<td>Border width in pixels.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -110,8 +104,7 @@ Note: To see the complete list of settings that are available in your version of
 <td>Predefine a color for use inside conky.text segments.
         Substitute N by a digit between 0 and 9, inclusively. When
         specifying the color value in hex, omit the leading hash
-        (#). 
-        <p></p>
+        (#).
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -119,21 +112,18 @@ Note: To see the complete list of settings that are available in your version of
 <td>A comma-separated list of strings to use as the bars of a graph output
         to console/shell. The first list item is used for the minimum bar height and the
         last item is used for the maximum.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">cpu_avg_samples</td>
 <td>The number of samples to average for CPU
-        monitoring. 
-        <p></p>
+        monitoring.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">default_bar_height</td>
 <td>Specify a default height for bars. If not specified,
         the default value is 6.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -145,34 +135,29 @@ Note: To see the complete list of settings that are available in your version of
         actually have no width and you will need to set a
         sensible default or set the height and width of each bar
         individually.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">default_color</td>
-<td>Default color and border color 
-        <p></p>
+<td>Default color and border color
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">default_gauge_height</td>
 <td>Specify a default height for gauges. If not specified,
         the default value is 25.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">default_gauge_width</td>
 <td>Specify a default width for gauges. If not specified,
         the default value is 40.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">default_graph_height</td>
 <td>Specify a default height for graphs. If not specified,
         the default value is 25.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -184,128 +169,109 @@ Note: To see the complete list of settings that are available in your version of
         actually have no width and you will need to set a
         sensible default or set the height and width of each graph
         individually.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">default_outline_color</td>
-<td>Default outline color 
-        <p></p>
+<td>Default outline color
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">default_shade_color</td>
-<td>Default shading color and border's shading color 
-        <p></p>
+<td>Default shading color and border's shading color
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">disable_auto_reload</td>
 <td>Enable to disable the inotify-based auto config reload feature.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">diskio_avg_samples</td>
 <td>The number of samples to average for disk I/O
-        monitoring. 
-        <p></p>
+        monitoring.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">display</td>
-<td>Specify an X display to connect to. 
-        <p></p>
+<td>Specify an X display to connect to.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xinerama_head</td>
-<td>Specify a Xinerama head. 
-        <p></p>
+<td>Specify a Xinerama head.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">double_buffer</td>
 <td>Use the Xdbe extension? (eliminates flicker) It
         is highly recommended to use own window with this one so
-        double buffer won't be so big. 
-        <p></p>
+        double buffer won't be so big.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">draw_borders</td>
-<td>Draw borders around text? 
-        <p></p>
+<td>Draw borders around text?
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">draw_graph_borders</td>
-<td>Draw borders around graphs? 
-        <p></p>
+<td>Draw borders around graphs?
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">draw_outline</td>
-<td>Draw outlines? 
-        <p></p>
+<td>Draw outlines?
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">draw_shades</td>
-<td>Draw shades? 
-        <p></p>
+<td>Draw shades?
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">extra_newline</td>
 <td>Put an extra newline at the end when writing to
-        stdout, useful for writing to awesome's wiboxes. 
-        <p></p>
+        stdout, useful for writing to awesome's wiboxes.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">font</td>
 <td>Font name in X, xfontsel can be used to get a
-        nice font 
-        <p></p>
+        nice font
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">format_human_readable</td>
 <td>If enabled, values which are in bytes will be
         printed in human readable format (i.e., KiB, MiB, etc). If
-        disabled, the number of bytes is printed instead. 
-        <p></p>
+        disabled, the number of bytes is printed instead.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">gap_x</td>
 <td>Gap, in pixels, between right or left border of
         screen, same as passing -x at command line, e.g. gap_x 10.
-        For other position related stuff, see 'alignment'. 
-        <p></p>
+        For other position related stuff, see 'alignment'.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">gap_y</td>
 <td>Gap, in pixels, between top or bottom border of
         screen, same as passing -y at command line, e.g. gap_y 10.
-        For other position related stuff, see 'alignment'. 
-        <p></p>
+        For other position related stuff, see 'alignment'.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">hddtemp_host</td>
 <td>Hostname to connect to for hddtemp objects. Defaults
 		to "127.0.0.1".
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">hddtemp_port</td>
 <td>Port to use for hddtemp connections. Defaults to
 		7634.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -313,7 +279,6 @@ Note: To see the complete list of settings that are available in your version of
 <td>When this is set the page generated with
 	out_to_http will automatically refresh each interval. Default
 	value is no.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -322,8 +287,7 @@ Note: To see the complete list of settings that are available in your version of
         interface for being up? The value is one of up, link or
         address, to check for the interface being solely up, being
         up and having link or being up, having link and an assigned
-        IP address. 
-        <p></p>
+        IP address.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -334,14 +298,12 @@ Note: To see the complete list of settings that are available in your version of
         folder is 'INBOX', default interval is 5 minutes, and
         default number of retries before giving up is 5. If the
         password is supplied as '*', you will be prompted to enter
-        the password when Conky starts. 
-        <p></p>
+        the password when Conky starts.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">imlib_cache_flush_interval</td>
-<td>Interval (in seconds) to flush Imlib2 cache. 
-        <p></p>
+<td>Interval (in seconds) to flush Imlib2 cache.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -380,8 +342,7 @@ Note: To see the complete list of settings that are available in your version of
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">lua_load</td>
-<td>Loads the Lua scripts separated by spaces. 
-        <p></p>
+<td>Loads the Lua scripts separated by spaces.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -411,15 +372,13 @@ Note: To see the complete list of settings that are available in your version of
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mail_spool</td>
-<td>Mail spool for mail checking 
-        <p></p>
+<td>Mail spool for mail checking
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">max_port_monitor_connections</td>
 <td>Allow each port monitor to track at most this
-        many connections (if 0 or not set, default is 256) 
-        <p></p>
+        many connections (if 0 or not set, default is 256)
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -428,134 +387,112 @@ Note: To see the complete list of settings that are available in your version of
 	chars and the end isn't reached, the next char will start
 	on a new line. If you want to make sure that lines don't
 	get broken, set 'width' to 0
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">max_user_text</td>
 <td>Maximum size of user text buffer, i.e. text inside
 	conky.text section in config file (default is 16384 bytes)
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">maximum_width</td>
-<td>Maximum width of window 
-        <p></p>
+<td>Maximum width of window
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">minimum_height</td>
-<td>Minimum height of the window 
-        <p></p>
+<td>Minimum height of the window
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">minimum_width</td>
-<td>Minimum width of window 
-        <p></p>
+<td>Minimum width of window
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_host</td>
-<td>Host of MPD server 
-        <p></p>
+<td>Host of MPD server
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mpd_password</td>
-<td>MPD server password 
-        <p></p>
+<td>MPD server password
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_port</td>
-<td>Port of MPD server 
-        <p></p>
+<td>Port of MPD server
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mysql_host</td>
 <td>Host of MySQL server. Defaults to localhost
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mysql_port</td>
 <td>Port of MySQL server. Defaults to the default mysql port
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mysql_user</td>
 <td>MySQL user name to use when connecting to the server. Defaults to your username
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mysql_password</td>
 <td>Password of the MySQL user. Place it between "-chars. When this is not set there
         is no password used
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mysql_db</td>
 <td>MySQL database to use. Defaults to mysql
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">music_player_interval</td>
 <td>Music player thread update interval (defaults to
-        Conky's update interval) 
-        <p></p>
+        Conky's update interval)
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">net_avg_samples</td>
 <td>The number of samples to average for net data 
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">no_buffers</td>
 <td>Subtract (file system) buffers from used memory?
-        
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">nvidia_display</td>
 <td>The display that the nvidia variable will use (defaults to the value of the
             display variable)
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">out_to_console</td>
-<td>Print text to stdout. 
-        <p></p>
+<td>Print text to stdout.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">out_to_http</td>
 <td>Let conky act as a small http-server serving it's text.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">out_to_ncurses</td>
 <td>Print text in the console, but use ncurses so
         that conky can print the text of a new update over the old
-        text. (In the future this will provide more useful things) 
-        <p></p>
+        text. (In the future this will provide more useful things)
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">out_to_stderr</td>
-<td>Print text to stderr. 
-        <p></p>
+<td>Print text to stderr.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -564,33 +501,28 @@ Note: To see the complete list of settings that are available in your version of
         (useful when you also use things like out_to_console). If
         you set it to no, make sure that it's placed before all
         other X-related setting (take the first line of your
-        configfile to be sure). Default value is yes 
-        <p></p>
+        configfile to be sure). Default value is yes
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">override_utf8_locale</td>
-<td>Force UTF8? requires XFT 
-        <p></p>
+<td>Force UTF8? requires XFT
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">overwrite_file</td>
-<td>Overwrite the file given as argument. 
-        <p></p>
+<td>Overwrite the file given as argument.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">own_window</td>
-<td>Boolean, create own window to draw? 
-        <p></p>
+<td>Boolean, create own window to draw?
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">own_window_class</td>
 <td>Manually set the WM_CLASS name. Defaults to
-        "Conky". 
-        <p></p>
+        "Conky".
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -599,7 +531,6 @@ Note: To see the complete list of settings that are available in your version of
         background colour (defaults to black). Takes either a hex
         value (e.g. ffffff, note the lack of '#') or a valid RGB
         name (see /usr/lib/X11/rgb.txt)
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -609,15 +540,13 @@ Note: To see the complete list of settings that are available in your version of
         own_window_type desktop as another way to implement many of
         these hints implicitly. If you use own_window_type
         override, window manager hints have no meaning and are
-        ignored. 
-        <p></p>
+        ignored.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">own_window_title</td>
 <td>Manually set the window name. Defaults to
-        "conky (&lt;hostname&gt;)". 
-        <p></p>
+        "conky (&lt;hostname&gt;)".
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -626,20 +555,17 @@ Note: To see the complete list of settings that are available in your version of
 			transparency, note that a composite manager is required for real
 			transparency.  This option will not work as desired (in most cases)
 			in conjunction with 'own_window_type override'.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">own_window_argb_value</td>
 <td>When ARGB visuals are enabled, this use this to modify the alpha value used.  Valid range is 0-255, where 0 is 0% opacity, and 255 is 100% opacity.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">own_window_transparent</td>
 <td>Boolean, set transparency? If ARGB visual is enabled, sets
 			background opacity to 0%.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -654,15 +580,13 @@ Note: To see the complete list of settings that are available in your version of
         windows from overlapping them. The edge is chosen based on
         the alignment option. Override windows are not under the
         control of the window manager. Hints are ignored. This type
-        of window can be useful for certain situations. 
-        <p></p>
+        of window can be useful for certain situations.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">pad_percents</td>
 <td>Pad percentages to this many decimals (0 = no
-        padding) 
-        <p></p>
+        padding)
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -672,41 +596,35 @@ Note: To see the complete list of settings that are available in your version of
         [-r retries]". Default port is 110, default interval is 5
         minutes, and default number of retries before giving up is
         5. If the password is supplied as '*', you will be prompted
-        to enter the password when Conky starts. 
-        <p></p>
+        to enter the password when Conky starts.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">short_units</td>
 <td>Shortens units to a single character (kiB-&gt;k,
-        GiB-&gt;G, etc.). Default is off. 
-        <p></p>
+        GiB-&gt;G, etc.). Default is off.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">show_graph_range</td>
-<td>Shows the time range covered by a graph. 
-        <p></p>
+<td>Shows the time range covered by a graph.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">show_graph_scale</td>
-<td>Shows the maximum value in scaled graphs. 
-        <p></p>
+<td>Shows the maximum value in scaled graphs.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">stippled_borders</td>
-<td>Border stippling (dashing) in pixels 
-        <p></p>
+<td>Border stippling (dashing) in pixels
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">temperature_unit</td>
 <td>Desired output unit of all objects displaying a
         temperature. Parameters are either "fahrenheit" or
-        "celsius". The default unit is degree Celsius. 
-        <p></p>
+        "celsius". The default unit is degree Celsius.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -722,7 +640,6 @@ Note: To see the complete list of settings that are available in your version of
 <li>'\ ' -&gt; space</li>
 <li>'\N' -&gt; template argument N (starting from 1)</li>
 </ul>
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -733,8 +650,7 @@ Note: To see the complete list of settings that are available in your version of
         variables. Increasing the size of this buffer can
         drastically reduce Conky's performance, but will allow for
         more text display per variable. The size of this buffer
-        cannot be smaller than the default value of 256 bytes. 
-        <p></p>
+        cannot be smaller than the default value of 256 bytes.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -742,15 +658,13 @@ Note: To see the complete list of settings that are available in your version of
 <td>If true, variables that output times output a number
 	that represents seconds. This doesn't affect $time, $tztime and
 	$utime
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">top_cpu_separate</td>
 <td>If true, cpu in top will show usage of one
         processor's power. If false, cpu in top will show the usage
-        of all processors' power combined. 
-        <p></p>
+        of all processors' power combined.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -758,40 +672,34 @@ Note: To see the complete list of settings that are available in your version of
 <td>If true, top name shows the full command line of each
         process, including arguments (whenever possible). Otherwise,
         only the basename is displayed. Default value is false.
-        <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">top_name_width</td>
 <td>Width for $top name value (defaults to 15
-        characters). 
-        <p></p>
+        characters).
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">total_run_times</td>
 <td>Total number of times for Conky to update before
-        quitting. Zero makes Conky run forever 
-        <p></p>
+        quitting. Zero makes Conky run forever
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">update_interval</td>
-<td>Update interval 
-        <p></p>
+<td>Update interval
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">update_interval_on_battery</td>
-<td>Update interval when running on batterypower 
-        <p></p>
+<td>Update interval when running on batterypower
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">uppercase</td>
 <td>Boolean value, if true, text is rendered in upper
-        case 
-        <p></p>
+        case
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -801,21 +709,18 @@ Note: To see the complete list of settings that are available in your version of
         and none (default). The old true/false values are
         deprecated and default to right/none respectively. Note
         that this only helps if you are using a mono font, such as
-        Bitstream Vera Sans Mono. 
-        <p></p>
+        Bitstream Vera Sans Mono.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">use_xft</td>
-<td>Use Xft (anti-aliased font and stuff) 
-        <p></p>
+<td>Use Xft (anti-aliased font and stuff)
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xftalpha</td>
 <td>Alpha of Xft font. Must be a value at or between
-        1 and 0. 
-        <p></p>
+        1 and 0.
 </td>
 </tr>
 </table></body>
