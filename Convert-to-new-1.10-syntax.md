@@ -5,7 +5,7 @@ Some things have changed since the release of 1.10, there is a new way of writin
 
 The easiest way to convert an existing config is to use the [convert.lua](https://github.com/brndnmtthws/conky/blob/master/extras/convert.lua) script. To use it simply type `./convert.lua your_config` in your terminal, be careful the config will be overwritten so **take a backup first**!
 
-Unfortunately the convert script is not flawless, you might still need to tweak it somewhat but it should take take of the more annoying and tedious work (syntax change).
+Unfortunately the convert script is not flawless, you might still need to tweak it somewhat but it should take care of the more annoying and tedious work (syntax change).
 
 ***
 
@@ -22,7 +22,7 @@ text
 ```
 This is the Lua syntax of writing comments.
 
-* Some variables have had subtile changes, for example the rss variable updates now in seconds instead of minutes. If you experience any wierd behaviour with your new config i advice to check out the manual for a possible change in variable syntax. Some variables are also not available anymore in conky 1.10 eg. `${pre_exec ...}`. When you still can not find the correct solution you might want to try the `-D` or `-DD` flag when you start conky in your terminal eg. `conky -DD -c /PATH/TO/CONFIG` . This will run conky in debug mode giving you an insight into what conky is doing at the moment.
+* Some variables have had subtle changes, for example the rss variable updates now in seconds instead of minutes. If you experience any weird behavior with your new config, I advise you to check out the manual for a possible change in variable syntax. Some variables are also not available anymore in conky 1.10 eg. `${pre_exec ...}`. When you still can not find the correct solution you might want to try the `-D` or `-DD` flag when you start conky in your terminal eg. `conky -DD -c /PATH/TO/CONFIG` . This will run conky in debug mode giving you an insight into what conky is doing at the moment.
 
 * Colors do not use the `#` any more, so `#DCDCDC` becomes `DCDCDC`. eg. `${color DCDCDC}` or `color0 = 'DCDCDC'`
 
