@@ -43,6 +43,54 @@ $ make install
 Instead of running `ccmake ..` you can also run `cmake ..` which will
 just take the default values for everything.
 
+### BUILD_FLAGS
+Once you have installed conky you can use `conky -v` to show all the installed build options. Here is a list of all the available options (updated 23/06/2016):
+
+* HAVE_OPENMP
+* BUILD_MATH
+* BUILD_HDDTEMP
+* BUILD_PORT_MONITORS
+* BUILD_HTTP
+* BUILD_IPV6
+* BUILD_IRC
+* BUILD_CURL
+* BUILD_RSS
+* BUILD_ICAL
+* BUILD_ICONV
+* BUILD_MYSQL
+* BUILD_WEATHER_METAR
+* BUILD_WEATHER_XOAP
+* BUILD_WLAN
+* BUILD_IBM
+* BUILD_NVIDIA
+* BUILD_EVE
+* BUILD_BUILTIN_CONFIG
+* BUILD_OLD_CONFIG
+* BUILD_IMLIB2
+* BUILD_MIXER_ALSA
+* BUILD_APCUPSD
+* BUILD_IOSTATS
+* BUILD_NCURSES
+* BUILD_I18N
+* BUILD_LUA_CAIRO
+* BUILD_LUA_IMLIB2
+* BUILD_LUA_RSVG
+* BUILD_X11
+* BUILD_XDAMAGE
+* BUILD_XINERAMA
+* BUILD_XSHAPE
+* BUILD_XDBE
+* BUILD_XFT
+* BUILD_ARGB
+* BUILD_X11
+* BUILD_AUDACIOUS
+* BUILD_BMPX
+* BUILD_CMUS
+* BUILD_MPD
+* BUILD_MOC
+* BUILD_XMMS2
+
+Some options might require certain build flags to be enabled, if you use a package (eg. see below) you must add the flags (and recompile). Alternatively you can contact the maintainer to update the conky package with the flag.
 
 ## Conky on FreeBSD
 
