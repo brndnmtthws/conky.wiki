@@ -10,7 +10,7 @@ to get the color change we i'll need to add a few more settings!
 most likely if you are going to set an alarm color, you'll think of red (as i did)
 so we would have to re-color our background bar also (which is also currently red)
 im feeling a little lazy so im going to go for some shorter string names, particularly for all the reds green blue and alphas coming up :)
-```
+```lua
 --set alarm value, this is the value at which bar color will change
 alarm_value=80
 --set alarm bar color, 1,0,0,1 = red fully opaque
@@ -24,7 +24,7 @@ as with most code, there are multiple ways we could go about doing things
 lets first remind ourselves of the code that is drawing the indicator part of the bar
 it is that part that we will be editing as it is that part which will change color
 
-```
+```lua
 cairo_set_source_rgba (cr,bar_in_red,bar_in_green,bar_in_blue,bar_in_alpha)--set indicator color
 scale=bar_height/bar_max_value
 indicator_height=scale*bar_value
@@ -35,11 +35,11 @@ cairo_fill (cr)
 to apply our if statement to colors we could do the following:
 remember, `bar_value` is the name of the string holds the value of cpu%
 and we set `alarm_value` above to 80
-```
+```lua
 if bar_value<alarm_value then
-cairo_set_source_rgba (cr,bar_in_red,bar_in_green,bar_in_blue,bar_in_alpha)
+    cairo_set_source_rgba (cr,bar_in_red,bar_in_green,bar_in_blue,bar_in_alpha)
 else
-cairo_set_source_rgba (cr,ar,ag,ab,aa)
+    cairo_set_source_rgba (cr,ar,ag,ab,aa)
 end
 ```
 hopefully it should be quite self explanatory what is going on in the above code :D
@@ -49,11 +49,11 @@ if the value of `bar_value` is not less than 80 (ie equal to or greater than 80)
 -all the code between then and else is skipped and everything between **else** and e**nd** is done
  
 this would have also worked
-```
+```lua
 if bar_value>=80 then
-cairo_set_source_rgba (cr,ar,ag,ab,aa)
+    cairo_set_source_rgba (cr,ar,ag,ab,aa)
 else
-cairo_set_source_rgba (cr,bar_in_red,bar_in_green,bar_in_blue,bar_in_alpha)
+    cairo_set_source_rgba (cr,bar_in_red,bar_in_green,bar_in_blue,bar_in_alpha)
 end
 ```
 
@@ -77,7 +77,7 @@ then if our reading gets to 80 or over it goes to red
 
 so back to the settings
 we already have our alarm (or high cpu usage) value and color
-```
+```lua
 --set value for first color change, low cpu usage to mid cpu usage
 mid_value=50
 --set "low" cpu usage color and alpha, ie bar color below 50% - 0,1,0,1=fully opaque green
@@ -86,7 +86,7 @@ lr,lg,lb,la=0,1,0,1
 mr,mg,mb,ma=1,1,0,1
 ```
 while we could reuse our base bar color settings, and just change the numbers to green or yellow
-```
+```lua
 bar_in_red=1
 bar_in_green=1
 bar_in_blue=1
@@ -102,13 +102,13 @@ when cpu is between 50 and 79 we want yellow
 and when cpu is 80 or above we want red
 
 so lets put them into a statement
-```
+```lua
 if bar_value>=mid_value then --ie if value is greater or equal to 50
-cairo_set_source_rgba (cr,mr,mg,mb,ma)--yellow (mid color)
+    cairo_set_source_rgba (cr,mr,mg,mb,ma)--yellow (mid color)
 elseif bar_value>=alarm_value then --ie if bar_value is greater or equal to 80
-cairo_set_source_rgba (cr,ar,ag,ab,aa)--red (alarm color)
+    cairo_set_source_rgba (cr,ar,ag,ab,aa)--red (alarm color)
 else
-cairo_set_source_rgba (cr,lr,lg,lb,la)--green (low color)
+    cairo_set_source_rgba (cr,lr,lg,lb,la)--green (low color)
 end
 ```
 we use an **elseif**, because it is no longer an either or situation, there are 3 possibilities we need to sort out
@@ -121,9 +121,9 @@ we set
 
 our statement seems entirely logical, but this is one of the pitfalls you can get stuck in
 to understand it we need to think about how our if statement works and we can see that the problem is in the order of our comparisons
-```
+```lua
 if bar_value>=mid_value then --ie if value is greater or equal to 50
-cairo_set_source_rgba (cr,mr,mg,mb,ma)--yellow (mid color)
+    cairo_set_source_rgba (cr,mr,mg,mb,ma)--yellow (mid color)
 ```
 this first line does indeed match any number from 50 to 100 and so any cpu vale from 50 to 100 will result in a yellow bar.
 
@@ -136,13 +136,13 @@ but of course this comparison will fail also as if a value is not greater or equ
 once past the **if** and the following **elseif** the script automatically runs the code following **else** which doesn't require a comparison
 again there are plenty of ways we can fix this
 we can try and reorder our comparisons like so
-```
+```lua
 if bar_value>=alarm_value then --ie if value is greater or equal to 80
-cairo_set_source_rgba (cr,ar,ag,ab,aa)--red (alarm color)
+    cairo_set_source_rgba (cr,ar,ag,ab,aa)--red (alarm color)
 elseif bar_value>=mid_value then --ie if bar_value is greater or equal to 50
-cairo_set_source_rgba (cr,mr,mg,mb,ma)--yellow (mid color)
+    cairo_set_source_rgba (cr,mr,mg,mb,ma)--yellow (mid color)
 else
-cairo_set_source_rgba (cr,lr,lg,lb,la)--green (low color)
+    cairo_set_source_rgba (cr,lr,lg,lb,la)--green (low color)
 end
 ```
 take a value of say 90
