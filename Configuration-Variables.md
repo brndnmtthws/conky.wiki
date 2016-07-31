@@ -962,20 +962,17 @@ Note: To see the complete list of variables that are available in your version o
         small values. The default size for graphs can be
         controlled via the default_graph_height and
         default_graph_width config settings.</p>
-
         <p>If you need to execute a command with spaces, you
         have a couple options: 1) wrap your command in
         double-quotes, or 2) put your command into a separate
         file, such as ~/bin/myscript.sh, and use that as your
         execgraph command. Remember to make your script
         executable!</p>
-
         <p>In the following example, we set up execgraph to
         display seconds (0-59) on a graph that is 50px high and 200px
         wide, using a temperature gradient with colors ranging from red
         for small values (FF0000) to yellow for large values (FFFF00).
         We set the scale to 60.</p>
-
         <p>${execgraph ~/seconds.sh 50,200 FF0000
         FFFF00 60 -t}</p>
         </td>
@@ -1508,7 +1505,6 @@ Note: To see the complete list of variables that are available in your version o
                 <strong>${if_running conky -u 5}</strong> - 
 	 or
                 <strong>${if_running conky}</strong> - 
-	
             </li></ul>
         It is important not to include trailing spaces. For example,
         ${if_running conky } will be false.
@@ -2181,35 +2177,29 @@ Note: To see the complete list of variables that are available in your version o
         <ul>
 <li>
 		<strong>threshold</strong> - 
-	
 		The thresholdtemperature at
 			which the gpu slows down
             </li>
 <li>
 		<strong>temp</strong> - 
-	
 		Gives the gpu current
 			temperature
             </li>
 <li>
                 <strong>ambient</strong> - 
-	
                 Gives current air temperature near GPU
                 case
             </li>
 <li>
                 <strong>gpufreq</strong> - 
-	
                 Gives the current gpu frequency
             </li>
 <li>
                 <strong>memfreq</strong> - 
-	
                 Gives the current mem frequency
             </li>
 <li>
                 <strong>imagequality</strong> - 
-	
                 Which imagequality should be chosen by
                 OpenGL applications
             </li>
@@ -2241,21 +2231,18 @@ Note: To see the complete list of variables that are available in your version o
         <ul>
 <li>
                 <strong>status</strong> - 
-	
                 Display if battery is fully charged,
                 charging, discharging or absent (running on
                 AC)
             </li>
 <li>
                 <strong>percent</strong> - 
-	
                 Display charge of battery in percent, if
                 charging or discharging. Nothing will be displayed,
                 if battery is fully charged or absent.
             </li>
 <li>
                 <strong>time</strong> - 
-	
                 Display the time remaining until the
                 battery will be fully charged or discharged at
                 current rate. Nothing is displayed, if battery is
@@ -2853,49 +2840,40 @@ Note: To see the complete list of variables that are available in your version o
             <ul>
 <li>
                     <strong>count</strong> - 
-	
                     Total number of connections in the
                     range
                 </li>
 <li>
                     <strong>rip</strong> - 
-	
                     Remote ip address
                 </li>
 <li>
                     <strong>rhost</strong> - 
-	
                     Remote host name
                 </li>
 <li>
                     <strong>rport</strong> - 
-	
                     Remote port number
                 </li>
 <li>
                     <strong>rservice</strong> - 
-	
                     Remote service name from
                     /etc/services
                 </li>
 <li>
                     <strong>lip</strong> - 
-	
                     Local ip address
                 </li>
 <li>
                     <strong>lhost</strong> - 
-	
                     Local host name
                 </li>
 <li>
                     <strong>lport</strong> - 
-	
                     Local port number
                 </li>
 <li>
                     <strong>lservice</strong> - 
-	
                     Local service name from
                     /etc/services
                 </li>
@@ -2911,40 +2889,34 @@ Note: To see the complete list of variables that are available in your version o
 <li>
                     <strong>${tcp_portmon 6881 6999
                     count}</strong> - 
-	
                     Displays the number of connections in
                     the bittorrent port range
                 </li>
 <li>
                     <strong>${tcp_portmon 22 22 rip 0}</strong> - 
-	
                     Displays the remote host ip of the
                     first sshd connection
                 </li>
 <li>
                     <strong>${tcp_portmon 22 22 rip 9}</strong> - 
-	
                     Displays the remote host ip of the
                     tenth sshd connection
                 </li>
 <li>
                     <strong>${tcp_portmon 1 1024 rhost
                     0}</strong> - 
-	
                     Displays the remote host name of the
                     first connection on a privileged port
                 </li>
 <li>
                     <strong>${tcp_portmon 1 1024 rport
                     4}</strong> - 
-	
                     Displays the remote host port of the
                     fifth connection on a privileged port
                 </li>
 <li>
                     <strong>${tcp_portmon 1 65535 lservice
                     14}</strong> - 
-	
                     Displays the local service name of the
                     fifteenth connection in the range of all
                     ports
@@ -3347,7 +3319,6 @@ Note: To see the complete list of variables that are available in your version o
             <ul>
 <li>
                     <strong>last_update</strong> - 
-	
                     <p>The date and time stamp of the data.
                     The result depends on the URI used. For the
                     NOAA site it is date (yyyy/mm/dd) and UTC time.
@@ -3357,44 +3328,36 @@ Note: To see the complete list of variables that are available in your version o
                 </li>
 <li>
                     <strong>temperature</strong> - 
-	
 					<p>Air temperature (you can use the
                     'temperature_unit' config setting to change
 					units)</p>
                 </li>
 <li>
                     <strong>cloud_cover</strong> - 
-	
                     <p>The highest cloud cover status</p>
                 </li>
 <li>
                     <strong>pressure</strong> - 
-	
                     <p>Air pressure in millibar</p>
                 </li>
 <li>
                     <strong>wind_speed</strong> - 
-	
                     <p>Wind speed in km/h</p>
                 </li>
 <li>
                     <strong>wind_dir</strong> - 
-	
                     <p>Wind direction</p>
                 </li>
 <li>
                     <strong>wind_dir_DEG</strong> - 
-	
                     <p>Compass wind direction</p>
                 </li>
 <li>
                     <strong>humidity</strong> - 
-	
                     <p>Relative humidity in %</p>
                 </li>
 <li>
                     <strong>weather</strong> - 
-	
                     <p>Any relevant weather event (rain, snow,
                     etc.). This is not used if you are querying the
                     weather.com site since this data is aggregated
@@ -3402,7 +3365,6 @@ Note: To see the complete list of variables that are available in your version o
                 </li>
 <li>
                     <strong>icon</strong> - 
-	
                     <p>Weather icon (only for
                     www.weather.com). Can be used together with the
                     icon kit provided upon registering to their
@@ -3435,63 +3397,52 @@ Note: To see the complete list of variables that are available in your version o
             <ul>
 <li>
                     <strong>day</strong> - 
-	
 					Day of the week
 				</li>
 <li>
                     <strong>date</strong> - 
-	
 					Date, in the form MMM DD (ie. Jul 14)
 				</li>
 <li>
                     <strong>low</strong> - 
-	
 					Minimun temperature (you can use the
                     'temperature_unit' config setting to change
                     units)
 				</li>
 <li>
                     <strong>hi</strong> - 
-	
 					Maximum temperature (you can use the
                     'temperature_unit' config setting to change
                     units)
 				</li>
 <li>
                     <strong>icon</strong> - 
-	
                     Weather icon. Can be used together with the
                     icon kit provided upon registering to the weather.com
                     service
 				</li>
 <li>
                     <strong>forecast</strong> - 
-	
                     Weather forecast (sunny, rainy, etc.)
 				</li>
 <li>
                     <strong>wind_speed</strong> - 
-	
                     Wind speed in km/h
                 </li>
 <li>
                     <strong>wind_dir</strong> - 
-	
                     Wind direction
                 </li>
 <li>
                     <strong>wind_dir_DEG</strong> - 
-	
                     Compass wind direction
                 </li>
 <li>
                     <strong>humidity</strong> - 
-	
                     Relative humidity in %
                 </li>
 <li>
                     <strong>precipitation</strong> - 
-	
                     Probability of having a
 					precipitation (in %)
                 </li>
