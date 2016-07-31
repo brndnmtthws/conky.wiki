@@ -10,13 +10,13 @@ for loops are extremely useful when you need to do the same thing a number of ti
 
 there are many ways you can use the FOR operator, but the way that I use the most is like so:
 for example
-```
+```lua
 for i=1,10 do
-print (i)
+    print (i)
 end
 ```
 
-the `i=1,10` is telling the script to perform the code within the loop (everything from the **do** to the **end**) for a certain number of times
+The `i=1,10` is telling the script to perform the code within the loop (everything from the **do** to the **end**) for a certain number of times
 
 when just written as `i=1,10`, the code will be repeated 10 times for every whole number between 1 and 10, starting at 1 and ending at 10 (you can tell the code to count in different increments or even in reverse but i usually find counting by whole numbers to work)
 
@@ -66,7 +66,7 @@ then we could copy and paste the code a further 9 times and edit the x coordinat
 
 or we could use a for loop and have it do the repeats for us
 we can set our color outside of the loop as we want all our circles to be white
-```
+```lua
 cairo_set_source_rgba (cr,1,1,1,1)
 for i=1,10 do
 x=10+((i-1)*20)
@@ -74,7 +74,7 @@ cairo_arc (cr,x,10,10,0,2*math.pi)
 cairo_fill (cr)
 end
 ```
-in the above code ive separated the calculation for x out of the arc function and set a string called "x" to the value of the equation `x=10+((i-1)*20)`
+In the above code I've separated the calculation for x out of the arc function and set a string called "x" to the value of the equation `x=10+((i-1)*20)`
 
 this equation takes the value of i and subtracts 1 from it  (so our first circle is drawn at x = 10)
 it then multiplies i-1 by 20 which is the gap we want between our circles
@@ -122,7 +122,7 @@ you have to use the square brackets for this purpose
 so i called the table "somedata", so to get the first entry in the table we put: `somedata[1]`
 
 **NOTE** we can also use the square brackets to get data out of dictionary tables
-```
+```lua
 dosettings={--set table and open
 red=1,
 green=0,
@@ -158,7 +158,7 @@ in fact is is quite easy to take a look at what is in a table using a for loop
 the first thing we need to know is how many repeats we need the loop to do in order to see all the values in the table.  In the above case we know that we have put 4 values into the table, but sometimes you dont know ahead of time how many things there are in a table. 
 
 an easy way to find out is to put # in front of the table name like so
-```
+```lua
 --set blank table
 datatable={}
 --put data into table
@@ -172,9 +172,9 @@ entries=#datatable
 print (entries) --> 4 is printed to the terminal
 ```
 then we can do this
-```
+```lua
 for i=1,entries do
-print ( datatable[i] )
+    print ( datatable[i] )
 end
 ```
 
@@ -204,7 +204,7 @@ The first thing to consider is that we want to information in our cpu table to b
 **EXECUTING THE LUA SCRIPT** every conky cycle the entire  lua script is executed BUT we can write code in the lua script with conditions, using if statements for example, to control the operation of different bits of code.  We already saw this in the setup lines required by the conky main function.
 
 we used the line
-```
+```lua
 if updates>5 then
 --all the code stuff
 end--if updates>5
@@ -214,22 +214,22 @@ end--if updates>5
 conky updates are quite useful for controlling other things too.  
 
 now if we had a setup like this:
-```
+```lua
 function conky_main()
 --main conky function setup lines
-if updates>5 then
---##############################
---set blank table
-cputable={}
---put data into table
-cputable[1]=conky_parse("${cpu}")
---##############################
-end-- if updates>5
+    if updates>5 then
+        --##############################
+        --set blank table
+        cputable={}
+        --put data into table
+        cputable[1]=conky_parse("${cpu}")
+        --##############################
+        end-- if updates>5
 --main function close out lines
 end-- end main function
 ```
 
-then every cycle of conky, as long as the update number is above 5 the script is executed 
+Then every cycle of conky, as long as the update number is above 5 the script is executed 
 
 beginning "updates=6" (since updates>5) the table called "cputable" is set blank and then subsequently the cpu usage value is put into it
 
