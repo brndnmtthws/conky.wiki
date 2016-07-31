@@ -6,10 +6,10 @@
 
 we were jazzing up our bar meter we added an optional border as feature 1  and we are going to have the bar change color for feature 2
 
-to get the color change we i'll need to add a few more settings!
+To get the color change we I'll need to add a few more settings!
 most likely if you are going to set an alarm color, you'll think of red (as i did)
 so we would have to re-color our background bar also (which is also currently red)
-im feeling a little lazy so im going to go for some shorter string names, particularly for all the reds green blue and alphas coming up :)
+I'm feeling a little lazy so im going to go for some shorter string names, particularly for all the reds green blue and alphas coming up :)
 ```lua
 --set alarm value, this is the value at which bar color will change
 alarm_value=80
@@ -57,16 +57,16 @@ else
 end
 ```
 
-**how do we know its working?**
-we think that we have our code right and we expect that if our cpu% gets to 80% or more that our bar color will change from white to red but its always a good idea to check that things are working the way we expect.
+**How do we know its working?**
+We think that we have our code right and we expect that if our cpu% gets to 80% or more that our bar color will change from white to red but its always a good idea to check that things are working the way we expect.
 
-We could do something on the computer that would drive the actual cpu% reading up to 80 or above
+We could do something on the computer that would drive the actual CPU% reading up to 80 or above
 but there is an easier way
 in our settings we have the line that sets the value of `bar_value` `bar_value=tonumber(conky_parse("${cpu}"))`
 
 just edit that line and "hard code" `bar_value` to a test value like this `bar_value=80--tonumber(conky_parse("${cpu}"))`
 
-i dont like to completely replace the line with our test value as it simply harder to reinstate the line afterwards
+I don't like to completely replace the line with our test value as it simply harder to reinstate the line afterwards
 with the test value in place and the rest of the line commented out, once we are sure our feature is working
 we just delete the test value and the comments and everything is back to being operational
 
@@ -93,13 +93,13 @@ bar_in_blue=1
 bar_in_alpha=1
 ```
 since we are making some significant changes to how our colors are working i would just go ahead and delete them and replace them with the new low mid and alarm values
-i tend to like to stick to a single naming convention also which helps me to remember what i have named strings (and maybe because of some mild OCD))
+I tend to like to stick to a single naming convention also which helps me to remember what i have named strings (and maybe because of some mild OCD))
 but again, that's just me, you can call your string whatever you want to!
 
 so now we need to think about how to set up our if statement
-when cpu is between 0 and 49 we want green
-when cpu is between 50 and 79 we want yellow
-and when cpu is 80 or above we want red
+when CPU is between 0 and 49 we want green
+when CPU is between 50 and 79 we want yellow
+and when CPU is 80 or above we want red
 
 so lets put them into a statement
 ```lua
@@ -119,18 +119,18 @@ we set
 **bar_value=50** and we get a yellow bar then try
 **bar_value=80** and the bar is still yellow! and it is yellow all the way up to 100
 
-our statement seems entirely logical, but this is one of the pitfalls you can get stuck in
+Our statement seems entirely logical, but this is one of the pitfalls you can get stuck in
 to understand it we need to think about how our if statement works and we can see that the problem is in the order of our comparisons
 ```lua
 if bar_value>=mid_value then --ie if value is greater or equal to 50
     cairo_set_source_rgba (cr,mr,mg,mb,ma)--yellow (mid color)
 ```
-this first line does indeed match any number from 50 to 100 and so any cpu vale from 50 to 100 will result in a yellow bar.
+This first line does indeed match any number from 50 to 100 and so any cpu value from 50 to 100 will result in a yellow bar.
 
-the script comes to the line, takes the value of `bar_value` calculates if it is greater or equal to the value of `mid_value`
+The script comes to the line, takes the value of `bar_value` calculates if it is greater or equal to the value of `mid_value`
 if it passes the comparison, the script runs the corresponding code and then its done with the if statement
 
-only if **bar_valu** is less than 50 then the first comparison will fail and the script will move on to the next comparison
+only if **bar_value** is less than 50 then the first comparison will fail and the script will move on to the next comparison
 but of course this comparison will fail also as if a value is not greater or equal to 50 then it wont be greater or equal to 80
 
 once past the **if** and the following **elseif** the script automatically runs the code following **else** which doesn't require a comparison
