@@ -224,7 +224,7 @@ function conky_main()
         --put data into table
         cputable[1]=conky_parse("${cpu}")
         --##############################
-        end-- if updates>5
+    end-- if updates>5
 --main function close out lines
 end-- end main function
 ```
