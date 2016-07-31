@@ -9,7 +9,7 @@ These are a collection of tip and trick from issues people encountered while mak
 * [Technical] For **optimal Cairo performance** you are more likely to obtain good performance when using a loop to, for example, draw 100 boxes, 100 circles and 100 triangles each by a separated for loop (followed by a fill) than to make a single for loop and interleave them (1 rectangle, circle and triangle at a time 100 times). This is because window drawing happens on the GPU while calculations happen on the CPU. To avoid waiting on synchronisation mixing calculations and drawings is generally a good idea (the 100 rectangles can be filled by the GPU while the 100 circles are calculated by the CPU).
 
 * [Technical] Some events may trigger **extra calls** to the ```lua_draw_hook_pre/post``` hooks, eg. while dragging a window or when Conky windows overlap. This may be an issue if you want to store values every time conky updates since your lua script may be called more often and thus logging too much data. A work around is using the following function to draw, note this will only work with an ```update_interval >= 1``` because the ```os.time()``` is only accurate up to 1 second.
-```
+```lua
 --#### Setup Global Variables ####
 if tonumber(conky_parse('${updates}')) < 2 then --# don't reset these global variables when changes are made to the lua script
 	previousEpoch = os.time() --# initialize previous epoch (use to prevent graph tables from being screwed up when other windows are moved across the conky window)
