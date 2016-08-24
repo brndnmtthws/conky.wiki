@@ -17,7 +17,7 @@ displays any kind of information on your desktop.
   * [Lua](wiki/Lua-API) - **Conky**'s Lua API.
 
 ##### Specific usage
-  * [GNU Screen](wiki/GNU Screen) - **Conky** with GNU screen.
+  * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
 
 ##### Documentation for previous versions
   * [Configuration settings and variables](wiki/Legacy-Documentation) - **Conky**'s documentation for version 1.9.1 and previous versions.
