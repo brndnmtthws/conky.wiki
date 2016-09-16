@@ -2,7 +2,7 @@
    it's called *"one of the best maintained, and definitely one of the
    most useful, programs in the world of open source"*
    
-   [1]: http://www.linux-magazine.com/w3/issue/100/086-087_conky.pdf
+   [1]: https://web.archive.org/web/20131212032148/http://www.linux-magazine.com/w3/issue/100/086-087_conky.pdf
 
  * [Article about configuring Conky on Linux.com](http://www.linux.com/archive/feature/136147)
 
