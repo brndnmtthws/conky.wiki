@@ -3298,18 +3298,18 @@ Note: To see the complete list of variables that are available in your version o
             <p>For the 'URI', there are two
             possibilities:</p>
             <ul>
-<li>
-                http://weather.noaa.gov/pub/data/observations/metar/stations/</li>
-<li>
-                http://xoap.weather.com/weather/local/</li>
+<li>http://weather.noaa.gov/pub/data/observations/metar/stations/ (data no longer available, only accepted by versions 1.10.4 and earlier)</li>
+<li>http://tgftp.nws.noaa.gov/data/observations/metar/stations/ (only accepted by versions 1.10.5 and later)</li>
+                
+<li>http://xoap.weather.com/weather/local/</li>
 </ul>
-            <p>The first one is free to use but the second
+            <p>The first ones are free to use but the weather.com one
             requires you to register and obtain your partner ID and
             license key. These two must be written, separated by a
             space, into a file called .xoaprc which needs to be
             placed into your home directory.</p>
             <p>'locID' must be a valid location identifier for
-            the required uri. For the NOAA site this must be a
+            the required uri. For the NOAA sites this must be a
             valid ICAO (see for instance
             https://pilotweb.nas.faa.gov/qryhtml/icao/). For the
             weather.com site this must be a valid location ID (see
