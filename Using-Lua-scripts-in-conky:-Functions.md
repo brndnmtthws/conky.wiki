@@ -5,89 +5,89 @@
 # Turn our code into a function
 
 take the example of the bar indicator with all the features we added and the entire lua script might look something like this
-```
+```lua
 --[[this lua script draws vertical bar indicators]]
 
 require 'cairo'
 
 function conky_main()
-if conky_window == nil then return end
-local cs = cairo_xlib_surface_create(conky_window.display, conky_window.drawable, conky_window.visual, conky_window.width, conky_window.height)
-cr = cairo_create(cs)
-local updates=tonumber(conky_parse('${updates}'))
-if updates>5 then
---#########################################################################################################
---SETTINGS FOR INDICATOR BAR
-bar_bottom_left_x= 100
-bar_bottom_left_y= 100
-bar_width= 30
-bar_height= 100
-bar_value=tonumber(conky_parse("${cpu}"))
-bar_max_value=100
---set bar background colors, 0.5,0.5,0.5,1 = fully opaque grey
-bar_bg_red=0.5
-bar_bg_green=0.5
-bar_bg_blue=0.5
-bar_bg_alpha=1
---bar border settings
-bar_border=1 --set 1 for border or 0 for no border
---set border color rgba
-border_red=0
-border_green=1
-border_blue=1
-border_alpha=1
---set border thickness
-border_width=10
---color change
---set value for first color change, low cpu usage to mid cpu usage
-mid_value=50
---set "low" cpu usage color and alpha, ie bar color below 50% - 0,1,0,1=fully opaque green
-lr,lg,lb,la=0,1,0,1
---set "mid" cpu usage color, between 50 and 79 - 1,1,0,1=fully opaque yellow
-mr,mg,mb,ma=1,1,0,1
---set alarm value, this is the value at which bar color will change
-alarm_value=80
---set alarm bar color, 1,0,0,1 = red fully opaque
-ar,ag,ab,aa=1,0,0,1
---end of settings
---draw bar
---draw background
-cairo_set_source_rgba (cr,bar_bg_red,bar_bg_green,bar_bg_blue,bar_bg_alpha)
-cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-bar_height)
-cairo_fill (cr)
---draw indicator
-if bar_value>=alarm_value then --ie if value is greater or equal to 50
-cairo_set_source_rgba (cr,ar,ag,ab,aa)--yellow
-elseif bar_value>=mid_value then --ie if bar_value is greater or equal to 80
-cairo_set_source_rgba (cr,mr,mg,mb,ma)--red
-else
-cairo_set_source_rgba (cr,lr,lg,lb,la)--green
-end
-scale=bar_height/bar_max_value
-indicator_height=scale*bar_value
-cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-indicator_height)
-cairo_fill (cr)
---draw border
-cairo_set_source_rgba (cr,border_red,border_green,border_blue,border_alpha)
-cairo_set_line_width (cr,border_width)
-border_bottom_left_x=bar_bottom_left_x-(border_width/2)
-border_bottom_left_y=bar_bottom_left_y+(border_width/2)
-brec_width=bar_width+border_width
-brec_height=bar_height+border_width--remember that we need to make this value negative at some point because we are drawing up
-cairo_rectangle (cr,border_bottom_left_x,border_bottom_left_y,brec_width,-brec_height)
-cairo_stroke (cr)
---#########################################################################################################
-end-- if updates>5
-cairo_destroy(cr)
-cairo_surface_destroy(cs)
-cr=nil
+  if conky_window == nil then return end
+  local cs = cairo_xlib_surface_create(conky_window.display, conky_window.drawable, conky_window.visual, conky_window.width, conky_window.height)
+  cr = cairo_create(cs)
+  local updates=tonumber(conky_parse('${updates}'))
+  if updates>5 then
+    --#########################################################################################################
+    --SETTINGS FOR INDICATOR BAR
+    bar_bottom_left_x= 100
+    bar_bottom_left_y= 100
+    bar_width= 30
+    bar_height= 100
+    bar_value=tonumber(conky_parse("${cpu}"))
+    bar_max_value=100
+    --set bar background colors, 0.5,0.5,0.5,1 = fully opaque grey
+    bar_bg_red=0.5
+    bar_bg_green=0.5
+    bar_bg_blue=0.5
+    bar_bg_alpha=1
+    --bar border settings
+    bar_border=1 --set 1 for border or 0 for no border
+    --set border color rgba
+    border_red=0
+    border_green=1
+    border_blue=1
+    border_alpha=1
+    --set border thickness
+    border_width=10
+    --color change
+    --set value for first color change, low cpu usage to mid cpu usage
+    mid_value=50
+    --set "low" cpu usage color and alpha, ie bar color below 50% - 0,1,0,1=fully opaque green
+    lr,lg,lb,la=0,1,0,1
+    --set "mid" cpu usage color, between 50 and 79 - 1,1,0,1=fully opaque yellow
+    mr,mg,mb,ma=1,1,0,1
+    --set alarm value, this is the value at which bar color will change
+    alarm_value=80
+    --set alarm bar color, 1,0,0,1 = red fully opaque
+    ar,ag,ab,aa=1,0,0,1
+    --end of settings
+    --draw bar
+    --draw background
+    cairo_set_source_rgba (cr,bar_bg_red,bar_bg_green,bar_bg_blue,bar_bg_alpha)
+    cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-bar_height)
+    cairo_fill (cr)
+    --draw indicator
+    if bar_value>=alarm_value then --ie if value is greater or equal to 50
+      cairo_set_source_rgba (cr,ar,ag,ab,aa)--yellow
+    elseif bar_value>=mid_value then --ie if bar_value is greater or equal to 80
+      cairo_set_source_rgba (cr,mr,mg,mb,ma)--red
+    else
+      cairo_set_source_rgba (cr,lr,lg,lb,la)--green
+    end
+    scale=bar_height/bar_max_value
+    indicator_height=scale*bar_value
+    cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-indicator_height)
+    cairo_fill (cr)
+    --draw border
+    cairo_set_source_rgba (cr,border_red,border_green,border_blue,border_alpha)
+    cairo_set_line_width (cr,border_width)
+    border_bottom_left_x=bar_bottom_left_x-(border_width/2)
+    border_bottom_left_y=bar_bottom_left_y+(border_width/2)
+    brec_width=bar_width+border_width
+    brec_height=bar_height+border_width--remember that we need to make this value negative at some point because we are drawing up
+    cairo_rectangle (cr,border_bottom_left_x,border_bottom_left_y,brec_width,-brec_height)
+    cairo_stroke (cr)
+    --#########################################################################################################
+    end-- if updates>5
+  cairo_destroy(cr)
+  cairo_surface_destroy(cs)
+  cr=nil
 end-- end main function
 ```
 we can run the script from conky by adding these lines to the conkyrc
-```
+```lua
 conky.config = {
-lua_load = '/path-to-file/filename.lua',
-lua_draw_hook_post  = 'main',
+  lua_load = '/path-to-file/filename.lua',
+  lua_draw_hook_post  = 'main',
 };
 
 conky.text = [[ ]];
@@ -127,9 +127,9 @@ so all you need for other functions is to
  * end the function
 
 here is an example of a simple function
-```
+```lua
 function multiply(number)
-return number*2
+  return number*2
 end
 ```
 this function accepts a number and returns the result of that number multiplied by 2 
@@ -138,18 +138,18 @@ this function accepts a number and returns the result of that number multiplied 
 
 so how do we use the function i just wrote?
 lets say that we put it under the main function we would have a script like so
-```
+```lua
 function conky_main()
-*setup lines*
---#######################
-result=multiply(16)
-print (result)
---#######################
-*close out lines
+  *setup lines*
+  --#######################
+  result=multiply(16)
+  print (result)
+  --#######################
+  *close out lines
 end-- main function
 
 function multiply(number)
-return number*2
+  return number*2
 end
 ```
 
@@ -177,11 +177,11 @@ A function doesn't have to return a value, they can be used for as many differen
 
 so we can start our new function, and we will go and start the function below our main function
 we might as well put our "end" in there too, and comment it so we dont forget what its for :)
-```
+```lua
 function indicator_bar()
---############################
---insert function code
---############################
+  --############################
+  --insert function code
+  --############################
 end--of bar_indicator function
 ```
 now we need to think about what code are going to put into our function?
@@ -195,83 +195,83 @@ the point of making the function is that we want to be able to send our function
 we can just go ahead and cut the code out of the main conky function and paste it into the `indicator_bar` function
 
 once separated, the code would look something like this:
-```
+```lua
 function conky_main()
-*setup lines*
---#######################
---SETTINGS FOR INDICATOR BAR
-bar_bottom_left_x= 100
-bar_bottom_left_y= 100
-bar_width= 30
-bar_height= 100
-bar_value=tonumber(conky_parse("${cpu}"))
-bar_max_value=100
---set bar background colors, 0.5,0.5,0.5,1 = fully opaque grey
-bar_bg_red=0.5
-bar_bg_green=0.5
-bar_bg_blue=0.5
-bar_bg_alpha=1
---bar border settings
-bar_border=1 --set 1 for border or 0 for no border
---set border color rgba
-border_red=0
-border_green=1
-border_blue=1
-border_alpha=1
---set border thickness
-border_width=10
---color change
---set value for first color change, low cpu usage to mid cpu usage
-mid_value=50
---set "low" cpu usage color and alpha, ie bar color below 50% - 0,1,0,1=fully opaque green
-lr,lg,lb,la=0,1,0,1
---set "mid" cpu usage color, between 50 and 79 - 1,1,0,1=fully opaque yellow
-mr,mg,mb,ma=1,1,0,1
---set alarm value, this is the value at which bar color will change
-alarm_value=80
---set alarm bar color, 1,0,0,1 = red fully opaque
-ar,ag,ab,aa=1,0,0,1
---end of settings
---#######################
-*close out lines
+  *setup lines*
+  --#######################
+  --SETTINGS FOR INDICATOR BAR
+  bar_bottom_left_x= 100
+  bar_bottom_left_y= 100
+  bar_width= 30
+  bar_height= 100
+  bar_value=tonumber(conky_parse("${cpu}"))
+  bar_max_value=100
+  --set bar background colors, 0.5,0.5,0.5,1 = fully opaque grey
+  bar_bg_red=0.5
+  bar_bg_green=0.5
+  bar_bg_blue=0.5
+  bar_bg_alpha=1
+  --bar border settings
+  bar_border=1 --set 1 for border or 0 for no border
+  --set border color rgba
+  border_red=0
+  border_green=1
+  border_blue=1
+  border_alpha=1
+  --set border thickness
+  border_width=10
+  --color change
+  --set value for first color change, low cpu usage to mid cpu usage
+  mid_value=50
+  --set "low" cpu usage color and alpha, ie bar color below 50% - 0,1,0,1=fully opaque green
+  lr,lg,lb,la=0,1,0,1
+  --set "mid" cpu usage color, between 50 and 79 - 1,1,0,1=fully opaque yellow
+  mr,mg,mb,ma=1,1,0,1
+  --set alarm value, this is the value at which bar color will change
+  alarm_value=80
+  --set alarm bar color, 1,0,0,1 = red fully opaque
+  ar,ag,ab,aa=1,0,0,1
+  --end of settings
+  --#######################
+  *close out lines
 end-- main function
 
 
 function indicator_bar()
---############################
---draw bar
---draw background
-cairo_set_source_rgba(cr,bar_bg_red,bar_bg_green,bar_bg_blue,bar_bg_alpha)
-cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-bar_height)
-cairo_fill (cr)
---draw indicator
-if bar_value>=alarm_value then --ie if value is greater or equal to 50
-cairo_set_source_rgba (cr,ar,ag,ab,aa)--yellow
-elseif bar_value>=mid_value then --ie if bar_value is greater or equal to 80
-cairo_set_source_rgba (cr,mr,mg,mb,ma)--red
-else
-cairo_set_source_rgba (cr,lr,lg,lb,la)--green
-end
-scale=bar_height/bar_max_value
-indicator_height=scale*bar_value
-cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-indicator_height)
-cairo_fill (cr)
---draw border
-cairo_set_source_rgba (cr,border_red,border_green,border_blue,border_alpha)
-cairo_set_line_width (cr,border_width)
-border_bottom_left_x=bar_bottom_left_x-(border_width/2)
-border_bottom_left_y=bar_bottom_left_y+(border_width/2)
-brec_width=bar_width+border_width
-brec_height=bar_height+border_width--remember that we need to make this value negative at some point because we are drawing up
-cairo_rectangle (cr,border_bottom_left_x,border_bottom_left_y,brec_width,-brec_height)
-cairo_stroke (cr)
---############################
+  --############################
+  --draw bar
+  --draw background
+  cairo_set_source_rgba(cr,bar_bg_red,bar_bg_green,bar_bg_blue,bar_bg_alpha)
+  cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-bar_height)
+  cairo_fill (cr)
+  --draw indicator
+  if bar_value>=alarm_value then --ie if value is greater or equal to 50
+    cairo_set_source_rgba (cr,ar,ag,ab,aa)--yellow
+  elseif bar_value>=mid_value then --ie if bar_value is greater or equal to 80
+    cairo_set_source_rgba (cr,mr,mg,mb,ma)--red
+  else
+    cairo_set_source_rgba (cr,lr,lg,lb,la)--green
+  end
+  scale=bar_height/bar_max_value
+  indicator_height=scale*bar_value
+  cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-indicator_height)
+  cairo_fill (cr)
+  --draw border
+  cairo_set_source_rgba (cr,border_red,border_green,border_blue,border_alpha)
+  cairo_set_line_width (cr,border_width)
+  border_bottom_left_x=bar_bottom_left_x-(border_width/2)
+  border_bottom_left_y=bar_bottom_left_y+(border_width/2)
+  brec_width=bar_width+border_width
+  brec_height=bar_height+border_width--remember that we need to make this value negative at some point because we are drawing up
+  cairo_rectangle (cr,border_bottom_left_x,border_bottom_left_y,brec_width,-brec_height)
+  cairo_stroke (cr)
+  --############################
 end--of bar_indicator function
 ```
 
 the next thing is to think about how we get the settings information inside the `conky_main` function to the bar drawing code inside the `indicator_bar` function
 we do this using curly brackets
-```
+```lua
 --we call the function in the main function like so
 indicator_bar(information to send to the function)
 
@@ -286,7 +286,7 @@ the same strings that we set in the settings part,
 
 we can write them in one line between our curved brackets separating each string from the next by a comma
 these are the strings that `indicator_bar` needs to receive to work properly so we can write the following:
-```
+```lua
 function indicator_bar(bar_bottom_left_x,bar_bottom_left_y,bar_width,bar_height,bar_value,bar_max_value,bar_bg_red,bar_bg_green,bar_bg_blue,bar_bg_alpha,bar_border,border_red,border_green,border_blue,border_alpha,border_width,mid_value,lr,lg,lb,la,mr,mg,mb,ma,alarm_value,ar,ag,ab,aa)
 ```
 that is our indicator_bar function finished.
@@ -298,7 +298,7 @@ in our function the code takes the value for `bar_bg_red` directly from the stri
 the same goes for all the other string values that the code needs
 
 so when we call the function inside `conky_main`, these are the things that we need to send
-```
+```lua
 indicator_bar(bar_bottom_left_x,bar_bottom_left_y,bar_width,bar_height,bar_value,bar_max_value,bar_bg_red,bar_bg_green,bar_bg_blue,bar_bg_alpha,bar_border,border_red,border_green,border_blue,border_alpha,border_width,mid_value,lr,lg,lb,la,mr,mg,mb,ma,alarm_value,ar,ag,ab,aa)
 ```
 **NOTE** when sending the information in the function call above there are several ways we can go about it
