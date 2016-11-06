@@ -94,5 +94,5 @@ $ git push origin HEAD
 [![screenshot](http://i67.tinypic.com/2rr2908.jpg)](http://i63.tinypic.com/2n1x8io.jpg)
 * [WUtemp.py](https://gist.github.com/doyousketch2/17602c59cdd500888e7e89ab5a30237c)
 * [ScratchMessages.py](https://gist.github.com/doyousketch2/c25ee559dccd1dcfee0a4a0bba40b692)
-* [conkyrc](https://gist.githubusercontent.com/doyousketch2/ffbb1692156b4e6a05d6431b3aaca998/raw/cde4dbf6386849111eda988cbe98382c126a72c7/conky.conf)
+* [conky.config](https://gist.githubusercontent.com/doyousketch2/ffbb1692156b4e6a05d6431b3aaca998/raw/cde4dbf6386849111eda988cbe98382c126a72c7/conky.conf)
 
