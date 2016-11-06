@@ -91,8 +91,8 @@ $ git push origin HEAD
 [![screenshot](configs/dlab/screenshot-thumb.png)](configs/dlab/screenshot.png)
 
 ### doyousketch2
-[![screenshot](http://i67.tinypic.com/2rr2908.jpg)](http://i63.tinypic.com/2n1x8io.jpg)
+[![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
 * [WUtemp.py](https://gist.github.com/doyousketch2/17602c59cdd500888e7e89ab5a30237c)
 * [ScratchMessages.py](https://gist.github.com/doyousketch2/c25ee559dccd1dcfee0a4a0bba40b692)
-* [conky.conf](https://gist.githubusercontent.com/doyousketch2/ffbb1692156b4e6a05d6431b3aaca998/raw/cde4dbf6386849111eda988cbe98382c126a72c7/conky.conf)
+* [conky.conf](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/conky.conf)
 
