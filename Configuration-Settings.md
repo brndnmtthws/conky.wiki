@@ -44,7 +44,7 @@ Example:
 conky.config={
 update_interval=10,
 out_to_console=true,
-out_to_stderr=false,
+out_to_stderr="no",
 template0 = [[${top_mem name \1}${alignr}${top_mem mem \1}%]]
 };
 ```
