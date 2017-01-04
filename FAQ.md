@@ -94,12 +94,14 @@ with the following line:
     ${texeci 3600 feh --bg-scale "`grep 'wallpaper=' ~/.kde/share/config/plasma-appletsrc | tail -n1 | tail --bytes=+11`"}
 
 
-## Where did the default .conkyrc go? I ran Conky and looked in my home directory, and I couldn't find it!
+## Where is conky.conf?
 
-No `.conkyrc` is created by default. In the Conky tarball there is a
-file called conkyrc.sample.gz (Which will be installed on some
-distributions in `/usr/share/doc/conky-*/`). Also, check
-[the screenshots page](Screenshots) for more examples.
+No `conky.conf` is created automatically. To create the default one, run:
+````bash
+mkdir -p ~/.config/conky
+conky -C > ~/.config/conky/conky.conf
+````
+Also check [[User Configs]] for more examples.
 
 
 ## Is it possible to make Conky read two config files?
