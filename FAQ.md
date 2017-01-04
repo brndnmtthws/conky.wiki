@@ -37,7 +37,7 @@ window. Because of this, Conky has two options available to get around
 this problem:
 
 * You can try [enabling double-buffer](#Double buffer isn't working!)
-  by adding `double_buffer yes` to your `~/.conkyrc` file. Conky's
+  by adding `double_buffer = true` to your `conky.conf` file. Conky's
   double-buffer option uses the X double-buffer extension to provide a
   flicker-free Conky.
   When you have problems with a disappearing conky or desktop use this
@@ -88,7 +88,7 @@ such as [qiv][qiv], "esetroot" which is included with [Eterm][eterm] ,
 [fluxbox]: http://www.fluxbox.org
 [feh]: http://linuxbrit.co.uk/feh/
 
-Specifically, for KDE4 you could call feh from inside your `.conkyrc`
+Specifically, for KDE4 you could call feh from inside your `conky.conf`
 with the following line:
 
     ${texeci 3600 feh --bg-scale "`grep 'wallpaper=' ~/.kde/share/config/plasma-appletsrc | tail -n1 | tail --bytes=+11`"}
@@ -109,8 +109,8 @@ Also check [[User Configs]] for more examples.
 No, it's not possible. However, you can have two or more instances of
 Conky running at the same time with different config files, e.g.
 
-    conky -c ~/.conkyrc1
-    conky -c ~/.conkyrc2
+    conky -c ~/.config/conky/conky1.conf
+    conky -c ~/.config/conky/conky2.conf
 
 You might consider launching it in its own window (`-o` arg) in this case.
 
