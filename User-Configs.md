@@ -2,31 +2,26 @@ When your conky config is finished you can spread the love! Share them on sites 
 
 ## Adding your configuration to this list
 
-```bash
-# clone the wiki
-$ git clone git@github.com:brndnmtthws/conky.wiki.git
-$ cd conky.wiki/configs
+Upload your `conky.conf`, any other scripts that might be needed,
+a screenshot, and a thumbnail of the screenshot to a public place such as
+[GitHub Gist](https://gist.github.com/).
 
-# add your conkyrc, a screenshot and any other scripts that might be
-# needed. Make sure that your screenshots is called screenshot.png and
-# that you put all files in a sub-directory.
-
-# create a thumbnail
-$ make $username/screenshot-thumb.png
-
-# add your config to ../User-Configs.md. Example
-# [![screenshot](configs/$username/screenshot-thumb.png)](configs/$username/screenshot.png)
-# * [conkyrc](configs/$username/script.lua)
-# * [script.lua](configs/$username/script.lua)
-
-# commit and push
-$ git add $username ../User-Configs.md
-$ git commit -m 'conky is awesome because of people like me' 
-$ git push origin HEAD
+Click "edit" in the top-right corner of this page, and add your config. Example:
+```markdown
+[![screenshot](https://example.com/screenshot-thumb.png)](https://example.com/screenshot.png)
+* [conky.conf](https://example.com/conky.conf)
+* [script.lua](https://example.com/script.lua)
 ```
 
-
 ## Contributed configs
+
+### doyousketch2
+[![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
+* [WUtemp.py](https://gist.github.com/doyousketch2/17602c59cdd500888e7e89ab5a30237c)
+* [ScratchMessages.py](https://gist.github.com/doyousketch2/c25ee559dccd1dcfee0a4a0bba40b692)
+* [conky.conf](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/conky.conf)
+
+## Contributed configs (old conkyrc format)
 
 ### brenden
 [![screenshot](configs/brenden/screenshot-thumb.png)](configs/brenden/screenshot.png)
@@ -85,14 +80,3 @@ $ git push origin HEAD
 ### citi
 [![screenshot](configs/citi/screenshot-thumb.png)](configs/citi/screenshot.png)
 * [conkyrc](configs/citi/conkyrc)
-
-
-### dlab
-[![screenshot](configs/dlab/screenshot-thumb.png)](configs/dlab/screenshot.png)
-
-### doyousketch2
-[![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
-* [WUtemp.py](https://gist.github.com/doyousketch2/17602c59cdd500888e7e89ab5a30237c)
-* [ScratchMessages.py](https://gist.github.com/doyousketch2/c25ee559dccd1dcfee0a4a0bba40b692)
-* [conky.conf](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/conky.conf)
-
