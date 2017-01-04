@@ -4,7 +4,7 @@ When your conky config is finished you can spread the love! Share them on sites 
 
 ```bash
 # clone the wiki
-$ git clone git@github.com:gvalkov/conky.wiki.git
+$ git clone git@github.com:brndnmtthws/conky.wiki.git
 $ cd conky.wiki/configs
 
 # add your conkyrc, a screenshot and any other scripts that might be
