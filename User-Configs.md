@@ -23,6 +23,8 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs (old conkyrc format)
 
+You will have to [convert](Convert to new 1.10 syntax) these files to the new `conky.conf` format.
+
 ### brenden
 [![screenshot](configs/brenden/screenshot-thumb.png)](configs/brenden/screenshot.png)
 * [conkyrc](configs/brenden/conkyrc)
