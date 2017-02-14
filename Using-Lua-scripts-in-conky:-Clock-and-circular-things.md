@@ -1,15 +1,17 @@
 # Using Lua scripts in conky (Part 12)
-
+```lua
+-- TODO: spell/grammar check and polish
+```
 ---
 
 ## Clock and circular things
 ### Part 1
 
-in this section im going to go through the code to get an analogue style clock in conky
+In this section I'm going to go through the code to get an analogue style clock in conky
 
-and as always to start with you need to think about what you want it to look like...
+And as always to start with you need to think about what you want it to look like...
 
-lets keep it simple and have a thin white circle on the outside, 
+Let's keep it simple and have a thin white circle on the outside, 
 marks for the positions of the hours around the face just on the inside of the circle
      marks will be short white lines
 3 hands, hours and minutes in white
@@ -17,7 +19,7 @@ marks for the positions of the hours around the face just on the inside of the c
      second hand in red
      also keeping with convention in the order in which you see the hands
 
-lets thing about some of the specifics
+Let's thing about some of the specifics.
 
 we want to be able to configure clock total diameter
       and set the line width for the outline
@@ -31,7 +33,7 @@ we can draw a circle easy enough
 and we will start that in the main function
 and we can start to separate our settings from our drawing code
 
-```
+```lua
 function conky_main
 --main function setup lines ##########
 ##########################
@@ -81,8 +83,7 @@ fixed... fire it up!  success!  i have a white circle
 the amended code...
 ```
 function conky_main
---main function setup lines ##########
-##########################
+--main function setup lines ####################################
 --CLOCK SETTINGS
 clock_radius=60
 clock_centerx=100
@@ -97,22 +98,21 @@ cairo_set_source_rgba (cr,cbr,cbg,cbb,cba)
 cairo_set_line_width (cr,clock_border_width)
 cairo_arc (cr,clock_centerx,clock_centery,clock_radius,0,2*math.pi)
 cairo_stroke (cr)
-##########################
---main function close out lines
+--main function close out lines ##########################
 end--of main function
 ```
 
-**NEXT** lets get our hour marks in there i think its easiest to get the static things done first
+**NEXT** let's get our hour marks in there. I think its easiest to get the static things done first.
 
-we want our marks to look like the kind of marks you would see on a real analogue clock
-as if they were radiating out from the middle of the circle to the edges like this
-[Clock Template](http://www.clker.com/clipart-clock-face-no-hands-.html)
+We want our marks to look like the kind of marks you would see on a real analogue clock
+as if they were radiating out from the middle of the circle to the edges (like this
+[clock template](http://www.clker.com/clipart-clock-face-no-hands-.html)).
 
 **THIS** is how we are going to do it
-i use this bit of code **A LOT**  what it does is allow you to specify a center point and a radius and then calculates for you the coordinates of any point, defined by degrees, around that circle
+I use this bit of code **A LOT**. What it does is allow you to specify a center point and a radius and then calculates for you the coordinates of any point, defined by degrees, around that circle
 
-i like to use the the code like this
-```
+I like to use the the code like this
+```lua
 point=(math.pi/180)*degree
 x=0+radius*(math.sin(point))
 y=0-radius*(math.cos(point))
@@ -231,7 +231,7 @@ and so on...
 remember that we need to apply this code in 2 positions, one to set degrees to get the start points, one to set degrees to set the end points
 
 **SO**
-```
+```lua
 --stuff that can be moved outside of the loop, needs only be set once
 --calculate end and start radius for marks
 m_end_rad=clock_radius-b_to_m
