@@ -1,6 +1,6 @@
 # Default Config
 
-```
+```lua
 conky.config = {
     alignment = 'top_left',
     background = false,
@@ -59,7 +59,7 @@ ${color lightgrey} ${top name 4} ${top pid 4} ${top cpu 4} ${top mem 4}
 ]]
 ```
 # Default config (No X11)
-```
+```lua
 conky.config = {
 	background = false,
 	cpu_avg_samples = 2,
@@ -93,7 +93,7 @@ Name              PID   CPU%   MEM%
 ```
 
 # Default config (dfly-smp)
-```
+```lua
 conky.config = {
     alignment = 'bottom_left',
     background = false,
