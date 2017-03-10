@@ -14,6 +14,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ```
 
 ## Contributed configs
+### Carelli
+[![screenshot](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli-thumb.png)](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli.png)
+* [conky.conf](https://github.com/antoniocarelli/Conky/blob/master/conky_carelli.conf)
+* [Conky Icons](https://github.com/antoniocarelli/Conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
 
 ### doyousketch2
 [![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
