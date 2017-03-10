@@ -15,11 +15,6 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs
 
-### Carelli
-[![screenshot](https://drive.google.com/open?id=0By7LejU2AzQKNEJqZkRfQ1Bsemc)](https://drive.google.com/open?id=0By7LejU2AzQKX05tV1JYamRSZ1E)
-* [conky.conf](https://drive.google.com/open?id=0By7LejU2AzQKZDFRdVNWNzdLSVk)
-* [Conky Icons](https://drive.google.com/open?id=0By7LejU2AzQKdnAzYm5NY0ZyTG8)
-
 ### doyousketch2
 [![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
 * [WUtemp.py](https://gist.github.com/doyousketch2/17602c59cdd500888e7e89ab5a30237c)
