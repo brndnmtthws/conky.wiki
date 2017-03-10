@@ -196,12 +196,7 @@ Note: To see the complete list of settings that are available in your version of
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">display</td>
-<td>Specify an X display to connect to.
-</td>
-</tr>
-<tr bgcolor="#b4cdcd">
-<td align="center">xinerama_head</td>
-<td>Specify a Xinerama head.
+<td>Specify an X display to connect to. See also xinerama_head.
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -427,19 +422,20 @@ Note: To see the complete list of settings that are available in your version of
 <td>Port of MPD server
 </td>
 </tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">music_player_interval</td>
+<td>Music player thread update interval (defaults to
+        Conky's update interval)
+</td>
+</tr>
+<tr bgcolor="#fffafa">
+<td align="center">mysql_db</td>
+<td>MySQL database to use. Defaults to mysql
+</td>
+</tr>
 <tr bgcolor="#fffafa">
 <td align="center">mysql_host</td>
 <td>Host of MySQL server. Defaults to localhost
-</td>
-</tr>
-<tr bgcolor="#b4cdcd">
-<td align="center">mysql_port</td>
-<td>Port of MySQL server. Defaults to the default mysql port
-</td>
-</tr>
-<tr bgcolor="#fffafa">
-<td align="center">mysql_user</td>
-<td>MySQL user name to use when connecting to the server. Defaults to your username
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -449,14 +445,13 @@ Note: To see the complete list of settings that are available in your version of
 </td>
 </tr>
 <tr bgcolor="#fffafa">
-<td align="center">mysql_db</td>
-<td>MySQL database to use. Defaults to mysql
+<td align="center">mysql_port</td>
+<td>Port of MySQL server. Defaults to the default mysql port
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
-<td align="center">music_player_interval</td>
-<td>Music player thread update interval (defaults to
-        Conky's update interval)
+<td align="center">mysql_user</td>
+<td>MySQL user name to use when connecting to the server. Defaults to your username
 </td>
 </tr>
 <tr bgcolor="#fffafa">
@@ -522,6 +517,19 @@ Note: To see the complete list of settings that are available in your version of
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
+<td align="center">own_window_argb_value</td>
+<td>When ARGB visuals are enabled, this use this to modify the alpha value used.  Valid range is 0-255, where 0 is 0% opacity, and 255 is 100% opacity.
+</td>
+</tr>
+<tr bgcolor="#fffafa">
+<td align="center">own_window_argb_visual</td>
+<td>Boolean, use ARGB visual? ARGB can be used for real
+			transparency, note that a composite manager is required for real
+			transparency.  This option will not work as desired (in most cases)
+			in conjunction with 'own_window_type override'.
+</td>
+</tr>
+<tr bgcolor="#b4cdcd">
 <td align="center">own_window_class</td>
 <td>Manually set the WM_CLASS name. Defaults to
         "Conky".
@@ -551,19 +559,7 @@ Note: To see the complete list of settings that are available in your version of
         "conky (&lt;hostname&gt;)".
 </td>
 </tr>
-<tr bgcolor="#b4cdcd">
-<td align="center">own_window_argb_visual</td>
-<td>Boolean, use ARGB visual? ARGB can be used for real
-			transparency, note that a composite manager is required for real
-			transparency.  This option will not work as desired (in most cases)
-			in conjunction with 'own_window_type override'.
-</td>
-</tr>
-<tr bgcolor="#fffafa">
-<td align="center">own_window_argb_value</td>
-<td>When ARGB visuals are enabled, this use this to modify the alpha value used.  Valid range is 0-255, where 0 is 0% opacity, and 255 is 100% opacity.
-</td>
-</tr>
+
 <tr bgcolor="#b4cdcd">
 <td align="center">own_window_transparent</td>
 <td>Boolean, set transparency? If ARGB visual is enabled, sets
@@ -723,6 +719,11 @@ Note: To see the complete list of settings that are available in your version of
 <td align="center">xftalpha</td>
 <td>Alpha of Xft font. Must be a value at or between
         1 and 0.
+</td>
+</tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">xinerama_head</td>
+<td>Specify a Xinerama head. See also display.
 </td>
 </tr>
 </table></body>
