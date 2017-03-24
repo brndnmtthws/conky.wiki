@@ -14,6 +14,12 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ```
 
 ## Contributed configs
+### philosophos
+[![screenshot](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!50p)]
+(http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!90p)
+* [conky.conf](https://github.com/philosophos/conky.conf/blob/master/conky.conf)
+* [conky-net.conf](https://github.com/philosophos/conky.conf/blob/master/conky-net.conf)
+
 ### Carelli
 [![screenshot](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli-thumb.png)](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli.png)
 * [conky.conf](https://github.com/antoniocarelli/Conky/blob/master/conky_carelli.conf)
