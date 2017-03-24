@@ -15,8 +15,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs
 ### philosophos
-[![screenshot](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!30p)]
-(http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!90p)
+[![screenshot](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!30p)](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!90p)
 * [conky.conf](https://github.com/philosophos/conky.conf/blob/master/conky.conf)
 * [conky-net.conf](https://github.com/philosophos/conky.conf/blob/master/conky-net.conf)
 
