@@ -35,8 +35,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [ScratchMessages.py](https://gist.github.com/doyousketch2/c25ee559dccd1dcfee0a4a0bba40b692)
 * [conky.conf](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/conky.conf)
 
-## Corky Example
-
+### Corky Example
 [![screenshot](https://gist.githubusercontent.com/qoeb/e871fbefb34d574ab9f8e866a37899c2/raw/a11953c1ed8f137bc640b4faa7cafbc96f808b13/conky-thumb.png)](https://gist.githubusercontent.com/qoeb/e871fbefb34d574ab9f8e866a37899c2/raw/a11953c1ed8f137bc640b4faa7cafbc96f808b13/conky.png)
 * [conky.conf](https://gist.githubusercontent.com/qoeb/e871fbefb34d574ab9f8e866a37899c2/raw/a11953c1ed8f137bc640b4faa7cafbc96f808b13/conky.conf)
 * [Corky Lua modules](https://gitlab.com/goeb/corky/)
