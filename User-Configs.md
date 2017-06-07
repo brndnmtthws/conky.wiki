@@ -40,6 +40,11 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky.conf](https://gist.githubusercontent.com/qoeb/e871fbefb34d574ab9f8e866a37899c2/raw/a11953c1ed8f137bc640b4faa7cafbc96f808b13/conky.conf)
 * [Corky Lua modules](https://gitlab.com/goeb/corky/)
 
+### Conky with Font Awesome
+[![screenshot](https://github.com/andrea-rosa/conky-config/blob/master/screenshot-thumb.png)](https://github.com/andrea-rosa/conky-config/blob/master/screenshot.png)
+* [conky.conf](https://raw.githubusercontent.com/andrea-rosa/conky-config/master/conky.conf)
+* [fontawesome-webfont.ttf](https://github.com/FortAwesome/Font-Awesome/blob/master/fonts/fontawesome-webfont.ttf?raw=true)
+
 ## Contributed configs (old conkyrc format)
 
 You will have to [convert](Convert to new 1.10 syntax) these files to the new `conky.conf` format.
