@@ -16,12 +16,12 @@ lua_draw_hook
 ```
 these come in the `conky.config={ ... }` section.
 
-`lua_load` is where you give conky the location of the script to use
+`lua_load` is pretty easy to understand, it is used to  give conky the location of the script it will use,
+e.g.
 
-eg. `lua_load  = '/home/username/scripts/script.lua'`
+`lua_load  = '/home/username/scripts/script.lua'`.
 
-so that one is pretty easy to understand
-the second line `lua_draw_hook` (can be `lua_draw_hook_pre` or `lua_draw_hook_post`)
+The second line `lua_draw_hook` (can be `lua_draw_hook_pre` or `lua_draw_hook_post`)
 tells conky which function to run from the lua script that was loaded.
 
 This takes a little more explanation.
