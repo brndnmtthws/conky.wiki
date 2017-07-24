@@ -75,3 +75,13 @@ If you don't have X11 support, remove the lines:
 
  * Try running screen and see if it works, conky should refresh every 5 seconds and it should display at the right-bottom corner.
 
+## Awesome 4.0
+
+Under the default configuration, awesome-wm doesn't draw other windows over the conky, which then takes a lot of screen estate. For conky to go to the background, use :
+
+```
+    own_window = true,
+    own_window_type = 'override',
+```
+
+(as with `own_window = false`, the conky simply does not appear).
