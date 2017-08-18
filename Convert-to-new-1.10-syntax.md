@@ -22,7 +22,7 @@ text
 ```
 This is the Lua syntax of writing comments.
 
-In the conky.text = [[...]] section, comments are still written using a #.
+In the `conky.text = [[text section]];` section, comments are still written using a #.
 
 * Some variables have had subtle changes, for example the rss variable updates now in seconds instead of minutes. If you experience any weird behavior with your new config, I advise you to check out the manual for a possible change in variable syntax. Some variables are also not available anymore in conky 1.10 eg. `${pre_exec ...}`. When you still can not find the correct solution you might want to try the `-D` or `-DD` flag when you start conky in your terminal eg. `conky -DD -c /PATH/TO/CONFIG` . This will run conky in debug mode giving you an insight into what conky is doing at the moment.
 
