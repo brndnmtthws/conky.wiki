@@ -32,7 +32,6 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 #### Painel (with Lua)
 [![screenshot](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.png)
-[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Detalhe-Thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Detalhe.png)
 * [conky.conf](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.conf)
 * [script.lua](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.lua)
 * [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
