@@ -20,14 +20,22 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky-net.conf](https://github.com/philosophos/conky.conf/blob/master/conky-net.conf)
 
 ### Carelli
-[![screenshot](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli-thumb.png)](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli.png)
-* [conky.conf](https://github.com/antoniocarelli/Conky/blob/master/conky_carelli.conf)
-* [Conky Icons](https://github.com/antoniocarelli/Conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
+#### Horizontal
+[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Horizontal/conky_carelli_Doc-thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Horizontal/conky_carelli_Doc.png)
+* [conky.conf](https://github.com/antoniocarelli/conky/blob/master/Horizontal/conky_carelli_Doc.conf)
+* [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
 
-### Carelli - Vertical Mode
-[![screenshot](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli_vertical-thumb.png)](https://github.com/antoniocarelli/Conky/blob/master/Conky_Carelli_vertical.png)
-* [conky.conf](https://github.com/antoniocarelli/Conky/blob/master/conky_carelli_vertical.conf)
-* [Conky Icons](https://github.com/antoniocarelli/Conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
+#### Vertical
+[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Vertical/Conky_Carelli-thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Vertical/Conky_Carelli.png)
+* [conky.conf](https://github.com/antoniocarelli/conky/blob/master/Vertical/conky_carelli.conf)
+* [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
+
+#### Painel (with Lua)
+[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.png)
+[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Detalhe-Thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Detalhe.png)
+* [conky.conf](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.conf)
+* [script.lua](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.lua)
+* [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
 
 ### doyousketch2
 [![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
