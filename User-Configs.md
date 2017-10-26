@@ -14,6 +14,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ```
 
 ## Contributed configs
+### haroldthebarrel
+[![screenshot](https://imgur.com/a/YT0oN)
+* [conky.conf](https://gist.github.com/Harpo3/0eeb4cf14058131d231eb5a5e22b739c)
+
 ### philosophos
 [![screenshot](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!30p)](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!90p)
 * [conky.conf](https://github.com/philosophos/conky.conf/blob/master/conky.conf)
