@@ -15,7 +15,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs
 ### haroldthebarrel
-[![screenshot](https://imgur.com/a/YT0oN/!30p)](https://imgur.com/a/YT0oN/!30p))
+[![screenshot](https://imgur.com/a/YT0oN)](https://imgur.com/a/YT0oN)
 * [conky.conf](https://gist.github.com/Harpo3/0eeb4cf14058131d231eb5a5e22b739c)
 
 ### philosophos
