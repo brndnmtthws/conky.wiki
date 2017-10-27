@@ -9,8 +9,8 @@ a screenshot, and a thumbnail of the screenshot to a public place such as
 Click "edit" in the top-right corner of this page, and add your config. Example:
 ```markdown
 [![screenshot](https://example.com/screenshot-thumb.png)](https://example.com/screenshot.png)
-* [conky.conf](https://example.com/conky.conf)
-* [script.lua](https://example.com/script.lua)
+* [4k orange conky.conf](https://example.com/conky.conf)
+* [4k orange script.lua](https://example.com/script.lua)
 ```
 
 ## Contributed configs
