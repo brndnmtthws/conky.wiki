@@ -82,7 +82,6 @@ Once you have installed conky you can use `conky -v` to show all the installed b
 * BUILD_XDBE
 * BUILD_XFT
 * BUILD_ARGB
-* BUILD_X11
 * BUILD_AUDACIOUS
 * BUILD_BMPX
 * BUILD_CMUS
