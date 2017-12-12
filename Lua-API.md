@@ -27,7 +27,7 @@ These are functions you can call within your Lua script to interact with conky. 
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>Lua API</title>
+<h1>Lua API</h1>
 </head>
 <body bgcolor="#FFFFFF"><table cellpadding="3">
 <tr bgcolor="#eecfa1">
