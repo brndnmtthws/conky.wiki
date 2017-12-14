@@ -14,6 +14,12 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ```
 
 ## Contributed configs
+
+### 4k_simple_system_zfs
+[![screenshot](https://github.com/pascalwhoop/conky.conf)](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)
+* [conky.conf](https://github.com/pascalwhoop/conky.conf)
+
+
 ### justLearning2
 [![screenshot](https://user-images.githubusercontent.com/10855264/32119467-33bf58ec-bb0a-11e7-8288-e6751e6d3588.png)](https://user-images.githubusercontent.com/10855264/32119507-59b6e9de-bb0a-11e7-96d5-710da3584fa6.png)
 [![screenshot](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f-e8a3749bb24c.png)](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f-e8a3749bb24c.png)
