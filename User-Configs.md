@@ -16,7 +16,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ## Contributed configs
 
 ### 4k_simple_system_zfs
-[![screenshot](https://github.com/pascalwhoop/conky.conf)](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)
+[![screenshot](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)
 * [conky.conf](https://github.com/pascalwhoop/conky.conf)
 
 
