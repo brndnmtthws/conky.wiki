@@ -16,7 +16,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ## Contributed configs
 
 ### Conky with Font Awesome
-[![screenshot](https://github.com/severindupouy/conky.conf/blob/master/conky_demo.gif)](https://github.com/severindupouy/conky.conf/blob/master/conky_demo.gif)
+[![screenshot](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)
 * [conky.conf](https://github.com/severindupouy/conky.conf/blob/master/conky.conf)
 
 
