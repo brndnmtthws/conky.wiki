@@ -104,7 +104,7 @@ Lua scripts can also make use of Conky objects:
         print ("hello world")
     end
 ```
-The function `conky_parse` does what it says it does: parses to our script a Conky object. Then we use the function `tonumber` because we want the number of updates to be a number. In the if statement, we say that after 5 Conky updates, we want to print "hello world". How much time it will take to print depends on what value your `update_interval` variable on conkyrc have. If the interval is 1, it will take 5 seconds, if 2, 10, and so on.
+The function `conky_parse` does what it says it does: parses to our script a Conky object. Then we use the function `tonumber` because we want the number of updates to be a number. In the if statement, we say that after 5 Conky updates, we want to print "hello world". How much time it will take to print depends on the value of `update_interval` variable in the conkyrc file. If the interval is 1, it will take 5 seconds, if 2, 10, and so on.
 
 **NOTE:** The print function only prints to the terminal (in the next tutorial we will see how to show into the Conky window), which makes a good debugging tool. You can use `print` to check what your Lua Script is really doing by executing the conkyrc on the terminal: `conky -c [conkyrc file]` and seeing the output in the terminal.
 
