@@ -92,7 +92,7 @@ The next lines are standard setup lines and are ONLY required for the main funct
                                          conky_window.height)
     cr = cairo_create(cs)
 ```
-The first three lines give a taste on Lua sintax. There's no brackets or parenthesis in a if statement, for example. Rather, the if block starts on `then` and ends on `end`.
+The first three lines give a taste on Lua syntax. There's no brackets or parenthesis in an if statement, for example. Rather, the if block starts on `then` and ends on `end`.
 
 The rest of the code are necessary for the drawing using cairo. This creates the "surface" onto which the text and graphics will be drawn. In this case, the surface will be the Conky window itself.
 
