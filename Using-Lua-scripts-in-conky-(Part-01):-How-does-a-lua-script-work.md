@@ -20,7 +20,7 @@ e.g.
 
 `lua_load  = '/home/username/scripts/script.lua'`.
 
-The second line `lua_draw_hook` (there's also `lua_draw_hook_pre` or `lua_draw_hook_post`) tells Conky which function to run from the Lua script that was loaded.
+The second line `lua_draw_hook` (there are two kind of lua_draw_hook including `lua_draw_hook_pre` and `lua_draw_hook_post`) tells Conky which function to run from the Lua script that was loaded, where post and pre is indication for when those function is loaded.
 
 This takes a little more explanation.
 
@@ -50,6 +50,10 @@ function conky_main()
     cr=nil
 end
 ```
+to test this lua script add these lines into conky configuration file inside `conky.config = { ... }` section
+```
+lua_load = "/path/to/luascript"
+lua_hook_post = "main"
 ---
 
 Line by line we have:
@@ -70,7 +74,7 @@ Next we have
 ```lua
 require 'cairo'
 ```
-This line loads `cairo`, which is a popular grahpics library desgined to draw graphical vectors to a screen. We use them in Conky to write anything (texts, drawings, etc.) via Lua scripts.
+This line loads `cairo`, which is a popular graphics library designed to draw graphical vectors to a screen. We use them in Conky to write anything (texts, drawings, etc.) via Lua scripts.
 
 ```lua
 function conky_main()
