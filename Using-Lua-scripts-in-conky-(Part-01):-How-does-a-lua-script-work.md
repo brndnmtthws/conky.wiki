@@ -20,7 +20,7 @@ e.g.
 
 `lua_load  = '/home/username/scripts/script.lua'`.
 
-The second line `lua_draw_hook` (there are two kind of lua_draw_hook including `lua_draw_hook_pre` and `lua_draw_hook_post`) tells Conky which function to run from the Lua script that was loaded, where post and pre is indication for when those function is loaded.
+The second line `lua_draw_hook` (there are two kind of lua_draw_hook including `lua_draw_hook_pre` and `lua_draw_hook_post`) tells Conky which function to run from the Lua script that was loaded, where `post` and `pre` is indication for when those function is loaded.
 
 This takes a little more explanation.
 
