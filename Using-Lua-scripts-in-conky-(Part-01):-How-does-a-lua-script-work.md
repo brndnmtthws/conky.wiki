@@ -55,7 +55,7 @@ to test this lua script add these lines into conky configuration file inside
 `conky.config = { ... }` section
 ```
 lua_load = "/path/to/luascript"
-lua_hook_post = "main"
+lua_draw_hook_post = "main"
 ```
 ---
 
