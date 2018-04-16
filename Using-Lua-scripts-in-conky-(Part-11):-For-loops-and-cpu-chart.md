@@ -247,7 +247,7 @@ function conky_main()
 --main conky function setup lines
 
 --setup cpu table
-if updates=4 then
+if updates==4 then
 cputable={}
 end
 
