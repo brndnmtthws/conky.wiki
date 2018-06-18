@@ -248,14 +248,14 @@ Note: To see the complete list of settings that are available in your version of
 <tr bgcolor="#fffafa">
 <td align="center">gap_x</td>
 <td>Gap, in pixels, between right or left border of
-        screen, same as passing -x at command line, e.g. gap_x 10.
+        screen, same as passing -x at command line, e.g. gap_x=10.
         For other position related stuff, see 'alignment'.
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">gap_y</td>
 <td>Gap, in pixels, between top or bottom border of
-        screen, same as passing -y at command line, e.g. gap_y 10.
+        screen, same as passing -y at command line, e.g. gap_y=10.
         For other position related stuff, see 'alignment'.
 </td>
 </tr>
