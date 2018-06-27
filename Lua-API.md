@@ -16,7 +16,7 @@ This will load the Lua file `cpu_graph.lua` and call the Lua function `conky_mai
 
 You can load multiple scripts, just make sure the `conky_` functions within the Lua scripts have a unique name.
 
-Do you want to get started with Lua? [Here](./Using-Lua-scripts-in-conky:-How-does-a-lua-script-work) is a tutorial.
+Do you want to get started with Lua? [Here](./Using-Lua-scripts-in-conky-(Part-01):-How-does-a-lua-script-work) is a tutorial.
 
 When your scripts are finished don't forget to share them!
 
