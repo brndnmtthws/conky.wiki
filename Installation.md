@@ -91,6 +91,10 @@ Once you have installed conky you can use `conky -v` to show all the installed b
 
 Some options might require certain build flags to be enabled, if you use a package (eg. see below) you must add the flags (and recompile). Alternatively you can contact the maintainer to update the conky package with the flag.
 
+## Conky on macOS
+
+The guide is maintained on [this](https://github.com/Conky-for-macOS/conky-for-macOS/wiki/How-to-Build) page.
+
 ## Conky on FreeBSD
 
 Conky is in ports in `sysutils/conky`. To install it:
