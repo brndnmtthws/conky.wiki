@@ -213,6 +213,33 @@ These are functions you can call within your Lua script to interact with conky. 
 			</p>
         </td>
 </tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">cairo_text_extents_t:destroy(structure)</td>
+<td align="center">function</td>
+<td>
+			<p>
+				Call this function to free memory allocated by cairo_text_extents_t:create.
+			</p>
+        </td>
+</tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">cairo_font_extents_t:destroy(structure)</td>
+<td align="center">function</td>
+<td>
+			<p>
+				Call this function to free memory allocated by cairo_font_extents_t:create.
+			</p>
+        </td>
+</tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">cairo_matrix_t:destroy(structure)</td>
+<td align="center">function</td>
+<td>
+			<p>
+				Call this function to free memory allocated by cairo_matrix_t:create.
+			</p>
+        </td>
+</tr>
 </table></body>
 </html>
 
