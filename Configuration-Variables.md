@@ -44,11 +44,8 @@ Example:
 
 Note: To see the complete list of variables that are available in your version of conky, see the man page (`man conky`). Alternatively, you can use the [.html documentation pages](http://conky.sourceforge.net/documentation.html).
 
-<html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-</head>
-<body bgcolor="#FFFFFF"><table cellpadding="3" style="max-width: 100%; overflow: visible;">
+
+<table cellpadding="3" style="max-width: 100%; overflow: visible;">
 <tr bgcolor="#eecfa1">
 <th>Variable</th>
 <th>Arguments () = optional</th>
@@ -3670,7 +3667,6 @@ Note: To see the complete list of variables that are available in your version o
         <p></p>
 </td>
 </tr>
-</table></body>
-</html>
+</table>
 
 Last updated: 06/05/2016 (1.10.2)
