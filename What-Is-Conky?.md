@@ -11,7 +11,7 @@ own window. Not only does Conky have many built-in objects, it can
 also display just about any piece of information by using scripts and
 other external programs.
 
-Altough Conky was originally designed for X, newer versions can also
+Although Conky was originally designed for X, newer versions can also
 be used to write to log files, display in
 [GNU Screen](ConkyAndGnuScreen) ...
 
