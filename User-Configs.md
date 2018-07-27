@@ -72,6 +72,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky.conf](https://raw.githubusercontent.com/andrea-rosa/conky-config/master/conky.conf)
 * [fontawesome-webfont.ttf](https://github.com/FortAwesome/Font-Awesome/blob/master/fonts/fontawesome-webfont.ttf?raw=true)
 
+### Conky with Font Awesome and Carelli
+[![screenshot](https://github.com/ajitjadhav28/conky-config/blob/master/demo.gif)](https://github.com/ajitjadhav28/conky-config/blob/master/screenshot.png)
+* [conky.conf](https://raw.githubusercontent.com/ajitjadhav28/conky-config/master/conky.conf)
+
 ## Contributed configs (old conkyrc format)
 
 You will have to [convert](Convert to new 1.10 syntax) these files to the new `conky.conf` format.
