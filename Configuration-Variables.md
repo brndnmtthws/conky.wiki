@@ -3688,6 +3688,34 @@ Note: To see the complete list of variables that are available in your version o
         <p></p>
 </td>
 </tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">kb_layout</td>
+<td align="center"></td>
+<td>The currently used keyboard layout 
+        <p></p>
+</td>
+</tr>
+<tr bgcolor="#fffafa">
+<td align="center">mouse_speed</td>
+<td align="center"></td>
+<td>The mouse speed in percentage 
+        <p></p>
+</td>
+</tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">password</td>
+<td align="center"></td>
+<td>Generate random password of specific length, argument number of iterations to perform 
+        <p></p>
+</td>
+</tr>
+<tr bgcolor="#fffafa">
+<td align="center">freq2</td>
+<td align="center"></td>
+<td>Returns CPU frequency in MHz (uses assembly and is cross-platform available). 
+        <p></p>
+</td>
+</tr>
 </table>
 
-Last updated: 06/05/2016 (1.10.2)
+Last updated: 08/03/2018 (1.10.2)
