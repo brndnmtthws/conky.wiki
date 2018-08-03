@@ -3667,6 +3667,27 @@ Note: To see the complete list of variables that are available in your version o
         <p></p>
 </td>
 </tr>
+<tr bgcolor="#fffafa">
+<td align="center">num_led</td>
+<td align="center"></td>
+<td>Print the state of Num lock 
+        <p></p>
+</td>
+</tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">caps_led</td>
+<td align="center"></td>
+<td>Print the state of Caps lock 
+        <p></p>
+</td>
+</tr>
+<tr bgcolor="#fffafa">
+<td align="center">scroll_led</td>
+<td align="center"></td>
+<td>Print the state of Scroll lock 
+        <p></p>
+</td>
+</tr>
 </table>
 
 Last updated: 06/05/2016 (1.10.2)
