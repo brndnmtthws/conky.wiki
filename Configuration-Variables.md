@@ -3716,6 +3716,13 @@ Note: To see the complete list of variables that are available in your version o
         <p></p>
 </td>
 </tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">cap</td>
+<td align="center"></td>
+<td>Convert the first letter of each word to upper case. 
+        <p></p>
+</td>
+</tr>
 </table>
 
-Last updated: 08/03/2018 (1.10.2)
+Last updated: 08/06/2018 (1.10.2)
