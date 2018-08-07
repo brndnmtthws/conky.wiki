@@ -1214,7 +1214,8 @@ Note: To see the complete list of variables that are available in your version o
 <td>Hwmon sensor from sysfs (Linux 2.6). Parameter
         dev may be omitted if you have only one hwmon device.
         Parameter type is either 'in' or 'vol' meaning voltage;
-        'fan' meaning fan; 'temp' meaning temperature. Parameter n
+        'fan' meaning fan; 'temp' meaning temperature; 'temp2'
+        meaning floating temperature. Parameter n
         is number of the sensor. See /sys/class/hwmon/ on your
         local computer. The optional arguments 'factor' and
         'offset' allow precalculation of the raw input, which is
