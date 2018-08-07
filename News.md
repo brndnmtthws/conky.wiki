@@ -18,4 +18,4 @@
 
 [fosdem1]:  http://www.fosdem.org/2011/call_for_stands
 [fosdem2]:  http://www.fosdem.org
-[linuxmag]: http://www.linux-magazine.com/w3/issue/100/086-087_conky.pdf
+[linuxmag]: http://www.linux-magazine.com/content/download/62128/483952/version/1/file/086-087_conky.pdf
