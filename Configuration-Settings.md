@@ -728,5 +728,3 @@ Note: To see the complete list of settings that are available in your version of
 </tr>
 </table></body>
 </html>
-
-Last updated: 06/05/2016 (1.10.2)
