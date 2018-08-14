@@ -242,5 +242,3 @@ These are functions you can call within your Lua script to interact with conky. 
 </tr>
 </table></body>
 </html>
-
-Last updated: 07/05/2016 (1.10.2)
