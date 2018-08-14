@@ -3725,5 +3725,3 @@ Note: To see the complete list of variables that are available in your version o
 </td>
 </tr>
 </table>
-
-Last updated: 08/06/2018 (1.10.2)
