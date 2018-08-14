@@ -24,5 +24,3 @@ Example: `conky -p 5 -c /PATH/TO/CONFIG` will wait 5 seconds and launch the conk
        -u, --interval=SECS       update interval
        -i COUNT                  number of times to update Conky (and quit)
        -p, --pause=SECS          pause for SECS seconds at startup before doing anything
-
-Last updated: 06/05/2016 (1.10.2)
