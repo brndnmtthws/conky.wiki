@@ -110,6 +110,16 @@ Note: To see the complete list of settings that are available in your version of
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
+<td align="center">console_bar_fill</td>
+<td>A character to unfill the console bars. (default: '.')
+</td>
+</tr>
+<tr bgcolor="#b4cdcd">
+<td align="center">console_bar_unfill</td>
+<td>A character to fill the console bars. (default: '#')
+</td>
+</tr>
+<tr bgcolor="#b4cdcd">
 <td align="center">console_graph_ticks</td>
 <td>A comma-separated list of strings to use as the bars of a graph output
         to console/shell. The first list item is used for the minimum bar height and the
