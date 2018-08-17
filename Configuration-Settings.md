@@ -111,12 +111,12 @@ Note: To see the complete list of settings that are available in your version of
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">console_bar_fill</td>
-<td>A character to unfill the console bars. (default: '.')
+<td>A character to fill the console bars. (default: '.')
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">console_bar_unfill</td>
-<td>A character to fill the console bars. (default: '#')
+<td>A character to unfill the console bars. (default: '#')
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
