@@ -77,7 +77,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky.conf](https://raw.githubusercontent.com/ajitjadhav28/conky-config/master/conky.conf)
 
 ### Advanced lightweight system monitor on the right 5000
-[![screenshot](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)
+[![screenshot](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.gif)
 * [conky.conf](https://gist.github.com/programizer/c645c21525487e9d9dbe47f1611ca80b)
 
 
