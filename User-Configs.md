@@ -76,6 +76,11 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 [![screenshot](https://github.com/ajitjadhav28/conky-config/blob/master/demo.gif)](https://github.com/ajitjadhav28/conky-config/blob/master/screenshot.jpg)
 * [conky.conf](https://raw.githubusercontent.com/ajitjadhav28/conky-config/master/conky.conf)
 
+### Advanced lightweight system monitor on the right 5000
+[![screenshot](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)
+* [conky.conf](https://gist.github.com/programizer/c645c21525487e9d9dbe47f1611ca80b)
+
+
 ## Contributed configs (old conkyrc format)
 
 You will have to [convert](Convert to new 1.10 syntax) these files to the new `conky.conf` format.
