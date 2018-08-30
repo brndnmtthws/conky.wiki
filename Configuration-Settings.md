@@ -549,7 +549,7 @@ Note: To see the complete list of settings that are available in your version of
 <td align="center">own_window_colour</td>
 <td>If own_window_transparent no, set a specified
         background colour (defaults to black). Takes either a hex
-        value (e.g. ffffff, note the lack of '#') or a valid RGB
+        value (e.g. ffffff) or a valid RGB
         name (see /usr/lib/X11/rgb.txt)
 </td>
 </tr>
