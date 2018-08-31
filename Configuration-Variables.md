@@ -3718,7 +3718,7 @@ Note: To see the complete list of variables that are available in your version o
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
-<td align="center">cap</td>
+<td align="center">start_case</td>
 <td align="center"></td>
 <td>Convert the first letter of each word to upper case. 
         <p></p>
