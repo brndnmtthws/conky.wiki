@@ -90,9 +90,9 @@ the loop continues until "i" = 10 and we end up with 10 circles positioned as we
 
 _using equations you can do a lot with a simple progression of numbers as you get in this version of the for loop!_
 
-Another good use of the for loop is to put data into tables or read the data that is in a table.  
+Another good use of the for loop is to put data into tables or read the data that is in a table.
 
-Here is another lua display project to work on that uses these techniques:  
+Here is another lua display project to work on that uses these techniques:
 
 ### The cpu history chart
 
@@ -110,9 +110,9 @@ these kinds of tables usually look like this when you write them out (i'll only 
 `somedata={13,44,25,26,10}` so unlike the "dictionary" takes we used before, this table only has one part to each bit of information.  commas are always used in tables to separate values
 
 in an indexed table, we are concerned about the order in which the data is in the table.
-in the table above 
+in the table above
 
-position 1 in the table holds the number 13, 
+position 1 in the table holds the number 13,
 position 2 holds the number 44 and so on
 
 to get the data out of the table we have to use a slightly different method **tablename[tableposition]**
@@ -138,11 +138,11 @@ print (dosettings["font"]) -->prints "mono" in the terminal
 **getting data into a table**
 Tables can be constructed by putting data into them via code rather than having to write the consent into the table directly
 
-We can use the square brackets to get information into tables (just thinking about indexed tables for now) 
+We can use the square brackets to get information into tables (just thinking about indexed tables for now)
 
 we can set up a blank table like this: `datatable={}`
 
-then we can use this code to put the number 16 into the first position of the table `datatable[1]=16` and we can continue adding values using the same method 
+then we can use this code to put the number 16 into the first position of the table `datatable[1]=16` and we can continue adding values using the same method
 **AS LONG AS** we don't skip over any positions
 ```
 datatable[2]=18
@@ -155,7 +155,7 @@ if we were able to look at the contents of "datatable" directly it would look li
 in fact is is quite easy to take a look at what is in a table using a for loop
 
 **reading a table with a for loop**
-the first thing we need to know is how many repeats we need the loop to do in order to see all the values in the table.  In the above case we know that we have put 4 values into the table, but sometimes you dont know ahead of time how many things there are in a table. 
+the first thing we need to know is how many repeats we need the loop to do in order to see all the values in the table.  In the above case we know that we have put 4 values into the table, but sometimes you dont know ahead of time how many things there are in a table.
 
 an easy way to find out is to put # in front of the table name like so
 ```lua
@@ -199,7 +199,7 @@ end of loop.
 
 _So lets think about what is required to get our cpu history chart_
 
-The first thing to consider is that we want to information in our cpu table to be persistent from one execution of the lua script to the next and that leads us to think a bit more about how the whole lua script within conky works! 
+The first thing to consider is that we want to information in our cpu table to be persistent from one execution of the lua script to the next and that leads us to think a bit more about how the whole lua script within conky works!
 
 **EXECUTING THE LUA SCRIPT** every conky cycle the entire  lua script is executed BUT we can write code in the lua script with conditions, using if statements for example, to control the operation of different bits of code.  We already saw this in the setup lines required by the conky main function.
 
@@ -211,7 +211,7 @@ end--if updates>5
 ```
  the point of this condition is so that you don't get a segmentation fault if you try and access cpu values via the lua script
 
-conky updates are quite useful for controlling other things too.  
+conky updates are quite useful for controlling other things too.
 
 now if we had a setup like this:
 ```lua
@@ -229,7 +229,7 @@ function conky_main()
 end-- end main function
 ```
 
-Then every cycle of conky, as long as the update number is above 5 the script is executed 
+Then every cycle of conky, as long as the update number is above 5 the script is executed
 
 beginning "updates=6" (since updates>5) the table called "cputable" is set blank and then subsequently the cpu usage value is put into it
 
@@ -261,7 +261,7 @@ end-- end main function
 ```
 
 there will be only one time when "updates=4" so only one occasion for the table to be created
-every subsequent conky cycle "updates" will not equal 4 so the table isnt blanked and will be persistent from 
+every subsequent conky cycle "updates" will not equal 4 so the table isnt blanked and will be persistent from
 
 but the next problem is that we are writing (and then overwriting) the current cpu% to position1 in the table each cycle!
 
@@ -270,7 +270,7 @@ but the next problem is that we are writing (and then overwriting) the current c
 
 so we have a persistent table in which we can store our cpu values so that we will have them available to the script so we can display them.
 
-Now we have to get the information into the table in a useful way. 
+Now we have to get the information into the table in a useful way.
 Say we wanted to record 10 readings of cpu data, the value now plus the previous 9 values...
 
 it may have been:
@@ -287,7 +287,7 @@ it may have been:
 3 -- now
 ```
 
-the table we want would look like this: `cputable={5,6,8,6,12,10,8,7,4,3}` we want to limit the number of values we are storing.  
+the table we want would look like this: `cputable={5,6,8,6,12,10,8,7,4,3}` we want to limit the number of values we are storing.
 
 You could just keep recording values into the table and have the table grow bigger and bigger, but leave conky on for a few hours and you will have thousands of entries in the table.  Big tables like that are inefficient and would almost certainly increase processor drain as the script has to read through those entries every conky cycle.
 
@@ -320,8 +320,8 @@ but whether I do it or not is hit or miss.
 
 **so lets look at what the code is doing bit by bit**
 `for i = 1, tonumber(table_length) do`
-here we are opening the for loop, 
-* setting the number of repeats for the loop 
+here we are opening the for loop,
+* setting the number of repeats for the loop
 * setting where the loop starts and ends
 
 im using `tonumber(`table_length`)` to make sure that there is no error given
@@ -339,7 +339,7 @@ we need this because if you try and read a table position that doesn't exist you
 `cpu_table[i]=cpu_table[i+1]` this is how we are going to get our number cycling.
 
 This line will give us nil values because initially the table is empty
-so if we try and read from table position`cpu_table[i+1]`, 
+so if we try and read from table position`cpu_table[i+1]`,
 when we start our loop, `i=1`,
 
 so essentially we are trying to read position 2 in the table which is empty and therefore nil
@@ -358,16 +358,16 @@ it will be nil to start so we set it to a value of 0 (`then cpu_table[i+1]=0 end
 we set position 2 of `cpu_table` (`cpu_table[ i ]`) to the same value found at position 3 (`=cpu_table[i+1]`)
 position 2 in the table=0
 
-the loop continues in the same fashion, setting up our table on the first run of the script, so that position 1 to 9 are 0.  
+the loop continues in the same fashion, setting up our table on the first run of the script, so that position 1 to 9 are 0.
 **BUT** when we get to the last repeat of the loop we activate the next part of the script:
 ```
             if i==table_length then
             cpu_table[table_length]=tonumber(conky_parse('${cpu}'))
             end
 ```
-when i=table_length (which we set to 10) then position 10 in the table `cpu_table` is set to the current cpu% value as read through the `conky_parse` command 
+when i=table_length (which we set to 10) then position 10 in the table `cpu_table` is set to the current cpu% value as read through the `conky_parse` command
 
-**SO** the very first cycle of the lua script, conky reads a cpu% value of 8 for example... 
+**SO** the very first cycle of the lua script, conky reads a cpu% value of 8 for example...
 so once our for loop is all done what would `cpu_table` look like?
 `cpu_table={0,0,0,0,0,0,0,0,0,8,0}`
 
@@ -378,7 +378,7 @@ next we end our for loop `end--of for loop`
 the next conky cycle the script is run again and our for loop runs
 this line `cpu_table[i]=cpu_table[i+1]`
 
-shifts all the values in our table 1 position to the left and these lines 
+shifts all the values in our table 1 position to the left and these lines
 ```
             if i==table_length then
             cpu_table[table_length]=tonumber(conky_parse('${cpu}'))
@@ -406,10 +406,10 @@ local cs = cairo_xlib_surface_create(conky_window.display, conky_window.drawable
 cr = cairo_create(cs)
 local updates=tonumber(conky_parse('${updates}'))
 --setup tables, need one table for each graph to be drawn
-if updates==4 then 
-cpu_table={} 
+if updates==4 then
+cpu_table={}
 end
---end of table setup 
+--end of table setup
 if updates>5 then
 --#########################################################################################################
 --you will need to copy and paste this section for each different graph you want to draw
@@ -435,7 +435,7 @@ end-- end main function
 function draw_graph(data,table_length)
     for i=1,table_length do
     print (data[i])
-    end    
+    end
 end--of function draw_graph
 ```
 
@@ -446,12 +446,12 @@ and i have the function itself started below the main function
 function draw_graph(data,table_length)
     for i=1,table_length do
     print (data[i])
-    end    
+    end
 end--of function draw_graph
 ```
 right now all i am doing is sending the contents of `cpu_table` and `table_length` from the main function to the drawing function
 
-in the drawing function, the contents of `cpu_table` are received and put into a table called "data".  
+in the drawing function, the contents of `cpu_table` are received and put into a table called "data".
 
 I expect to be sending this function more than one table, for example once i have my cpu graph set up, i can use the same method for a memory usage graph, or a graph for each one of my cpu cores...or whatever else i want to see displayed
 
@@ -473,7 +473,7 @@ i want the color, width and maximum height of the bar to be configurable
 i want my graph to move from right to left
 so that current cpu value is on the right, getting older to the left
 
-that should do for now... 
+that should do for now...
 
 **the first thing i would do** is to write in a settings section into the main function, and add those settings to the function call as well as editing the drawing function to receive the settings.  For now I'll just be sending strings
 
@@ -513,12 +513,12 @@ and in the drawing function
 function draw_graph(data,max_value,table_length,blx,bly,red,green,blue,alpha,width,cheight)
     for i=1,#data do
     print (data[i])
-    end    
+    end
 end--of function draw_graph
 ```
 **remember** - when sending strings you have to make sure the numbers of strings you send in the main function is the same number you set (AND IN THE RIGHT ORDER) in the function that is receiving the strings
- 
-**NOTE** in the above case i have asked for bar width...so the total width of the graph will be determined by the number of bars (which is 10 in our example multiplied by width) 
+
+**NOTE** in the above case i have asked for bar width...so the total width of the graph will be determined by the number of bars (which is 10 in our example multiplied by width)
 I could have decided to set total graph width in which case i would have to calculate the width of the individual bars... as always there are plenty of different ways to go!
 
 **THE BARS**
@@ -528,7 +528,7 @@ or we could draw **line** in which case width would affect line width
 also depending on which way you go, you will have to think about positioning.
 with the **rectangle** you set a corner and draw the rectangle relative to that corner
 with the **line** you would set coordinates of the midpoint, in this case the midpoint at the bottom
-because of the way the setting of line width is applied 
+because of the way the setting of line width is applied
 
 im going to go with drawing lines for this graph.
 
@@ -541,7 +541,7 @@ cairo_set_source_rgba (cr,red,green,blue,alpha)
 cairo_set_line_width (cr,width)
     for i=1,table_length do
     print (data[i])
-    end    
+    end
 end--of function draw_graph
 ```
 
@@ -583,7 +583,7 @@ replacing out `print(data[ i ])` test line like so:
 
 
 `cairo_move_to (cr,blx+(width/2),bly)` this would be the start position for the leftmost bar...
-**now** we have to think about how we can apply the changing values of "i" inside the for loop to set the starting positions for all the bars 
+**now** we have to think about how we can apply the changing values of "i" inside the for loop to set the starting positions for all the bars
 
 from the bottom left corner of the first line to the bottom left corner of the next line will be equal to our line width and this will be true for each subsequent bar
 
@@ -591,7 +591,7 @@ so we will be multiplying "width" by the value of "i"
 
 **BUT** `cairo_move_to (cr,blx+(width/2),bly)` is what we want for the first bar
 
-and since we are using `i=1,table_length`... the first number "i" will be is 1 
+and since we are using `i=1,table_length`... the first number "i" will be is 1
 **so** to keep out first start point as it is we would do something like this: `cairo_move_to (cr,blx+(width/2)+((i-1)*width),bly)`
 
 **why not just use "for i=0,9" ? you ask**
@@ -610,7 +610,7 @@ cairo_set_source_rgba (cr,red,green,blue,alpha)
 cairo_set_line_width (cr,width)
     for i=1,table_length do
     cairo_move_to (cr,blx+(width/2)+((i-1)*width),bly)
-    end    
+    end
 end--of function draw_graph
 ```
 
@@ -643,7 +643,7 @@ cairo_set_line_width (cr,width)
         cairo_rel_line_to (cr,0,bar_height*-1)
         --draw the line
         cairo_stroke (cr)
-    end    
+    end
 end--of function draw_graph
 ```
 

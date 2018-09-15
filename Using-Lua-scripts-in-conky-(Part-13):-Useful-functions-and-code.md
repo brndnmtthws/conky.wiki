@@ -150,13 +150,13 @@ if file==nil then print("set image file") end
 local show = imlib_load_image(file)
 if show == nil then return end
 imlib_context_set_image(show)
-if tonumber(w)==0 then 
-width=imlib_image_get_width() 
+if tonumber(w)==0 then
+width=imlib_image_get_width()
 else
 width=tonumber(w)
 end
-if tonumber(h)==0 then 
-height=imlib_image_get_height() 
+if tonumber(h)==0 then
+height=imlib_image_get_height()
 else
 height=tonumber(h)
 end
@@ -207,7 +207,7 @@ y=100,
 h=50,
 w=50,
 file="/home/username/cute_puppy.png"
-} 
+}
 ```
 so im is a dictionary type table and we can access dictionary type tables in a couple of ways
 in this case i am accessing the info using this method

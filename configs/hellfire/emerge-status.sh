@@ -11,7 +11,7 @@
 #               ${execi 30 /home/youruser/scripts/emerge-current.sh}
 #
 # Known Bugs:
-#  1) If there are two emerges running at once, when the first one finishes 
+#  1) If there are two emerges running at once, when the first one finishes
 #     running, the script will report the current status as "Completed".
 #  2) If there is a emerge running and you run a search, the script will
 #     report the current status as "Completed", until the running emerge

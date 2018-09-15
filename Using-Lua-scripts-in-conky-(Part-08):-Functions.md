@@ -132,7 +132,7 @@ function multiply(number)
   return number*2
 end
 ```
-this function accepts a number and returns the result of that number multiplied by 2 
+this function accepts a number and returns the result of that number multiplied by 2
 
 (for the sake of brevity i wont write out all the setup code for the main function just remember you need all the elements i described in part 1 of this how to for the main function if you want lua to display stuff in conky)
 

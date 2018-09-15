@@ -47,7 +47,7 @@ you can specify the ending coordinates directly
 or you can specify where the line should go relative to the start
 `cairo_rel_line_to (cr,100,0)`
 
-in this case we get the same result... 
+in this case we get the same result...
 in the first example we start at 100,100 and tell cairo to draw a line to 200,100
 
 in the second example we start at 100,100 and tell cairo to draw a line to a point 100 pixels to the right of where we started and 0 pixels down from where we started
@@ -150,7 +150,7 @@ this is using the default MITER line join also
 
 **NOTE** as soon as you set `cairo_close_path` the setting for line cap type becomes redundant, as there are no longer any line ends
 
-here is the code for the figure on the right above 
+here is the code for the figure on the right above
 ```
 line_width=20
 line_cap=CAIRO_LINE_CAP_BUTT --we don't need this any more after closing the path
@@ -182,12 +182,12 @@ it is also good to know that by using the close_path command we don't actually n
 
 if we want to fill in the triangle we use `cairo_fill (cr)` instead of `cairo_stroke (cr)`
 
-but with `cairo_fill` the setting for line width no longer applies.  
+but with `cairo_fill` the setting for line width no longer applies.
 also with fill the line join type no longer applies
 
-The fill fills in only the triangle bound by the coordinates we set.  
+The fill fills in only the triangle bound by the coordinates we set.
 
-**ALSO** with `cairo_fill`, we need not use the close_path command, as the fill command will automatically close the path in order to generate a boundary area to fill in... but it never hurts to use the close_path command and nothing bad will happen if you set redundant commands :D 
+**ALSO** with `cairo_fill`, we need not use the close_path command, as the fill command will automatically close the path in order to generate a boundary area to fill in... but it never hurts to use the close_path command and nothing bad will happen if you set redundant commands :D
 
 _for example i could specify all 3 sides of the triangle, close_path and then `cairo_fill` and i will still get a filled in triangle!_  lua code can be quite forgiving
 
@@ -201,7 +201,7 @@ we would first use `cairo_fill_preserve` (instead of just `cairo_fill`), then se
 cairo_set_line_width (cr,20)
 cairo_move_to (cr,100,100)--start point
 cairo_line_to (cr,200,200)--diagonal line down
-cairo_line_to (cr,100,200)--horizontal line 
+cairo_line_to (cr,100,200)--horizontal line
 cairo_close_path (cr)--draws vertical line back to start
 cairo_set_source_rgba (cr,1,1,1,1)--white
 cairo_fill_preserve (cr)--fills in the triangle in white

@@ -29,7 +29,7 @@ function conky_main() --# main function controls everything else
 end
 ```
 This function was posted by arclance on the Crunchbang forums ([link](http://crunchbang.org/forums/viewtopic.php?pid=437429#p437429)) all credit goes to him.
-* [Technical] **At launch Conky will call its lua hooks twice**, as the issue stated above, this might cause problems when logging data in lua. A simple solution is using ```if tonumber(conky_parse('${updates}')) < 2 then return end``` at the top of the drawing function. 
+* [Technical] **At launch Conky will call its lua hooks twice**, as the issue stated above, this might cause problems when logging data in lua. A simple solution is using ```if tonumber(conky_parse('${updates}')) < 2 then return end``` at the top of the drawing function.
 
 ***
 

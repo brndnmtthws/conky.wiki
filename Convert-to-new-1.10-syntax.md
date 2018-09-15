@@ -11,7 +11,7 @@ Unfortunately the convert script is not flawless, you might still need to tweak 
 
 * The most noticeable changes are the settings section, all the settings are now place in `conky.config = { settings here };` and the text is place in `conky.text = [[ text section ]];`.
 
-* The values in the config section are separated by a `,` 
+* The values in the config section are separated by a `,`
 
 * Comments start with `-- this is a comment`. You can have multiline comments by using:
 ```

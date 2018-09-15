@@ -160,7 +160,7 @@ ea for end angle
 (i will be giving angles in degrees when i call the function)
 
 i want all my circles to be white with a line thickness of 1, so im going to set color,alpha and line_width in the function itself
- 
+
 ```
 function circle(mx,my,rad,sa,ea)
 cairo_set_source_rgba (cr,1,1,1,1)

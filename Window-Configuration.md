@@ -31,7 +31,7 @@ by changing `own_window_argb_value` you can alter the transparency. This does no
 
 Possible issues:
 
- * Black flickering may occur on transparent conky windows. This is caused by a design decision in Gnome (on which cinnamon is build) which has a black root window instead of the set background image [source needed]. Currently there is no work around (gnome "issue"). 
+ * Black flickering may occur on transparent conky windows. This is caused by a design decision in Gnome (on which cinnamon is build) which has a black root window instead of the set background image [source needed]. Currently there is no work around (gnome "issue").
  * If you have got an alignment issue, everything draws on the left, make sure the option 'Disable workarounds' is disabled, see [issue](https://github.com/linuxmint/Cinnamon/issues/5566). To disable this option use: `gsettings set org.cinnamon.desktop.wm.preferences disable-workarounds false`, thanks to [SethDusek](https://github.com/brndnmtthws/conky/issues/228) for solving this issue.
 
 ## GNU screen

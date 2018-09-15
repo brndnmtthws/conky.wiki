@@ -50,7 +50,7 @@ function conky_main()
     cr=nil
 end
 ```
-to test this lua script add these lines into conky configuration file inside 
+to test this lua script add these lines into conky configuration file inside
 
 `conky.config = { ... }` section
 ```

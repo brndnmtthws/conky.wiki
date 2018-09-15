@@ -71,7 +71,7 @@ conky.config = {
 	use_spacer = 'none',
 };
 
-conky.text = 
+conky.text =
 [[${scroll 16 $nodename - $sysname $kernel on $machine | }
 Uptime: $uptime
 Frequency (in MHz): $freq

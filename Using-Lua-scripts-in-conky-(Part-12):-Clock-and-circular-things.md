@@ -11,7 +11,7 @@ In this section I'm going to go through the code to get an analogue style clock 
 
 And as always to start with you need to think about what you want it to look like...
 
-Let's keep it simple and have a thin white circle on the outside, 
+Let's keep it simple and have a thin white circle on the outside,
 marks for the positions of the hours around the face just on the inside of the circle
      marks will be short white lines
 3 hands, hours and minutes in white
@@ -79,7 +79,7 @@ look at line 24 again... `cairo_arc (clock_centerx,clock_centery,clock_radius,0,
 yes, as the error said i had not put in the "cr" as the first entry in the curved brackets
 should be like this `cairo_arc (cr,clock_centerx,clock_centery,clock_radius,0,2*math.pi)`
 
-fixed... fire it up!  success!  i have a white circle 
+fixed... fire it up!  success!  i have a white circle
 the amended code...
 ```
 function conky_main

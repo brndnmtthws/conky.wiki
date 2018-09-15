@@ -14,7 +14,7 @@
 #	LINES = How many titles to display (default 5)
 #	TITLENUM = How many times the title of the feed itself is specified, usually 1 or 2 (default 2)
 #
-# Usage Example		
+# Usage Example
 #		${execi 300 /home/youruser/scripts/conky-rss.sh http://www.foxnews.com/xmlfeed/rss/0,4313,1,00.rss 4 2}
 
 #RSS Setup - Don't change unless you want these values hard-coded!

@@ -47,7 +47,7 @@ if the string named `bar_value` has a value of less than 80 then the color is se
 -all code between **then** and **else** is done
 if the value of `bar_value` is not less than 80 (ie equal to or greater than 80) then color is set to the alarm color
 -all the code between then and else is skipped and everything between **else** and e**nd** is done
- 
+
 this would have also worked
 ```lua
 if bar_value>=80 then

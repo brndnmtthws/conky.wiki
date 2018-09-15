@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# imap_status.sh by drphibes 
+# imap_status.sh by drphibes
 #
 # Script to query dovecot's PREAUTH imap binary for maildir status with an imap STATUS command.
 # RFC3501 defines the following valid status items:
@@ -25,7 +25,7 @@
 #
 # Pump a STATUS command into the PREAUTH imap binary and parse for the return value.
 #
-# Examples: 
+# Examples:
 #
 # ./imap_status.sh inbox UNSEEN
 # ./imap_status.sh inbox MESSAGES

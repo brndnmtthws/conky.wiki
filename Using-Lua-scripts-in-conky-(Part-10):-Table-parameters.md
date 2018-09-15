@@ -84,7 +84,7 @@ dosomething(dosettings)
 function dosomething(settings)
 ```
 
-**NOTE** the name of the table you put your settings into (dosettings in the above) and the table name you set for the function itself to use (settings in the above example) don't have to be the same 
+**NOTE** the name of the table you put your settings into (dosettings in the above) and the table name you set for the function itself to use (settings in the above example) don't have to be the same
 
 function "dosomething" just puts the info inside table "dosettings" and puts it into table "settings" in the same order
 

@@ -73,8 +73,8 @@ cairo_move_to (cr,100,100);cairo_show_text (cr,"hello world");cairo_stroke (cr)
 but i find that this can make things harder to navigate when looking back through the script to track down an error for example
 
 using either of the above code examples  we are going to:
-- print "hello world" 
-- in white 
+- print "hello world"
+- in white
 - using the mono font
 - at font size 12
 - at coordinates 100,100
@@ -82,7 +82,7 @@ using either of the above code examples  we are going to:
 
 but lets look closer at what and how those things are set.
 
-**font names** must be set within quotes 
+**font names** must be set within quotes
 but note in the first example, once the font has been set to a string, the string itself is called without quotes
 
 the same goes for plain text which must also be in quotes

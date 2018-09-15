@@ -466,7 +466,7 @@ Note: To see the complete list of settings that are available in your version of
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">net_avg_samples</td>
-<td>The number of samples to average for net data 
+<td>The number of samples to average for net data
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -641,7 +641,7 @@ Note: To see the complete list of settings that are available in your version of
         segments. Substitute N by a digit between 0 and 9,
         inclusively. The value of the variable is being inserted
         into the stuff inside conky.text at the corresponding position,
-        but before some substitutions are applied: 
+        but before some substitutions are applied:
         <ul>
 <li>'\n' -&gt; newline</li>
 <li>'\\' -&gt; backslash</li>

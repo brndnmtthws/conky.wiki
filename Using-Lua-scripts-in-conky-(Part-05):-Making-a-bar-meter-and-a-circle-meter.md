@@ -40,7 +40,7 @@ bar_in_green=1
 bar_in_blue=1
 bar_in_alpha=1
 ```
-we want unique names so that there is no chance of names being duplicated elsewhere in the script and overwriting our settings (i  usually have my string names tell me something about the information kept in the string).  it can be a pain to type long string names over and over again but worse when you run the script and it doesn't work as expected because a string has been overwritten 
+we want unique names so that there is no chance of names being duplicated elsewhere in the script and overwriting our settings (i  usually have my string names tell me something about the information kept in the string).  it can be a pain to type long string names over and over again but worse when you run the script and it doesn't work as expected because a string has been overwritten
 
 drawing the background is then pretty simple, we will used a filled in rectangle
 the only thing to note is that by asking for the _bottom coordinates_, when we come to set the height of the rectangle, our _height will be negative_ (because we are drawing up!)
@@ -63,7 +63,7 @@ but say we wanted our indicator to be 200 pixels high or only 50 pixels high, we
 we know our maximum value for cpu is going to be 100. We need to divide the height we want by this maximum value to get the scale right
 if we set `bar_height=200`
 and `max_value=100`
-then 
+then
 `scale=bar_height/max_value`
 
 scale = 2, so that for every increase of 1 in cpu % reading the bar will move an additional 2 pixels up
@@ -85,7 +85,7 @@ cairo_fill (cr)
 and you have a working cpu indicator bar
 
 **NOW** what you could do is copy this code chunk over and over again, edit the settings and assign a different conky object to each instance for as many bars as you want set up some text to label each bar and your done.
-**HOWEVER** there is a better and easier way to get multiple bars than copying and pasting code we can turn our indicator bar drawing code into a function but more about functions in a later part! 
+**HOWEVER** there is a better and easier way to get multiple bars than copying and pasting code we can turn our indicator bar drawing code into a function but more about functions in a later part!
 
 ### making a cpu indicator circle meter
 im picking cpu as my object of choice for no other reason than it is the one that changes the most
@@ -156,7 +156,7 @@ degrees=360
 scale=degrees/max_value--ie for every 1% increase in cpu% the arc should move an additional 3.6 degrees
 end_angle=value*scale
 ```
-or i could just write `end_angle=value*(360/max_value)` 
+or i could just write `end_angle=value*(360/max_value)`
 now we can plug everything into the arc drawing command like so
 
 ```
@@ -189,7 +189,7 @@ i also went to the conkyrc and put in `${cpu}` in `conky.text = [[ ... ]]` so i 
 but it looked as if the calculations were giving me the correct result, so it must be something in the `cairo_arc` command itself that was going wrong `cairo_arc (cr,ring_center_x,ring_center_y,ring_radius,0,(end_angle-90)*(math.pi/180))`
 
 
-**it was the start angle**, which i had left at 0 
+**it was the start angle**, which i had left at 0
 i hadn't compensated for the arc command quirk so actually my 0 line was 90 degrees further around my circle than i thought it was!
 
 a quick modification later:

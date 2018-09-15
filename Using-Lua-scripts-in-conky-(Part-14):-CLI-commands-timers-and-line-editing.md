@@ -70,7 +70,7 @@ timer=0
 
 updates=1737, interval=60
 timer=57
-and so on.  
+and so on.
 
 With interval=10, timer will be the numbers 0 to 9 in repeating order.
 We can then use the output of timer in an if statement:
@@ -189,9 +189,9 @@ You could set `conky_start` to anything other than 1, but setting it to nil has 
 
 **NOW that we can control our commands lets get back to running them!**
 
-we ran the `df -h` command and stored the output in a string BUT we want to make the information in that string usable.  
+we ran the `df -h` command and stored the output in a string BUT we want to make the information in that string usable.
 
-For example display the mount point for each item using `cairo_show_text`.  Or we want to take the use% for each entry and display that information as a bar or other indicator.  To do this we need to extract the various bits and pieces out of the string and into other strings or tables.  
+For example display the mount point for each item using `cairo_show_text`.  Or we want to take the use% for each entry and display that information as a bar or other indicator.  To do this we need to extract the various bits and pieces out of the string and into other strings or tables.
 
 One of the best methods for doing this in lua is the `string.find` command.
 For example, to get the mount points for each partition listed from `df -h`:
@@ -256,17 +256,17 @@ so this gives us something to match after the mount point.
 The standard patterns you can search for are:
 
 ```
- . --- (a dot) represents all characters. 
-%a --- represents all letters. 
-%c --- represents all control characters. 
-%d --- represents all digits. 
-%l --- represents all lowercase letters. 
-%p --- represents all punctuation characters. 
-%s --- represents all space characters. 
-%u --- represents all uppercase letters. 
-%w --- represents all alphanumeric characters. 
-%x --- represents all hexadecimal digits. 
-%z --- represents the character with representation 0. 
+ . --- (a dot) represents all characters.
+%a --- represents all letters.
+%c --- represents all control characters.
+%d --- represents all digits.
+%l --- represents all lowercase letters.
+%p --- represents all punctuation characters.
+%s --- represents all space characters.
+%u --- represents all uppercase letters.
+%w --- represents all alphanumeric characters.
+%x --- represents all hexadecimal digits.
+%z --- represents the character with representation 0.
 ```
 
 **Important** - the uppercase versions of the above represent the complement of the class. eg. `%U` represents everything except uppercase letters, `%D` represents everything except digits.
@@ -306,7 +306,7 @@ My data is preceded by `%`  and that is what I am matching with `%%%s`
 
 `%%` is a % character  (remember that % itself is a lua "magic" character and needs to be escaped using preceding %)
 
-`%s` is a space character 
+`%s` is a space character
 
 **CAPTURES**
 Captures are specified using round brackets `()`
@@ -358,8 +358,8 @@ Using the value of "finish" from the previous match at the end of this string.fi
 
 This could be repeated so on and so forth until you have all the mountpoints from `df -h`
 
-**BUT** what if you didn't know how many lines you were dealing with?  
-This will most likely be the case as partitions may be mounted or unmounted. 
+**BUT** what if you didn't know how many lines you were dealing with?
+This will most likely be the case as partitions may be mounted or unmounted.
 
 **READING THE OUTPUT LINE BY LINE**
 this can be an extremely useful technique.  This is the general form for the code:
@@ -397,7 +397,7 @@ looking at the print command `print ("this is a line "..line)`
 I have used .. to join together some text "this is a line" with a string called **line**
 The string named line holds each line from the output of the `df -h` command, one after another, in order.
 This is a different kind of **for** loop.
-the loop runs until it has read every line and applied any code within the loop 
+the loop runs until it has read every line and applied any code within the loop
 then the loop breaks and the rest of the code continues.
 
 In the loop i simply had the text "this is a line" added onto the front of each line, hence the output.
@@ -423,7 +423,7 @@ print (used_table[2]) --> 4.9G
 ```
 
 this is the table I set up to receive the values `used_table={}`
-it is important that the table is INSIDE the timer controlled section because whenever the script runs the line: 
+it is important that the table is INSIDE the timer controlled section because whenever the script runs the line:
 `used_table={}`
 
 any contents in the table are deleted and the table is blanked.  So if the table was outside of the timer it would be blanked every cycle BUT data will only be written to the table once every 10 cycles (interval=10).  So 9 cycles out of 10 the table will be blank, which is no good.
@@ -444,7 +444,7 @@ Then looking at the output of `df -h` we need to identify the before and after f
 ```
 /dev/sda1              19G  4.9G   13G  28% /
 ```
-BEFORE the "Used" value is the "Size" value.  
+BEFORE the "Used" value is the "Size" value.
 The Size value looks to be a combination of numbers and punctuation (decimal point) followed by an upper case letter denoting the unit followed by one or more spaces.
 
 So that is what i put into my matching statement before my capture brackets: `[%d%p]*%u%s*`
@@ -479,7 +479,7 @@ if the Used value is greater than 0 the value always ends in an uppercase letter
 ```
 none                  5.0M     0  5.0M   0% /run/lock
 ```
-we only have the 0, and no letter.  
+we only have the 0, and no letter.
 This, however would work to get just the number: `s,f,used=string.find(line,"[%d%p]*%u%s*([%d%p]*)%u*%s")`
 
 However, the expression within the capture brackets no longer matches the first line from `df -h`
@@ -497,7 +497,7 @@ file:close()
 ```
 
 **NOTE** - be careful with your quotation marks.  The curl command requires that you enclose the web address you want to access within quotes, but the lua code also requires that the entire command you want to run be enclosed in quotes.
-Both types of quotes (double " and single ' ) can be used to get around this requirement and it doesn't matter which way around you use them ie enclose the command in one type and the web address in another.  
+Both types of quotes (double " and single ' ) can be used to get around this requirement and it doesn't matter which way around you use them ie enclose the command in one type and the web address in another.
 
 If you use a text editor like gedit, once you save your file as a .lua, you will see that gedit uses different colors to highlight different parts of the text
 For me, quoted text in lua shows pink in gedit  (medit = pink, geany = yellow).

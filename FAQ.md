@@ -121,7 +121,7 @@ Conky is not network transparent so far, though we have plans about
 adding network support. While it's not ready, you can use X forwarding
 to run a Conky window on another computer. Since Conky can output the
 result of an arbitrary script, you can also have the network layer in
-a script, and Conky will happily display your script result.  
+a script, and Conky will happily display your script result.
 
 For `X-forward`, install Conky with all needed (x)libs on the
 target-computer and enable x-forwarding in the sshd.

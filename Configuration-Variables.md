@@ -7,7 +7,7 @@ Depending on how your installation of conky was compiled, not all of the options
 ## 1.9 and earlier versions
 
  * The variables should be used inside the text section--that is, everything after the `TEXT` line that ends the [[configuration settings|Configuration Settings]].
- 
+
  * Variables _without_ arguments should be written like this: `$variable`
 
  * Variables _with_ arguments should be written
@@ -25,7 +25,7 @@ These versions use [Lua](http://www.lua.org/) syntax.
 
  * The variables should be used inside the text section. Start the text
    section with `conky.text = [[ and end it with ]]`.
- 
+
  * Variables _without_ arguments should be written like this: `$variable`
 
  * Variables _with_ arguments should be written
@@ -63,14 +63,14 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#b4cdcd">
 <td align="center">acpifan</td>
 <td align="center"></td>
-<td>ACPI fan state 
+<td>ACPI fan state
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">acpitemp</td>
 <td align="center"></td>
-<td>ACPI temperature in C. 
+<td>ACPI temperature in C.
         <p></p>
 </td>
 </tr>
@@ -78,7 +78,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">addr</td>
 <td align="center">(interface)</td>
 <td>IP address for an interface, or "No Address" if
-        no address is assigned. 
+        no address is assigned.
         <p></p>
 </td>
 </tr>
@@ -86,35 +86,35 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">addrs</td>
 <td align="center">(interface)</td>
 <td>IP addresses for an interface (if one - works
-        like addr). Linux only. 
+        like addr). Linux only.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">adt746xcpu</td>
 <td align="center"></td>
-<td>CPU temperature from therm_adt746x 
+<td>CPU temperature from therm_adt746x
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">adt746xfan</td>
 <td align="center"></td>
-<td>Fan speed from therm_adt746x 
+<td>Fan speed from therm_adt746x
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">alignc</td>
 <td align="center">(num)</td>
-<td>Align text to centre 
+<td>Align text to centre
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">alignr</td>
 <td align="center">(num)</td>
-<td>Right-justify text, with space of N 
+<td>Right-justify text, with space of N
         <p></p>
 </td>
 </tr>
@@ -122,56 +122,56 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">apcupsd</td>
 <td align="center">host</td>
 <td>Sets up the connection to apcupsd daemon. Prints
-        nothing, defaults to localhost:3551 
+        nothing, defaults to localhost:3551
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apcupsd_cable</td>
 <td align="center"></td>
-<td>Prints the UPS connection type. 
+<td>Prints the UPS connection type.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">apcupsd_charge</td>
 <td align="center"></td>
-<td>Current battery capacity in percent. 
+<td>Current battery capacity in percent.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apcupsd_lastxfer</td>
 <td align="center"></td>
-<td>Reason for last transfer from line to battery. 
+<td>Reason for last transfer from line to battery.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">apcupsd_linev</td>
 <td align="center"></td>
-<td>Nominal input voltage. 
+<td>Nominal input voltage.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apcupsd_load</td>
 <td align="center"></td>
-<td>Current load in percent. 
+<td>Current load in percent.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">apcupsd_loadbar</td>
 <td align="center"></td>
-<td>Bar showing current load. 
+<td>Bar showing current load.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apcupsd_loadgauge</td>
 <td align="center">(height),(width)</td>
-<td>Gauge that shows current load. 
+<td>Gauge that shows current load.
         <p></p>
 </td>
 </tr>
@@ -179,56 +179,56 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">apcupsd_loadgraph</td>
 <td align="center">(height),(width) (gradient colour 1) (gradient
             colour 2) (scale) (-t) (-l)</td>
-<td>History graph of current load. 
+<td>History graph of current load.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apcupsd_model</td>
 <td align="center"></td>
-<td>Prints the model of the UPS. 
+<td>Prints the model of the UPS.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">apcupsd_name</td>
 <td align="center"></td>
-<td>Prints the UPS user-defined name. 
+<td>Prints the UPS user-defined name.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apcupsd_status</td>
 <td align="center"></td>
-<td>Prints current status (on-line, on-battery). 
+<td>Prints current status (on-line, on-battery).
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">apcupsd_temp</td>
 <td align="center"></td>
-<td>Current internal temperature. 
+<td>Current internal temperature.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apcupsd_timeleft</td>
 <td align="center"></td>
-<td>Time left to run on battery. 
+<td>Time left to run on battery.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">apcupsd_upsmode</td>
 <td align="center"></td>
-<td>Prints the UPS mode (e.g. standalone). 
+<td>Prints the UPS mode (e.g. standalone).
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">apm_adapter</td>
 <td align="center"></td>
-<td>Display APM AC adapter status (FreeBSD, OpenBSD only) 
+<td>Display APM AC adapter status (FreeBSD, OpenBSD only)
         <p></p>
 </td>
 </tr>
@@ -236,7 +236,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">apm_battery_life</td>
 <td align="center"></td>
 <td>Display APM battery life in percent (FreeBSD, OpenBSD
-        only) 
+        only)
         <p></p>
 </td>
 </tr>
@@ -245,91 +245,91 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center"></td>
 <td>Display remaining APM battery life in hh:mm:ss or
         "unknown" if AC adapterstatus is on-line or charging
-        (FreeBSD, OpenBSD only) 
+        (FreeBSD, OpenBSD only)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">audacious_bar</td>
 <td align="center">(height),(width)</td>
-<td>Progress bar 
+<td>Progress bar
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">audacious_bitrate</td>
 <td align="center"></td>
-<td>Bitrate of current tune 
+<td>Bitrate of current tune
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">audacious_channels</td>
 <td align="center"></td>
-<td>Number of audio channels of current tune 
+<td>Number of audio channels of current tune
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">audacious_filename</td>
 <td align="center"></td>
-<td>Full path and filename of current tune 
+<td>Full path and filename of current tune
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">audacious_frequency</td>
 <td align="center"></td>
-<td>Sampling frequency of current tune 
+<td>Sampling frequency of current tune
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">audacious_length</td>
 <td align="center"></td>
-<td>Total length of current tune as MM:SS 
+<td>Total length of current tune as MM:SS
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">audacious_length_seconds</td>
 <td align="center"></td>
-<td>Total length of current tune in seconds 
+<td>Total length of current tune in seconds
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">audacious_main_volume</td>
 <td align="center"></td>
-<td>The current volume fetched from Audacious 
+<td>The current volume fetched from Audacious
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">audacious_playlist_length</td>
 <td align="center"></td>
-<td>Number of tunes in playlist 
+<td>Number of tunes in playlist
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">audacious_playlist_position</td>
 <td align="center"></td>
-<td>Playlist position of current tune 
+<td>Playlist position of current tune
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">audacious_position</td>
 <td align="center"></td>
-<td>Position of current tune (MM:SS) 
+<td>Position of current tune (MM:SS)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">audacious_position_seconds</td>
 <td align="center"></td>
-<td>Position of current tune in seconds 
+<td>Position of current tune in seconds
         <p></p>
 </td>
 </tr>
@@ -337,7 +337,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">audacious_status</td>
 <td align="center"></td>
 <td>Player status (Playing/Paused/Stopped/Not
-        running) 
+        running)
         <p></p>
 </td>
 </tr>
@@ -345,7 +345,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">audacious_title</td>
 <td align="center">(max length)</td>
 <td>Title of current tune with optional maximum
-        length specifier 
+        length specifier
         <p></p>
 </td>
 </tr>
@@ -354,7 +354,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(num)</td>
 <td>Battery status and remaining percentage capacity
         of ACPI or APM battery. ACPI battery number can be given as
-        argument (default is BAT0). 
+        argument (default is BAT0).
         <p></p>
 </td>
 </tr>
@@ -386,7 +386,7 @@ Note: To see the complete list of variables that are available in your version o
         argument (default is BAT0). This mode display a short
         status, which means that C is displayed instead of
         charging, D for discharging, F for full, N for not present,
-        E for empty and U for unknown. 
+        E for empty and U for unknown.
         <p></p>
 </td>
 </tr>
@@ -395,7 +395,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(num)</td>
 <td>Battery charge/discharge time remaining of ACPI
         battery. ACPI battery number can be given as argument
-        (default is BAT0). 
+        (default is BAT0).
         <p></p>
 </td>
 </tr>
@@ -403,63 +403,63 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">blink</td>
 <td align="center">text_and_other_conky_vars</td>
 <td>Let 'text_and_other_conky_vars' blink on and off.
-        
+
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">bmpx_album</td>
 <td align="center"></td>
-<td>Album in current BMPx track 
+<td>Album in current BMPx track
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">bmpx_artist</td>
 <td align="center"></td>
-<td>Artist in current BMPx track 
+<td>Artist in current BMPx track
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">bmpx_bitrate</td>
 <td align="center"></td>
-<td>Bitrate of the current BMPx track 
+<td>Bitrate of the current BMPx track
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">bmpx_title</td>
 <td align="center"></td>
-<td>Title of the current BMPx track 
+<td>Title of the current BMPx track
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">bmpx_track</td>
 <td align="center"></td>
-<td>Track number of the current BMPx track 
+<td>Track number of the current BMPx track
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">bmpx_uri</td>
 <td align="center"></td>
-<td>URI of the current BMPx track 
+<td>URI of the current BMPx track
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">buffers</td>
 <td align="center"></td>
-<td>Amount of memory buffered 
+<td>Amount of memory buffered
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">cached</td>
 <td align="center"></td>
-<td>Amount of memory cached 
+<td>Amount of memory cached
         <p></p>
 </td>
 </tr>
@@ -597,7 +597,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">colorN</td>
 <td align="center"></td>
 <td>Change drawing color to colorN configuration
-        option, where N is a digit between 0 and 9, inclusively. 
+        option, where N is a digit between 0 and 9, inclusively.
         <p></p>
 </td>
 </tr>
@@ -610,28 +610,28 @@ Note: To see the complete list of variables that are available in your version o
         2} - ${head /proc/meminfo 1}} gives as output
         "cpuinfo_line1 - meminfo_line1" on line 1 and
         "cpuinfo_line2 -" on line 2. $combine vars can also be
-        nested to place more vars next to each other. 
+        nested to place more vars next to each other.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">conky_build_arch</td>
 <td align="center"></td>
-<td>CPU architecture Conky was built for 
+<td>CPU architecture Conky was built for
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">conky_build_date</td>
 <td align="center"></td>
-<td>Date Conky was built 
+<td>Date Conky was built
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">conky_version</td>
 <td align="center"></td>
-<td>Conky version 
+<td>Conky version
         <p></p>
 </td>
 </tr>
@@ -641,7 +641,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>CPU usage in percents. For SMP machines, the CPU
         number can be provided as an argument. ${cpu cpu0} is the
         total usage, and ${cpu cpuX} (X &gt;= 1) are individual
-        CPUs. 
+        CPUs.
         <p></p>
 </td>
 </tr>
@@ -649,7 +649,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">cpubar</td>
 <td align="center">(cpuN) (height),(width)</td>
 <td>Bar that shows CPU usage, height is bar's height
-        in pixels. See $cpu for more info on SMP. 
+        in pixels. See $cpu for more info on SMP.
         <p></p>
 </td>
 </tr>
@@ -658,7 +658,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(cpuN) (height),(width)</td>
 <td>Elliptical gauge that shows CPU usage, height and
         width are gauge's vertical and horizontal axis
-        respectively. See $cpu for more info on SMP. 
+        respectively. See $cpu for more info on SMP.
         <p></p>
 </td>
 </tr>
@@ -672,7 +672,7 @@ Note: To see the complete list of variables that are available in your version o
         -l switch. Takes the switch '-t' to use a temperature
         gradient, which makes the gradient values change depending
         on the amplitude of a particular graph value (try it and
-        see). 
+        see).
         <p></p>
 </td>
 </tr>
@@ -695,7 +695,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">desktop</td>
 <td align="center"></td>
 <td>Number of the desktop on which conky is running
-        or the message "Not running in X" if this is the case. 
+        or the message "Not running in X" if this is the case.
         <p></p>
 </td>
 </tr>
@@ -703,7 +703,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">desktop_name</td>
 <td align="center"></td>
 <td>Name of the desktop on which conky is running or
-        the message "Not running in X" if this is the case. 
+        the message "Not running in X" if this is the case.
         <p></p>
 </td>
 </tr>
@@ -711,7 +711,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">desktop_number</td>
 <td align="center"></td>
 <td>Number of desktops or the message "Not running in
-        X" if this is the case. 
+        X" if this is the case.
         <p></p>
 </td>
 </tr>
@@ -720,7 +720,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">device</td>
 <td>Disk protection status, if supported (needs
         kernel-patch). Prints either "frozen" or "free " (note the
-        padding). 
+        padding).
         <p></p>
 </td>
 </tr>
@@ -738,7 +738,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">diskio_read</td>
 <td align="center">(device)</td>
 <td>Displays current disk IO for reads. Device as in
-        diskio. 
+        diskio.
         <p></p>
 </td>
 </tr>
@@ -746,7 +746,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">diskio_write</td>
 <td align="center">(device)</td>
 <td>Displays current disk IO for writes. Device as in
-        diskio. 
+        diskio.
         <p></p>
 </td>
 </tr>
@@ -760,7 +760,7 @@ Note: To see the complete list of variables that are available in your version o
         you use -l switch. Takes the switch '-t' to use a
         temperature gradient, which makes the gradient values
         change depending on the amplitude of a particular graph
-        value (try it and see). 
+        value (try it and see).
         <p></p>
 </td>
 </tr>
@@ -774,7 +774,7 @@ Note: To see the complete list of variables that are available in your version o
         (to see small numbers) when you use -l switch. Takes the
         switch '-t' to use a temperature gradient, which makes the
         gradient values change depending on the amplitude of a
-        particular graph value (try it and see). 
+        particular graph value (try it and see).
         <p></p>
 </td>
 </tr>
@@ -788,7 +788,7 @@ Note: To see the complete list of variables that are available in your version o
         (to see small numbers) when you use -l switch. Takes the
         switch '-t' to use a temperature gradient, which makes the
         gradient values change depending on the amplitude of a
-        particular graph value (try it and see). 
+        particular graph value (try it and see).
         <p></p>
 </td>
 </tr>
@@ -809,14 +809,14 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#fffafa">
 <td align="center">downspeed</td>
 <td align="center">(net)</td>
-<td>Download speed in suitable IEC units 
+<td>Download speed in suitable IEC units
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">downspeedf</td>
 <td align="center">(net)</td>
-<td>Download speed in KiB with one decimal 
+<td>Download speed in KiB with one decimal
         <p></p>
 </td>
 </tr>
@@ -830,7 +830,7 @@ Note: To see the complete list of variables that are available in your version o
         when you use -l switch. Takes the switch '-t' to use a
         temperature gradient, which makes the gradient values
         change depending on the amplitude of a particular graph
-        value (try it and see). 
+        value (try it and see).
         <p></p>
 </td>
 </tr>
@@ -839,28 +839,28 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails marked as draft in the specified
         mailbox or mail spool if not. Only maildir type mailboxes
-        are supported, mbox type will return -1. 
+        are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">else</td>
 <td align="center"></td>
-<td>Text to show if any of the above are not true 
+<td>Text to show if any of the above are not true
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">endif</td>
 <td align="center"></td>
-<td>Ends an $if block. 
+<td>Ends an $if block.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">entropy_avail</td>
 <td align="center"></td>
-<td>Current entropy available for crypto freaks 
+<td>Current entropy available for crypto freaks
         <p></p>
 </td>
 </tr>
@@ -868,7 +868,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">entropy_bar</td>
 <td align="center">(height),(width)</td>
 <td>Normalized bar of available entropy for crypto
-        freaks 
+        freaks
         <p></p>
 </td>
 </tr>
@@ -876,7 +876,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">entropy_perc</td>
 <td align="center"></td>
 <td>Percentage of entropy available in comparison to
-        the poolsize 
+        the poolsize
         <p></p>
 </td>
 </tr>
@@ -884,7 +884,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">entropy_poolsize</td>
 <td align="center"></td>
 <td>Total size of system entropy pool for crypto
-        freaks 
+        freaks
         <p></p>
 </td>
 </tr>
@@ -895,7 +895,7 @@ Note: To see the complete list of variables that are available in your version o
         conky.text interpretation, i.e. parsing any contained text object
         specifications into their output, any occuring '$$' into a
         single '$' and so on. The output is then being parsed
-        again. 
+        again.
         <p></p>
 </td>
 </tr>
@@ -904,7 +904,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">api_userid api_key character_id</td>
 <td>Fetches your currently training skill from the
         Eve Online API servers (http://www.eve-online.com/) and
-        displays the skill along with the remaining training time. 
+        displays the skill along with the remaining training time.
         <p></p>
 </td>
 </tr>
@@ -1037,7 +1037,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails marked as flagged in the
         specified mailbox or mail spool if not. Only maildir type
-        mailboxes are supported, mbox type will return -1. 
+        mailboxes are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
@@ -1047,7 +1047,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>Specify a different font. This new font will
         apply to the current line and everything following. You can
         use a $font with no arguments to change back to the default
-        font (much like with $color) 
+        font (much like with $color)
         <p></p>
 </td>
 </tr>
@@ -1075,7 +1075,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails marked as forwarded in the
         specified mailbox or mail spool if not. Only maildir type
-        mailboxes are supported, mbox type will return -1. 
+        mailboxes are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
@@ -1083,7 +1083,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">freq</td>
 <td align="center">(n)</td>
 <td>Returns CPU #n's frequency in MHz. CPUs are
-        counted from 1. If omitted, the parameter defaults to 1. 
+        counted from 1. If omitted, the parameter defaults to 1.
         <p></p>
 </td>
 </tr>
@@ -1091,7 +1091,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">freq_g</td>
 <td align="center">(n)</td>
 <td>Returns CPU #n's frequency in GHz. CPUs are
-        counted from 1. If omitted, the parameter defaults to 1. 
+        counted from 1. If omitted, the parameter defaults to 1.
         <p></p>
 </td>
 </tr>
@@ -1100,7 +1100,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(height),(width) fs</td>
 <td>Bar that shows how much space is used on a file
         system. height is the height in pixels. fs is any file on
-        that file system. 
+        that file system.
         <p></p>
 </td>
 </tr>
@@ -1109,14 +1109,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(height),(width) fs</td>
 <td>Bar that shows how much space is free on a file
         system. height is the height in pixels. fs is any file on
-        that file system. 
+        that file system.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">fs_free</td>
 <td align="center">(fs)</td>
-<td>Free space on a file system available for users. 
+<td>Free space on a file system available for users.
         <p></p>
 </td>
 </tr>
@@ -1124,35 +1124,35 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">fs_free_perc</td>
 <td align="center">(fs)</td>
 <td>Free percentage of space on a file system
-        available for users. 
+        available for users.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">fs_size</td>
 <td align="center">(fs)</td>
-<td>File system size. 
+<td>File system size.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">fs_type</td>
 <td align="center">(fs)</td>
-<td>File system type. 
+<td>File system type.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">fs_used</td>
 <td align="center">(fs)</td>
-<td>File system used space. 
+<td>File system used space.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">fs_used_perc</td>
 <td align="center">(fs)</td>
-<td>Percent of file system used space. 
+<td>Percent of file system used space.
         <p></p>
 </td>
 </tr>
@@ -1160,7 +1160,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">goto</td>
 <td align="center">x</td>
 <td>The next element will be printed at position 'x'.
-        
+
         <p></p>
 </td>
 </tr>
@@ -1168,7 +1168,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">gw_iface</td>
 <td align="center"></td>
 <td>Displays the default route's interface or
-        "multiple"/"none" accordingly. 
+        "multiple"/"none" accordingly.
         <p></p>
 </td>
 </tr>
@@ -1176,7 +1176,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">gw_ip</td>
 <td align="center"></td>
 <td>Displays the default gateway's IP or
-        "multiple"/"none" accordingly. 
+        "multiple"/"none" accordingly.
         <p></p>
 </td>
 </tr>
@@ -1197,14 +1197,14 @@ Note: To see the complete list of variables that are available in your version o
 <td>Displays first N lines of supplied text file. The
         file is checked every 'next_check' update. If next_check is
         not supplied, Conky defaults to 2. Max of 30 lines can be
-        displayed, or until the text buffer is filled. 
+        displayed, or until the text buffer is filled.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">hr</td>
 <td align="center">(height)</td>
-<td>Horizontal line, height is the height in pixels 
+<td>Horizontal line, height is the height in pixels
         <p></p>
 </td>
 </tr>
@@ -1221,7 +1221,7 @@ Note: To see the complete list of variables that are available in your version o
         'offset' allow precalculation of the raw input, which is
         being modified as follows: 'input = input * factor +
         offset'. Note that they have to be given as decimal values
-        (i.e. contain at least one decimal place). 
+        (i.e. contain at least one decimal place).
         <p></p>
 </td>
 </tr>
@@ -1237,7 +1237,7 @@ Note: To see the complete list of variables that are available in your version o
         allow precalculation of the raw input, which is being
         modified as follows: 'input = input * factor + offset'.
         Note that they have to be given as decimal values (i.e.
-        contain at least one decimal place). 
+        contain at least one decimal place).
         <p></p>
 </td>
 </tr>
@@ -1247,7 +1247,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays whether ac power is on, as listed in
         /proc/i8k (translated to human-readable). Beware that this
-        is by default not enabled by i8k itself. 
+        is by default not enabled by i8k itself.
         <p></p>
 </td>
 </tr>
@@ -1255,7 +1255,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">i8k_bios</td>
 <td align="center"></td>
 <td>If running the i8k kernel driver for Inspiron
-        laptops, displays the bios version as listed in /proc/i8k. 
+        laptops, displays the bios version as listed in /proc/i8k.
         <p></p>
 </td>
 </tr>
@@ -1264,7 +1264,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center"></td>
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays the volume buttons status as listed in
-        /proc/i8k. 
+        /proc/i8k.
         <p></p>
 </td>
 </tr>
@@ -1273,7 +1273,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center"></td>
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays the cpu temperature in Celsius, as
-        reported by /proc/i8k. 
+        reported by /proc/i8k.
         <p></p>
 </td>
 </tr>
@@ -1283,7 +1283,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays the left fan's rate of rotation, in
         revolutions per minute as listed in /proc/i8k. Beware, some
-        laptops i8k reports these fans in reverse order. 
+        laptops i8k reports these fans in reverse order.
         <p></p>
 </td>
 </tr>
@@ -1293,7 +1293,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays the left fan status as listed in
         /proc/i8k (translated to human-readable). Beware, some
-        laptops i8k reports these fans in reverse order. 
+        laptops i8k reports these fans in reverse order.
         <p></p>
 </td>
 </tr>
@@ -1303,7 +1303,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays the right fan's rate of rotation, in
         revolutions per minute as listed in /proc/i8k. Beware, some
-        laptops i8k reports these fans in reverse order. 
+        laptops i8k reports these fans in reverse order.
         <p></p>
 </td>
 </tr>
@@ -1313,7 +1313,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays the right fan status as listed in
         /proc/i8k (translated to human-readable). Beware, some
-        laptops i8k reports these fans in reverse order. 
+        laptops i8k reports these fans in reverse order.
         <p></p>
 </td>
 </tr>
@@ -1322,7 +1322,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center"></td>
 <td>If running the i8k kernel driver for Inspiron
         laptops, displays your laptop serial number as listed in
-        /proc/i8k. 
+        /proc/i8k.
         <p></p>
 </td>
 </tr>
@@ -1330,7 +1330,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">i8k_version</td>
 <td align="center"></td>
 <td>If running the i8k kernel driver for Inspiron
-        laptops, displays the version formatting of /proc/i8k. 
+        laptops, displays the version formatting of /proc/i8k.
         <p></p>
 </td>
 </tr>
@@ -1338,14 +1338,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">ibm_brightness</td>
 <td align="center"></td>
 <td>If running the IBM ACPI, displays the brigtness
-        of the laptops's LCD (0-7). 
+        of the laptops's LCD (0-7).
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">ibm_fan</td>
 <td align="center"></td>
-<td>If running the IBM ACPI, displays the fan speed. 
+<td>If running the IBM ACPI, displays the fan speed.
         <p></p>
 </td>
 </tr>
@@ -1354,7 +1354,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">N</td>
 <td>If running the IBM ACPI, displays the
         temperatures from the IBM temperature sensors (N=0..7)
-        Sensor 0 is on the CPU, 3 is on the GPU. 
+        Sensor 0 is on the CPU, 3 is on the GPU.
         <p></p>
 </td>
 </tr>
@@ -1370,7 +1370,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">ibm_volume</td>
 <td align="center"></td>
 <td>If running the IBM ACPI, displays the "master"
-        volume, controlled by the volume keys (0-14). 
+        volume, controlled by the volume keys (0-14).
         <p></p>
 </td>
 </tr>
@@ -1398,14 +1398,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">iconv_start</td>
 <td align="center">codeset_from codeset_to</td>
 <td>Convert text from one codeset to another using
-        GNU iconv. Needs to be stopped with iconv_stop. 
+        GNU iconv. Needs to be stopped with iconv_stop.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">iconv_stop</td>
 <td align="center"></td>
-<td>Stop iconv codeset conversion. 
+<td>Stop iconv codeset conversion.
         <p></p>
 </td>
 </tr>
@@ -1413,7 +1413,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">if_empty</td>
 <td align="center">(var)</td>
 <td>if conky variable VAR is empty, display
-        everything between $if_empty and the matching $endif 
+        everything between $if_empty and the matching $endif
         <p></p>
 </td>
 </tr>
@@ -1424,7 +1424,7 @@ Note: To see the complete list of variables that are available in your version o
         if_existing and the matching $endif. The optional second
         parameter checks for FILE containing the specified string
         and prints everything between $if_existing and the matching
-        $endif. 
+        $endif.
         <p></p>
 </td>
 </tr>
@@ -1432,7 +1432,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">if_gw</td>
 <td align="center"></td>
 <td>if there is at least one default gateway, display
-        everything between $if_gw and the matching $endif 
+        everything between $if_gw and the matching $endif
         <p></p>
 </td>
 </tr>
@@ -1445,22 +1445,22 @@ Note: To see the complete list of variables that are available in your version o
         Valid expressions consist of a left side, an operator and a
         right side. Left and right sides are being parsed for
         contained text objects before evaluation. Recognised left
-        and right side types are: 
+        and right side types are:
         <ul>
 <li>
-            <strong>double</strong> - 
+            <strong>double</strong> -
 	Argument consists of only
             digits and a single dot.</li>
 <li>
-            <strong>long</strong> - 
+            <strong>long</strong> -
 	Argument consists of only
             digits.</li>
 <li>
-            <strong>string</strong> - 
+            <strong>string</strong> -
 	Argument is enclosed in
             quotation marks (")</li>
 </ul>Valid operands are: '&gt;', '&lt;', '&gt;=',
-        '&lt;=', '==', '!='. 
+        '&lt;=', '==', '!='.
         <p></p>
 </td>
 </tr>
@@ -1469,7 +1469,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(mixer)</td>
 <td>If mixer exists, display everything between
         $if_mixer_mute and the matching $endif. If no mixer is
-        specified, "Vol" is used. 
+        specified, "Vol" is used.
         <p></p>
 </td>
 </tr>
@@ -1477,7 +1477,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">if_mounted</td>
 <td align="center">(mountpoint)</td>
 <td>if MOUNTPOINT is mounted, display everything
-        between $if_mounted and the matching $endif 
+        between $if_mounted and the matching $endif
         <p></p>
 </td>
 </tr>
@@ -1485,7 +1485,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">if_mpd_playing</td>
 <td align="center"></td>
 <td>if mpd is playing or paused, display everything
-        between $if_mpd_playing and the matching $endif 
+        between $if_mpd_playing and the matching $endif
         <p></p>
 </td>
 </tr>
@@ -1500,9 +1500,9 @@ Note: To see the complete list of variables that are available in your version o
         be true if there is a running process with the command line
         /usr/bin/conky -u 5:
         <ul><li>
-                <strong>${if_running conky -u 5}</strong> - 
+                <strong>${if_running conky -u 5}</strong> -
 	 or
-                <strong>${if_running conky}</strong> - 
+                <strong>${if_running conky}</strong> -
             </li></ul>
         It is important not to include trailing spaces. For example,
         ${if_running conky } will be false.
@@ -1514,7 +1514,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(INDEX)</td>
 <td>when using smapi, if the battery with index INDEX
         is installed, display everything between
-        $if_smapi_bat_installed and the matching $endif 
+        $if_smapi_bat_installed and the matching $endif
         <p></p>
 </td>
 </tr>
@@ -1522,7 +1522,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">if_up</td>
 <td align="center">(interface)</td>
 <td>if INTERFACE exists and is up, display everything
-        between $if_up and the matching $endif 
+        between $if_up and the matching $endif
         <p></p>
 </td>
 </tr>
@@ -1535,7 +1535,7 @@ Note: To see the complete list of variables that are available in your version o
         reached. Example : "{$if_updatenr 1}foo$endif{$if_updatenr
         2}bar$endif{$if_updatenr 4}$endif" shows foo 25% of the
         time followed by bar 25% of the time followed by nothing
-        the other half of the time. 
+        the other half of the time.
         <p></p>
 </td>
 </tr>
@@ -1543,7 +1543,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">if_xmms2_connected</td>
 <td align="center"></td>
 <td>Display everything between $if_xmms2_connected
-        and the matching $endif if xmms2 is running. 
+        and the matching $endif if xmms2 is running.
         <p></p>
 </td>
 </tr>
@@ -1566,7 +1566,7 @@ Note: To see the complete list of variables that are available in your version o
         rendered as per the arguments passed. The only reason
         $image is part of the conky.text section, is to allow for runtime
         modifications, through $execp $lua_parse, or some other
-        method. 
+        method.
         <p></p>
 </td>
 </tr>
@@ -1581,7 +1581,7 @@ Note: To see the complete list of variables that are available in your version o
         port is 143, default folder is 'INBOX', default interval is
         5 minutes, and default number of retries before giving up
         is 5. If the password is supplied as '*', you will be
-        prompted to enter the password when Conky starts. 
+        prompted to enter the password when Conky starts.
         <p></p>
 </td>
 </tr>
@@ -1596,7 +1596,7 @@ Note: To see the complete list of variables that are available in your version o
         Default port is 143, default folder is 'INBOX', default
         interval is 5 minutes, and default number of retries before
         giving up is 5. If the password is supplied as '*', you
-        will be prompted to enter the password when Conky starts. 
+        will be prompted to enter the password when Conky starts.
         <p></p>
 </td>
 </tr>
@@ -1604,14 +1604,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">ioscheduler</td>
 <td align="center">disk</td>
 <td>Prints the current ioscheduler used for the given
-        disk name (i.e. e.g. "hda" or "sdb") 
+        disk name (i.e. e.g. "hda" or "sdb")
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">kernel</td>
 <td align="center"></td>
-<td>Kernel version 
+<td>Kernel version
         <p></p>
 </td>
 </tr>
@@ -1625,14 +1625,14 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#b4cdcd">
 <td align="center">laptop_mode</td>
 <td align="center"></td>
-<td>The value of /proc/sys/vm/laptop_mode 
+<td>The value of /proc/sys/vm/laptop_mode
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">lines</td>
 <td align="center">textfile</td>
-<td>Displays the number of lines in the given file 
+<td>Displays the number of lines in the given file
         <p></p>
 </td>
 </tr>
@@ -1654,7 +1654,7 @@ Note: To see the complete list of variables that are available in your version o
         scale (to see small numbers) when you use the -l switch.
         Takes the switch '-t' to use a temperature gradient, which
         makes the gradient values change depending on the amplitude
-        of a particular graph value (try it and see). 
+        of a particular graph value (try it and see).
         <p></p>
 </td>
 </tr>
@@ -1666,7 +1666,7 @@ Note: To see the complete list of variables that are available in your version o
         to load scripts. Conky puts 'conky_' in front of
         function_name to prevent accidental calls to the wrong
         function unless you put you place 'conky_' in front of it
-        yourself. 
+        yourself.
         <p></p>
 </td>
 </tr>
@@ -1679,7 +1679,7 @@ Note: To see the complete list of variables that are available in your version o
         0 and 100. See also 'lua_load' on how to load scripts.
         Conky puts 'conky_' in front of function_name to prevent
         accidental calls to the wrong function unless you put you
-        place 'conky_' in front of it yourself. 
+        place 'conky_' in front of it yourself.
         <p></p>
 </td>
 </tr>
@@ -1692,7 +1692,7 @@ Note: To see the complete list of variables that are available in your version o
         between 0 and 100. See also 'lua_load' on how to load
         scripts. Conky puts 'conky_' in front of function_name to
         prevent accidental calls to the wrong function unless you
-        put you place 'conky_' in front of it yourself. 
+        put you place 'conky_' in front of it yourself.
         <p></p>
 </td>
 </tr>
@@ -1708,7 +1708,7 @@ Note: To see the complete list of variables that are available in your version o
         on the amplitude of a particular graph value (try it and
         see). Conky puts 'conky_' in front of function_name to
         prevent accidental calls to the wrong function unless you
-        put you place 'conky_' in front of it yourself. 
+        put you place 'conky_' in front of it yourself.
         <p></p>
 </td>
 </tr>
@@ -1721,14 +1721,14 @@ Note: To see the complete list of variables that are available in your version o
         how to load scripts. Conky puts 'conky_' in front of
         function_name to prevent accidental calls to the wrong
         function unless you put you place 'conky_' in front of it
-        yourself. 
+        yourself.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">machine</td>
 <td align="center"></td>
-<td>Machine, i686 for example 
+<td>Machine, i686 for example
         <p></p>
 </td>
 </tr>
@@ -1739,7 +1739,7 @@ Note: To see the complete list of variables that are available in your version o
         spool if not. Both mbox and maildir type mailboxes are
         supported. You can use a program like fetchmail to get
         mails from some server using your favourite protocol. See
-        also new_mails. 
+        also new_mails.
         <p></p>
 </td>
 </tr>
@@ -1750,14 +1750,14 @@ Note: To see the complete list of variables that are available in your version o
 <td>Print a summary of recent messages in an mbox
         format mailbox. mbox parameter is the filename of the
         mailbox (can be encapsulated using '"', ie. ${mboxscan -n
-        10 "/home/brenden/some box"} 
+        10 "/home/brenden/some box"}
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mem</td>
 <td align="center"></td>
-<td>Amount of memory in use 
+<td>Amount of memory in use
         <p></p>
 </td>
 </tr>
@@ -1771,7 +1771,7 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#b4cdcd">
 <td align="center">membar</td>
 <td align="center">(height),(width)</td>
-<td>Bar that shows amount of memory in use 
+<td>Bar that shows amount of memory in use
         <p></p>
 </td>
 </tr>
@@ -1793,14 +1793,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">memeasyfree</td>
 <td align="center"></td>
 <td>Amount of free memory including the memory that
-        is very easily freed (buffers/cache) 
+        is very easily freed (buffers/cache)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">memfree</td>
 <td align="center"></td>
-<td>Amount of free memory 
+<td>Amount of free memory
         <p></p>
 </td>
 </tr>
@@ -1808,7 +1808,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">memgauge</td>
 <td align="center">(height),(width)</td>
 <td>Gauge that shows amount of memory in use (see
-        cpugauge) 
+        cpugauge)
         <p></p>
 </td>
 </tr>
@@ -1820,21 +1820,21 @@ Note: To see the complete list of variables that are available in your version o
         see small numbers) when you use the -l switch. Takes the
         switch '-t' to use a temperature gradient, which makes the
         gradient values change depending on the amplitude of a
-        particular graph value (try it and see). 
+        particular graph value (try it and see).
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">memmax</td>
 <td align="center"></td>
-<td>Total amount of memory 
+<td>Total amount of memory
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">memperc</td>
 <td align="center"></td>
-<td>Percentage of memory in use 
+<td>Percentage of memory in use
         <p></p>
 </td>
 </tr>
@@ -1857,7 +1857,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">mixerbar</td>
 <td align="center">(device)</td>
 <td>Displays mixer value in a bar as reported by the
-        OS. See docs for $mixer for details on arguments. 
+        OS. See docs for $mixer for details on arguments.
         <p></p>
 </td>
 </tr>
@@ -1865,7 +1865,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">mixerl</td>
 <td align="center">(device)</td>
 <td>Prints the left channel mixer value as reported
-        by the OS. See docs for $mixer for details on arguments. 
+        by the OS. See docs for $mixer for details on arguments.
         <p></p>
 </td>
 </tr>
@@ -1874,7 +1874,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(device)</td>
 <td>Displays the left channel mixer value in a bar as
         reported by the OS. See docs for $mixer for details on
-        arguments. 
+        arguments.
         <p></p>
 </td>
 </tr>
@@ -1882,7 +1882,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">mixerr</td>
 <td align="center">(device)</td>
 <td>Prints the right channel mixer value as reported
-        by the OS. See docs for $mixer for details on arguments. 
+        by the OS. See docs for $mixer for details on arguments.
         <p></p>
 </td>
 </tr>
@@ -1891,84 +1891,84 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(device)</td>
 <td>Displays the right channel mixer value in a bar
         as reported by the OS. See docs for $mixer for details on
-        arguments. 
+        arguments.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">moc_album</td>
 <td align="center"></td>
-<td>Album of the current MOC song 
+<td>Album of the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">moc_artist</td>
 <td align="center"></td>
-<td>Artist of the current MOC song 
+<td>Artist of the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">moc_bitrate</td>
 <td align="center"></td>
-<td>Bitrate in the current MOC song 
+<td>Bitrate in the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">moc_curtime</td>
 <td align="center"></td>
-<td>Current time of the current MOC song 
+<td>Current time of the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">moc_file</td>
 <td align="center"></td>
-<td>File name of the current MOC song 
+<td>File name of the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">moc_rate</td>
 <td align="center"></td>
-<td>Rate of the current MOC song 
+<td>Rate of the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">moc_song</td>
 <td align="center"></td>
-<td>The current song name being played in MOC. 
+<td>The current song name being played in MOC.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">moc_state</td>
 <td align="center"></td>
-<td>Current state of MOC; playing, stopped etc. 
+<td>Current state of MOC; playing, stopped etc.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">moc_timeleft</td>
 <td align="center"></td>
-<td>Time left in the current MOC song 
+<td>Time left in the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">moc_title</td>
 <td align="center"></td>
-<td>Title of the current MOC song 
+<td>Title of the current MOC song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">moc_totaltime</td>
 <td align="center"></td>
-<td>Total length of the current MOC song 
+<td>Total length of the current MOC song
         <p></p>
 </td>
 </tr>
@@ -1976,7 +1976,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">monitor</td>
 <td align="center"></td>
 <td>Number of the monitor on which conky is running
-        or the message "Not running in X" if this is the case. 
+        or the message "Not running in X" if this is the case.
         <p></p>
 </td>
 </tr>
@@ -1984,14 +1984,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">monitor_number</td>
 <td align="center"></td>
 <td>Number of monitors or the message "Not running in
-        X" if this is the case. 
+        X" if this is the case.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_album</td>
 <td align="center"></td>
-<td>Album in current MPD song 
+<td>Album in current MPD song
         <p></p>
 </td>
 </tr>
@@ -1999,28 +1999,28 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">mpd_artist</td>
 <td align="center"></td>
 <td>Artist in current MPD song must be enabled at
-        compile 
+        compile
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_albumartist</td>
 <td align="center"></td>
-<td>Artist of the album of the current MPD song. 
+<td>Artist of the album of the current MPD song.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mpd_bar</td>
 <td align="center">(height),(width)</td>
-<td>Bar of mpd's progress 
+<td>Bar of mpd's progress
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_bitrate</td>
 <td align="center"></td>
-<td>Bitrate of current song 
+<td>Bitrate of current song
         <p></p>
 </td>
 </tr>
@@ -2034,49 +2034,49 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_elapsed</td>
 <td align="center"></td>
-<td>Song's elapsed time 
+<td>Song's elapsed time
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mpd_file</td>
 <td align="center"></td>
-<td>Prints the file name of the current MPD song 
+<td>Prints the file name of the current MPD song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_length</td>
 <td align="center"></td>
-<td>Song's length 
+<td>Song's length
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mpd_name</td>
 <td align="center"></td>
-<td>Prints the MPD name field 
+<td>Prints the MPD name field
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_percent</td>
 <td align="center"></td>
-<td>Percent of song's progress 
+<td>Percent of song's progress
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mpd_random</td>
 <td align="center"></td>
-<td>Random status (On/Off) 
+<td>Random status (On/Off)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_repeat</td>
 <td align="center"></td>
-<td>Repeat status (On/Off) 
+<td>Repeat status (On/Off)
         <p></p>
 </td>
 </tr>
@@ -2084,35 +2084,35 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">mpd_smart</td>
 <td align="center">(max length)</td>
 <td>Prints the song name in either the form "artist -
-        title" or file name, depending on whats available 
+        title" or file name, depending on whats available
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_status</td>
 <td align="center"></td>
-<td>Playing, stopped, et cetera. 
+<td>Playing, stopped, et cetera.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mpd_title</td>
 <td align="center">(max length)</td>
-<td>Title of current MPD song 
+<td>Title of current MPD song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">mpd_track</td>
 <td align="center"></td>
-<td>Prints the MPD track field 
+<td>Prints the MPD track field
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mpd_vol</td>
 <td align="center"></td>
-<td>MPD's volume 
+<td>MPD's volume
         <p></p>
 </td>
 </tr>
@@ -2128,7 +2128,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">nameserver</td>
 <td align="center">(index)</td>
 <td>Print a nameserver from /etc/resolv.conf. Index
-        starts at and defaults to 0. 
+        starts at and defaults to 0.
         <p></p>
 </td>
 </tr>
@@ -2137,14 +2137,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(mailbox)</td>
 <td>Unread mail count in the specified mailbox or
         mail spool if not. Both mbox and maildir type mailboxes are
-        supported. 
+        supported.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">nodename</td>
 <td align="center"></td>
-<td>Hostname 
+<td>Hostname
         <p></p>
 </td>
 </tr>
@@ -2171,33 +2171,33 @@ Note: To see the complete list of variables that are available in your version o
 <td>Nvidia graficcard support for the XNVCtrl
         library. Each option can be shortened to the least
         significant part. Temperatures are printed as float, all
-        other values as integer. 
+        other values as integer.
         <ul>
 <li>
-		<strong>threshold</strong> - 
+		<strong>threshold</strong> -
 		The thresholdtemperature at
 			which the gpu slows down
             </li>
 <li>
-		<strong>temp</strong> - 
+		<strong>temp</strong> -
 		Gives the gpu current
 			temperature
             </li>
 <li>
-                <strong>ambient</strong> - 
+                <strong>ambient</strong> -
                 Gives current air temperature near GPU
                 case
             </li>
 <li>
-                <strong>gpufreq</strong> - 
+                <strong>gpufreq</strong> -
                 Gives the current gpu frequency
             </li>
 <li>
-                <strong>memfreq</strong> - 
+                <strong>memfreq</strong> -
                 Gives the current mem frequency
             </li>
 <li>
-                <strong>imagequality</strong> - 
+                <strong>imagequality</strong> -
                 Which imagequality should be chosen by
                 OpenGL applications
             </li>
@@ -2208,14 +2208,14 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#fffafa">
 <td align="center">offset</td>
 <td align="center">(pixels)</td>
-<td>Move text over by N pixels. See also $voffset. 
+<td>Move text over by N pixels. See also $voffset.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">outlinecolor</td>
 <td align="center">(color)</td>
-<td>Change outline color 
+<td>Change outline color
         <p></p>
 </td>
 </tr>
@@ -2225,22 +2225,22 @@ Note: To see the complete list of variables that are available in your version o
 <td>If running on Apple powerbook/ibook, display
         information on battery status. The item parameter
         specifies, what information to display. Exactly one item
-        must be specified. Valid items are: 
+        must be specified. Valid items are:
         <ul>
 <li>
-                <strong>status</strong> - 
+                <strong>status</strong> -
                 Display if battery is fully charged,
                 charging, discharging or absent (running on
                 AC)
             </li>
 <li>
-                <strong>percent</strong> - 
+                <strong>percent</strong> -
                 Display charge of battery in percent, if
                 charging or discharging. Nothing will be displayed,
                 if battery is fully charged or absent.
             </li>
 <li>
-                <strong>time</strong> - 
+                <strong>time</strong> -
                 Display the time remaining until the
                 battery will be fully charged or discharged at
                 current rate. Nothing is displayed, if battery is
@@ -2547,7 +2547,7 @@ Note: To see the complete list of variables that are available in your version o
         'offset' allow precalculation of the raw input, which is
         being modified as follows: 'input = input * factor +
         offset'. Note that they have to be given as decimal values
-        (i.e. contain at least one decimal place). 
+        (i.e. contain at least one decimal place).
         <p></p>
 </td>
 </tr>
@@ -2562,7 +2562,7 @@ Note: To see the complete list of variables that are available in your version o
         port is 110, default interval is 5 minutes, and default
         number of retries before giving up is 5. If the password is
         supplied as '*', you will be prompted to enter the password
-        when Conky starts. 
+        when Conky starts.
         <p></p>
 </td>
 </tr>
@@ -2577,14 +2577,14 @@ Note: To see the complete list of variables that are available in your version o
         port is 110, default interval is 5 minutes, and default
         number of retries before giving up is 5. If the password is
         supplied as '*', you will be prompted to enter the password
-        when Conky starts. 
+        when Conky starts.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">processes</td>
 <td align="center"></td>
-<td>Total processes (sleeping and running) 
+<td>Total processes (sleeping and running)
         <p></p>
 </td>
 </tr>
@@ -2611,7 +2611,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails marked as replied in the
         specified mailbox or mail spool if not. Only maildir type
-        mailboxes are supported, mbox type will return -1. 
+        mailboxes are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
@@ -2638,7 +2638,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">running_processes</td>
 <td align="center"></td>
 <td>Running processes (not sleeping), requires Linux
-        2.6 
+        2.6
         <p></p>
 </td>
 </tr>
@@ -2662,7 +2662,7 @@ Note: To see the complete list of variables that are available in your version o
         a '|'-sign. If you change the textcolor inside $scroll it
         will automatically have it's old value back at the end of
         $scroll. The end and the start of text will be separated by
-        'length' number of spaces. 
+        'length' number of spaces.
         <p></p>
 </td>
 </tr>
@@ -2671,14 +2671,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails marked as seen in the specified
         mailbox or mail spool if not. Only maildir type mailboxes
-        are supported, mbox type will return -1. 
+        are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">shadecolor</td>
 <td align="center">(color)</td>
-<td>Change shading color 
+<td>Change shading color
         <p></p>
 </td>
 </tr>
@@ -2690,7 +2690,7 @@ Note: To see the complete list of variables that are available in your version o
         '(FILENAME)' or 'bat (INDEX) (FILENAME)' to display the
         corresponding files' content. This is a very raw method of
         accessing the smapi values. When available, better use one
-        of the smapi_* variables instead. 
+        of the smapi_* variables instead.
         <p></p>
 </td>
 </tr>
@@ -2698,7 +2698,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">smapi_bat_bar</td>
 <td align="center">(INDEX),(height),(width)</td>
 <td>when using smapi, display the remaining capacity
-        of the battery with index INDEX as a bar. 
+        of the battery with index INDEX as a bar.
         <p></p>
 </td>
 </tr>
@@ -2708,7 +2708,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>when using smapi, display the remaining capacity
         in percent of the battery with index INDEX. This is a
         separate variable because it supports the 'use_spacer'
-        configuration option. 
+        configuration option.
         <p></p>
 </td>
 </tr>
@@ -2719,7 +2719,7 @@ Note: To see the complete list of variables that are available in your version o
         the battery with index INDEX in watt. This is a separate
         variable because the original read out value is being
         converted from mW. The sign of the output reflects charging
-        (positive) or discharging (negative) state. 
+        (positive) or discharging (negative) state.
         <p></p>
 </td>
 </tr>
@@ -2729,7 +2729,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>when using smapi, display the current temperature
         of the battery with index INDEX in degree Celsius. This is
         a separate variable because the original read out value is
-        being converted from milli degree Celsius. 
+        being converted from milli degree Celsius.
         <p></p>
 </td>
 </tr>
@@ -2737,14 +2737,14 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">sony_fanspeed</td>
 <td align="center"></td>
 <td>Displays the Sony VAIO fanspeed information if
-        sony-laptop kernel support is enabled. Linux only. 
+        sony-laptop kernel support is enabled. Linux only.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">stippled_hr</td>
 <td align="center">(space)</td>
-<td>Stippled (dashed) horizontal line 
+<td>Stippled (dashed) horizontal line
         <p></p>
 </td>
 </tr>
@@ -2759,42 +2759,42 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#fffafa">
 <td align="center">swap</td>
 <td align="center"></td>
-<td>Amount of swap in use 
+<td>Amount of swap in use
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">swapbar</td>
 <td align="center">(height),(width)</td>
-<td>Bar that shows amount of swap in use 
+<td>Bar that shows amount of swap in use
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">swapfree</td>
 <td align="center"></td>
-<td>Amount of free swap 
+<td>Amount of free swap
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">swapmax</td>
 <td align="center"></td>
-<td>Total amount of swap 
+<td>Total amount of swap
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">swapperc</td>
 <td align="center"></td>
-<td>Percentage of swap in use 
+<td>Percentage of swap in use
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">sysname</td>
 <td align="center"></td>
-<td>System name, Linux for example 
+<td>System name, Linux for example
         <p></p>
 </td>
 </tr>
@@ -2802,7 +2802,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">tab</td>
 <td align="center">(width, (start))</td>
 <td>Puts a tab of the specified width, starting from
-        column 'start'. The unit is pixels for both arguments. 
+        column 'start'. The unit is pixels for both arguments.
         <p></p>
 </td>
 </tr>
@@ -2812,7 +2812,7 @@ Note: To see the complete list of variables that are available in your version o
 <td>Displays last N lines of supplied text file. The
         file is checked every 'next_check' update. If next_check is
         not supplied, Conky defaults to 2. Max of 30 lines can be
-        displayed, or until the text buffer is filled. 
+        displayed, or until the text buffer is filled.
         <p></p>
 </td>
 </tr>
@@ -2837,41 +2837,41 @@ Note: To see the complete list of variables that are available in your version o
             the range 1 to 65535. Valid items are:</p>
             <ul>
 <li>
-                    <strong>count</strong> - 
+                    <strong>count</strong> -
                     Total number of connections in the
                     range
                 </li>
 <li>
-                    <strong>rip</strong> - 
+                    <strong>rip</strong> -
                     Remote ip address
                 </li>
 <li>
-                    <strong>rhost</strong> - 
+                    <strong>rhost</strong> -
                     Remote host name
                 </li>
 <li>
-                    <strong>rport</strong> - 
+                    <strong>rport</strong> -
                     Remote port number
                 </li>
 <li>
-                    <strong>rservice</strong> - 
+                    <strong>rservice</strong> -
                     Remote service name from
                     /etc/services
                 </li>
 <li>
-                    <strong>lip</strong> - 
+                    <strong>lip</strong> -
                     Local ip address
                 </li>
 <li>
-                    <strong>lhost</strong> - 
+                    <strong>lhost</strong> -
                     Local host name
                 </li>
 <li>
-                    <strong>lport</strong> - 
+                    <strong>lport</strong> -
                     Local port number
                 </li>
 <li>
-                    <strong>lservice</strong> - 
+                    <strong>lservice</strong> -
                     Local service name from
                     /etc/services
                 </li>
@@ -2886,35 +2886,35 @@ Note: To see the complete list of variables that are available in your version o
             <ul>
 <li>
                     <strong>${tcp_portmon 6881 6999
-                    count}</strong> - 
+                    count}</strong> -
                     Displays the number of connections in
                     the bittorrent port range
                 </li>
 <li>
-                    <strong>${tcp_portmon 22 22 rip 0}</strong> - 
+                    <strong>${tcp_portmon 22 22 rip 0}</strong> -
                     Displays the remote host ip of the
                     first sshd connection
                 </li>
 <li>
-                    <strong>${tcp_portmon 22 22 rip 9}</strong> - 
+                    <strong>${tcp_portmon 22 22 rip 9}</strong> -
                     Displays the remote host ip of the
                     tenth sshd connection
                 </li>
 <li>
                     <strong>${tcp_portmon 1 1024 rhost
-                    0}</strong> - 
+                    0}</strong> -
                     Displays the remote host name of the
                     first connection on a privileged port
                 </li>
 <li>
                     <strong>${tcp_portmon 1 1024 rport
-                    4}</strong> - 
+                    4}</strong> -
                     Displays the remote host port of the
                     fifth connection on a privileged port
                 </li>
 <li>
                     <strong>${tcp_portmon 1 65535 lservice
-                    14}</strong> - 
+                    14}</strong> -
                     Displays the local service name of the
                     fifteenth connection in the range of all
                     ports
@@ -2954,39 +2954,39 @@ Note: To see the complete list of variables that are available in your version o
             <p>The following list shows sample usage of the
             templates defined above, with the equivalent syntax
             when not using any template at all:</p>
-            
-                
-                    
-                        
+
+
+
+
                             using template
                             same without template
-                        
-                    
-                    
-                        
+
+
+
+
                             ${template0 node name}
                             $nodename
-                        
-                        
+
+
                             ${template1 root /}
                             root: ${fs_free /} / ${fs_size
                             /}
-                        
-                        
-                            
+
+
+
                                 ${template1
                                 ${template2\ disk\ root}
                                 /}
-                            
-                            
+
+
                                 disk root:
                                 ${fs_free /} / ${fs_size
                                 /}
-                            
-                        
-                    
-                
-            
+
+
+
+
+
         </td>
 </tr>
 <tr bgcolor="#b4cdcd">
@@ -3025,7 +3025,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">time</td>
 <td align="center">(format)</td>
 <td>Local time, see man strftime to get more
-        information about format 
+        information about format
         <p></p>
 </td>
 </tr>
@@ -3034,7 +3034,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">size</td>
 <td>If 'size' is a number followed by a size-unit
         (kilobyte,mb,GiB,...) then it converts the size to bytes
-        and shows it without unit, otherwise it just shows 'size'. 
+        and shows it without unit, otherwise it just shows 'size'.
         <p></p>
 </td>
 </tr>
@@ -3046,7 +3046,7 @@ Note: To see the complete list of variables that are available in your version o
         lowest in terms of cpu usage, which is what (num)
         represents. The types are: "name", "pid", "cpu", "mem",
         "mem_res", "mem_vsize", "time", "uid", "user", "io_perc", "io_read" and
-        "io_write". There can be a max of 10 processes listed. 
+        "io_write". There can be a max of 10 processes listed.
         <p></p>
 </td>
 </tr>
@@ -3054,7 +3054,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">top_io</td>
 <td align="center">type num</td>
 <td>Same as top, except sorted by the amount of I/O
-        the process has done during the update interval 
+        the process has done during the update interval
         <p></p>
 </td>
 </tr>
@@ -3062,7 +3062,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">top_mem</td>
 <td align="center">type num</td>
 <td>Same as top, except sorted by mem usage instead
-        of cpu 
+        of cpu
         <p></p>
 </td>
 </tr>
@@ -3070,7 +3070,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">top_time</td>
 <td align="center">type num</td>
 <td>Same as top, except sorted by total CPU time
-        instead of current CPU usage 
+        instead of current CPU usage
         <p></p>
 </td>
 </tr>
@@ -3080,14 +3080,14 @@ Note: To see the complete list of variables that are available in your version o
 <td>Total download, overflows at 4 GB on Linux with
         32-bit arch and there doesn't seem to be a way to know how
         many times it has already done that before conky has
-        started. 
+        started.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">totalup</td>
 <td align="center">(net)</td>
-<td>Total upload, this one too, may overflow 
+<td>Total upload, this one too, may overflow
         <p></p>
 </td>
 </tr>
@@ -3096,7 +3096,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails marked as trashed in the
         specified mailbox or mail spool if not. Only maildir type
-        mailboxes are supported, mbox type will return -1. 
+        mailboxes are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
@@ -3107,7 +3107,7 @@ Note: To see the complete list of variables that are available in your version o
         strftime to get more information about format. The timezone
         argument is specified in similar fashion as TZ environment
         variable. For hints, look in /usr/share/zoneinfo. e.g.
-        US/Pacific, Europe/Zurich, etc. 
+        US/Pacific, Europe/Zurich, etc.
         <p></p>
 </td>
 </tr>
@@ -3130,7 +3130,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails not marked as flagged in the
         specified mailbox or mail spool if not. Only maildir type
-        mailboxes are supported, mbox type will return -1. 
+        mailboxes are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
@@ -3139,7 +3139,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails not marked as forwarded in the
         specified mailbox or mail spool if not. Only maildir type
-        mailboxes are supported, mbox type will return -1. 
+        mailboxes are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
@@ -3148,7 +3148,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of mails not marked as replied in the
         specified mailbox or mail spool if not. Only maildir type
-        mailboxes are supported, mbox type will return -1. 
+        mailboxes are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
@@ -3157,28 +3157,28 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">(maildir)</td>
 <td>Number of new or unseen mails in the specified
         mailbox or mail spool if not. Only maildir type mailboxes
-        are supported, mbox type will return -1. 
+        are supported, mbox type will return -1.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">updates</td>
 <td align="center">Number of updates</td>
-<td>for debugging 
+<td>for debugging
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">upspeed</td>
 <td align="center">(net)</td>
-<td>Upload speed in suitable IEC units 
+<td>Upload speed in suitable IEC units
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">upspeedf</td>
 <td align="center">(net)</td>
-<td>Upload speed in KiB with one decimal 
+<td>Upload speed in KiB with one decimal
         <p></p>
 </td>
 </tr>
@@ -3192,49 +3192,49 @@ Note: To see the complete list of variables that are available in your version o
         you use the -l switch. Takes the switch '-t' to use a
         temperature gradient, which makes the gradient values
         change depending on the amplitude of a particular graph
-        value (try it and see). 
+        value (try it and see).
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">uptime</td>
 <td align="center"></td>
-<td>Uptime 
+<td>Uptime
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">uptime_short</td>
 <td align="center"></td>
-<td>Uptime in a shorter format 
+<td>Uptime in a shorter format
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">user_names</td>
 <td align="center"></td>
-<td>Lists the names of the users logged in 
+<td>Lists the names of the users logged in
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">user_number</td>
 <td align="center"></td>
-<td>Number of users logged in 
+<td>Number of users logged in
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">user_terms</td>
 <td align="center"></td>
-<td>Lists the consoles in use 
+<td>Lists the consoles in use
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">user_times</td>
 <td align="center"></td>
-<td>Lists how long users have been logged in for 
+<td>Lists how long users have been logged in for
         <p></p>
 </td>
 </tr>
@@ -3249,7 +3249,7 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#b4cdcd">
 <td align="center">utime</td>
 <td align="center">(format)</td>
-<td>Display time in UTC (universal coordinate time). 
+<td>Display time in UTC (universal coordinate time).
         <p></p>
 </td>
 </tr>
@@ -3267,7 +3267,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">voffset</td>
 <td align="center">(pixels)</td>
 <td>Change vertical offset by N pixels. Negative
-        values will cause text to overlap. See also $offset. 
+        values will cause text to overlap. See also $offset.
         <p></p>
 </td>
 </tr>
@@ -3275,7 +3275,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">voltage_mv</td>
 <td align="center">(n)</td>
 <td>Returns CPU #n's voltage in mV. CPUs are counted
-        from 1. If omitted, the parameter defaults to 1. 
+        from 1. If omitted, the parameter defaults to 1.
         <p></p>
 </td>
 </tr>
@@ -3283,7 +3283,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">voltage_v</td>
 <td align="center">(n)</td>
 <td>Returns CPU #n's voltage in V. CPUs are counted
-        from 1. If omitted, the parameter defaults to 1. 
+        from 1. If omitted, the parameter defaults to 1.
         <p></p>
 </td>
 </tr>
@@ -3298,7 +3298,7 @@ Note: To see the complete list of variables that are available in your version o
             <ul>
 <li>http://weather.noaa.gov/pub/data/observations/metar/stations/ (data no longer available, only accepted by versions 1.10.4 and earlier)</li>
 <li>http://tgftp.nws.noaa.gov/data/observations/metar/stations/ (only accepted by versions 1.10.5 and later)</li>
-                
+
 <li>http://xoap.weather.com/weather/local/</li>
 </ul>
             <p>The first ones are free to use but the weather.com one
@@ -3316,7 +3316,7 @@ Note: To see the complete list of variables that are available in your version o
             <p>'data_type' must be one of the following:</p>
             <ul>
 <li>
-                    <strong>last_update</strong> - 
+                    <strong>last_update</strong> -
                     <p>The date and time stamp of the data.
                     The result depends on the URI used. For the
                     NOAA site it is date (yyyy/mm/dd) and UTC time.
@@ -3325,44 +3325,44 @@ Note: To see the complete list of variables that are available in your version o
                     station.</p>
                 </li>
 <li>
-                    <strong>temperature</strong> - 
+                    <strong>temperature</strong> -
 					<p>Air temperature (you can use the
                     'temperature_unit' config setting to change
 					units)</p>
                 </li>
 <li>
-                    <strong>cloud_cover</strong> - 
+                    <strong>cloud_cover</strong> -
                     <p>The highest cloud cover status</p>
                 </li>
 <li>
-                    <strong>pressure</strong> - 
+                    <strong>pressure</strong> -
                     <p>Air pressure in millibar</p>
                 </li>
 <li>
-                    <strong>wind_speed</strong> - 
+                    <strong>wind_speed</strong> -
                     <p>Wind speed in km/h</p>
                 </li>
 <li>
-                    <strong>wind_dir</strong> - 
+                    <strong>wind_dir</strong> -
                     <p>Wind direction</p>
                 </li>
 <li>
-                    <strong>wind_dir_DEG</strong> - 
+                    <strong>wind_dir_DEG</strong> -
                     <p>Compass wind direction</p>
                 </li>
 <li>
-                    <strong>humidity</strong> - 
+                    <strong>humidity</strong> -
                     <p>Relative humidity in %</p>
                 </li>
 <li>
-                    <strong>weather</strong> - 
+                    <strong>weather</strong> -
                     <p>Any relevant weather event (rain, snow,
                     etc.). This is not used if you are querying the
                     weather.com site since this data is aggregated
                     into the cloud_cover one</p>
                 </li>
 <li>
-                    <strong>icon</strong> - 
+                    <strong>icon</strong> -
                     <p>Weather icon (only for
                     www.weather.com). Can be used together with the
                     icon kit provided upon registering to their
@@ -3394,53 +3394,53 @@ Note: To see the complete list of variables that are available in your version o
             <p>'data_type' must be one of the following:</p>
             <ul>
 <li>
-                    <strong>day</strong> - 
+                    <strong>day</strong> -
 					Day of the week
 				</li>
 <li>
-                    <strong>date</strong> - 
+                    <strong>date</strong> -
 					Date, in the form MMM DD (ie. Jul 14)
 				</li>
 <li>
-                    <strong>low</strong> - 
+                    <strong>low</strong> -
 					Minimun temperature (you can use the
                     'temperature_unit' config setting to change
                     units)
 				</li>
 <li>
-                    <strong>hi</strong> - 
+                    <strong>hi</strong> -
 					Maximum temperature (you can use the
                     'temperature_unit' config setting to change
                     units)
 				</li>
 <li>
-                    <strong>icon</strong> - 
+                    <strong>icon</strong> -
                     Weather icon. Can be used together with the
                     icon kit provided upon registering to the weather.com
                     service
 				</li>
 <li>
-                    <strong>forecast</strong> - 
+                    <strong>forecast</strong> -
                     Weather forecast (sunny, rainy, etc.)
 				</li>
 <li>
-                    <strong>wind_speed</strong> - 
+                    <strong>wind_speed</strong> -
                     Wind speed in km/h
                 </li>
 <li>
-                    <strong>wind_dir</strong> - 
+                    <strong>wind_dir</strong> -
                     Wind direction
                 </li>
 <li>
-                    <strong>wind_dir_DEG</strong> - 
+                    <strong>wind_dir_DEG</strong> -
                     Compass wind direction
                 </li>
 <li>
-                    <strong>humidity</strong> - 
+                    <strong>humidity</strong> -
                     Relative humidity in %
                 </li>
 <li>
-                    <strong>precipitation</strong> - 
+                    <strong>precipitation</strong> -
                     Probability of having a
 					precipitation (in %)
                 </li>
@@ -3458,14 +3458,14 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#fffafa">
 <td align="center">wireless_ap</td>
 <td align="center">(net)</td>
-<td>Wireless access point MAC address (Linux only) 
+<td>Wireless access point MAC address (Linux only)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">wireless_bitrate</td>
 <td align="center">(net)</td>
-<td>Wireless bitrate (ie 11 Mb/s) (Linux only) 
+<td>Wireless bitrate (ie 11 Mb/s) (Linux only)
         <p></p>
 </td>
 </tr>
@@ -3479,7 +3479,7 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#b4cdcd">
 <td align="center">wireless_essid</td>
 <td align="center">(net)</td>
-<td>Wireless access point ESSID (Linux only) 
+<td>Wireless access point ESSID (Linux only)
         <p></p>
 </td>
 </tr>
@@ -3493,28 +3493,28 @@ Note: To see the complete list of variables that are available in your version o
 <tr bgcolor="#b4cdcd">
 <td align="center">wireless_link_bar</td>
 <td align="center">(height),(width) (net)</td>
-<td>Wireless link quality bar (Linux only) 
+<td>Wireless link quality bar (Linux only)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">wireless_link_qual</td>
 <td align="center">(net)</td>
-<td>Wireless link quality (Linux only) 
+<td>Wireless link quality (Linux only)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">wireless_link_qual_max</td>
 <td align="center">(net)</td>
-<td>Wireless link quality maximum value (Linux only) 
+<td>Wireless link quality maximum value (Linux only)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">wireless_link_qual_perc</td>
 <td align="center">(net)</td>
-<td>Wireless link quality in percents (Linux only) 
+<td>Wireless link quality in percents (Linux only)
         <p></p>
 </td>
 </tr>
@@ -3522,105 +3522,105 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">wireless_mode</td>
 <td align="center">(net)</td>
 <td>Wireless mode (Managed/Ad-Hoc/Master) (Linux
-        only) 
+        only)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">words</td>
 <td align="center">textfile</td>
-<td>Displays the number of words in the given file 
+<td>Displays the number of words in the given file
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_album</td>
 <td align="center"></td>
-<td>Album in current XMMS2 song 
+<td>Album in current XMMS2 song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_artist</td>
 <td align="center"></td>
-<td>Artist in current XMMS2 song 
+<td>Artist in current XMMS2 song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_bar</td>
 <td align="center">(height),(width)</td>
-<td>Bar of XMMS2's progress 
+<td>Bar of XMMS2's progress
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_bitrate</td>
 <td align="center"></td>
-<td>Bitrate of current song 
+<td>Bitrate of current song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_comment</td>
 <td align="center"></td>
-<td>Comment in current XMMS2 song 
+<td>Comment in current XMMS2 song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_date</td>
 <td align="center"></td>
-<td>Returns song's date. 
+<td>Returns song's date.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_duration</td>
 <td align="center"></td>
-<td>Duration of current song 
+<td>Duration of current song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_elapsed</td>
 <td align="center"></td>
-<td>Song's elapsed time 
+<td>Song's elapsed time
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_genre</td>
 <td align="center"></td>
-<td>Genre in current XMMS2 song 
+<td>Genre in current XMMS2 song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_id</td>
 <td align="center"></td>
-<td>XMMS2 id of current song 
+<td>XMMS2 id of current song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_percent</td>
 <td align="center"></td>
-<td>Percent of song's progress 
+<td>Percent of song's progress
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_playlist</td>
 <td align="center"></td>
-<td>Returns the XMMS2 playlist. 
+<td>Returns the XMMS2 playlist.
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_size</td>
 <td align="center"></td>
-<td>Size of current song 
+<td>Size of current song
         <p></p>
 </td>
 </tr>
@@ -3628,7 +3628,7 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">xmms2_smart</td>
 <td align="center"></td>
 <td>Prints the song name in either the form "artist -
-        title" or file name, depending on whats available 
+        title" or file name, depending on whats available
         <p></p>
 </td>
 </tr>
@@ -3636,91 +3636,91 @@ Note: To see the complete list of variables that are available in your version o
 <td align="center">xmms2_status</td>
 <td align="center"></td>
 <td>XMMS2 status (Playing, Paused, Stopped, or
-        Disconnected) 
+        Disconnected)
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_timesplayed</td>
 <td align="center"></td>
-<td>Number of times a song was played (presumably). 
+<td>Number of times a song was played (presumably).
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_title</td>
 <td align="center"></td>
-<td>Title in current XMMS2 song 
+<td>Title in current XMMS2 song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">xmms2_tracknr</td>
 <td align="center"></td>
-<td>Track number in current XMMS2 song 
+<td>Track number in current XMMS2 song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">xmms2_url</td>
 <td align="center"></td>
-<td>Full path to current song 
+<td>Full path to current song
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">num_led</td>
 <td align="center"></td>
-<td>Print the state of Num lock 
+<td>Print the state of Num lock
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">caps_led</td>
 <td align="center"></td>
-<td>Print the state of Caps lock 
+<td>Print the state of Caps lock
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">scroll_led</td>
 <td align="center"></td>
-<td>Print the state of Scroll lock 
+<td>Print the state of Scroll lock
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">kb_layout</td>
 <td align="center"></td>
-<td>The currently used keyboard layout 
+<td>The currently used keyboard layout
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">mouse_speed</td>
 <td align="center"></td>
-<td>The mouse speed in percentage 
+<td>The mouse speed in percentage
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">password</td>
 <td align="center"></td>
-<td>Generate random password of specific length, argument number of iterations to perform 
+<td>Generate random password of specific length, argument number of iterations to perform
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">freq2</td>
 <td align="center"></td>
-<td>Returns CPU frequency in MHz (uses assembly and is cross-platform available). 
+<td>Returns CPU frequency in MHz (uses assembly and is cross-platform available).
         <p></p>
 </td>
 </tr>
 <tr bgcolor="#b4cdcd">
 <td align="center">start_case</td>
 <td align="center"></td>
-<td>Convert the first letter of each word to upper case. 
+<td>Convert the first letter of each word to upper case.
         <p></p>
 </td>
 </tr>

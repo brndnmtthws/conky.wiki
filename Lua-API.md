@@ -21,7 +21,7 @@ Do you want to get started with Lua? [Here](./Using-Lua-scripts-in-conky-(Part-0
 When your scripts are finished don't forget to share them!
 
 ***
-These are functions you can call within your Lua script to interact with conky. Use the man page, man conky, to list all the available options. Alternatively you can also use the .html documentation pages. 
+These are functions you can call within your Lua script to interact with conky. Use the man page, man conky, to list all the available options. Alternatively you can also use the .html documentation pages.
 
 
 <html>
@@ -61,62 +61,62 @@ These are functions you can call within your Lua script to interact with conky. 
             values contained:</p>
             <ul>
 <li>
-                    <strong>drawable</strong> - 
+                    <strong>drawable</strong> -
                     Window's drawable (Xlib Drawable),
                     requires Lua extras enabled at compile
                     time.
                 </li>
 <li>
-                    <strong>visual</strong> - 
+                    <strong>visual</strong> -
                     Window's visual (Xlib Visual), requires
                     Lua extras enabled at compile time.
                 </li>
 <li>
-                    <strong>display</strong> - 
+                    <strong>display</strong> -
                     Window's display (Xlib Display),
                     requires Lua extras enabled at compile
                     time.
                 </li>
 <li>
-                    <strong>width</strong> - 
+                    <strong>width</strong> -
                     Window width (in pixels).
                 </li>
 <li>
-                    <strong>height</strong> - 
+                    <strong>height</strong> -
                     Window height (in pixels).
                 </li>
 <li>
-                    <strong>border_inner_margin</strong> - 
+                    <strong>border_inner_margin</strong> -
                     Window's inner border margin (in
                     pixels).
                 </li>
 <li>
-                    <strong>border_outer_margin</strong> - 
+                    <strong>border_outer_margin</strong> -
                     Window's outer border margin (in
                     pixels).
                 </li>
 <li>
-                    <strong>border_width</strong> - 
+                    <strong>border_width</strong> -
                     Window's border width (in
                     pixels).
                 </li>
 <li>
-                    <strong>text_start_x</strong> - 
+                    <strong>text_start_x</strong> -
                     The x component of the starting
                     coordinate of text drawing.
                 </li>
 <li>
-                    <strong>text_start_y</strong> - 
+                    <strong>text_start_y</strong> -
                     The y component of the starting
                     coordinate of text drawing.
                 </li>
 <li>
-                    <strong>text_width</strong> - 
+                    <strong>text_width</strong> -
                     The width of the text drawing
                     region.
                 </li>
 <li>
-                    <strong>text_height</strong> - 
+                    <strong>text_height</strong> -
                     The height of the text drawing
                     region.
                 </li>
@@ -134,12 +134,12 @@ These are functions you can call within your Lua script to interact with conky. 
             the values contained:</p>
             <ul>
 <li>
-                    <strong>update_interval</strong> - 
+                    <strong>update_interval</strong> -
                     Conky's update interval (in
                     seconds).
                 </li>
 <li>
-                    <strong>uptime</strong> - 
+                    <strong>uptime</strong> -
                     System uptime, in seconds.
                 </li>
 </ul>

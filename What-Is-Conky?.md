@@ -26,9 +26,9 @@ Conky has more than 300 built in objects, including support for:
  * A plethora of OS stats (uname, uptime, CPU usage, mem usage, disk
    usage, "top" like process stats, and network monitoring, just to
    name a few).
- 
+
  * Built in IMAP and POP3 support.
- 
+
  * Built in support for many popular music players (MPD, XMMS2, BMPx,
    Audacious) ... and much much more.
 

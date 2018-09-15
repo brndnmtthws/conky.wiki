@@ -79,7 +79,7 @@ the first obstacle to drawing arcs is that you need to enter your start and end 
 
 lua has a number of built in math functions and one of them, `math.pi`, gives you the value of pi
 
-the other quirk about using the arc drawing command is that angle 0 isn't the top of the circle as you would expect 
+the other quirk about using the arc drawing command is that angle 0 isn't the top of the circle as you would expect
 
 rather angle 0 is the rightmost point in the circle (which i would call 90 degrees)
 
@@ -139,7 +139,7 @@ or `start=-90, end=90` and get the same thing
 if you give `cairo_arc_negative` a start angle of 270 and an end angle of 90 you get the bottom half of a circle
 
 this can be important for drawing paths, as you want your path to be a continuous progression
-(imagine drawing a line on some paper but not allowed to lift the pen).  Also remember that using the close_path 
+(imagine drawing a line on some paper but not allowed to lift the pen).  Also remember that using the close_path
 or fill commands (which close the path automatically) you draw a line from where you ended to where you started.  You can get unexpected fill and stroke results if you piece together your path in a non continuous manner.
 
 The other time you may want to use are or arc negative is to make a ring meter go one way or another
