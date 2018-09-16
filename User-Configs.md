@@ -1,144 +1,87 @@
-When your conky config is finished you can spread the love! Share them on sites like [**DeviantArt.com**](http://www.deviantart.com), [Gnome-look.org](http://gnome-look.org), [Bunsenlabs](https://forums.bunsenlabs.org/viewforum.php?id=9) or any other site you would like!
+background no
+own_window yes
+own_window_argb_visual yes
+own_window_transparent yes
+own_window_hints undecorated,below,sticky,skip_taskbar,skip_pager
+out_to_console no
+use_xft yes
+xftfont Droid Sans Mono:pixelsize=11
+update_interval 0.5
+double_buffer yes
+draw_shades no
+draw_outline no
+draw_borders no
+draw_graph_borders no
+default_color white
+default_shade_color black
+default_outline_color black
+color0 white
+color1 tan2
+color2 9BB1C7 # azzurrino
+color3 9ACD32 # YellowGreen
+color4 C7B19B # marroncino
+color5 C79B9B # gerbera
+color6 00BFFF # DeepSkyBlue
+color7 C79BC2 # orchid
+color8 yellow # giallo
+color9 CD5C5C # IndianRed
+alignment tr
+minimum_size 550 550
+maximum_width 230
+gap_x 10
+gap_y 100
 
-## Adding your configuration to this list
+TEXT
+${color3}${font Zekton:size=26}${alignc}${time %H:%M:%S}${font}
 
-Upload your `conky.conf`, any other scripts that might be needed,
-a screenshot, and a thumbnail of the screenshot to a public place such as
-[GitHub Gist](https://gist.github.com/).
+${color3}${font Zekton:size=11}${alignc}${time %A %d %B %Y}${font}${color}
 
-Click "edit" in the top-right corner of this page, and add your config. Example:
-```markdown
-[![screenshot](https://example.com/screenshot-thumb.png)](https://example.com/screenshot.png)
-* [conky.conf](https://example.com/conky.conf)
-* [script.lua](https://example.com/script.lua)
-```
+${color3}
 
-## Contributed configs
-
-### Conky with Font Awesome
-[![screenshot](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)
-* [conky.conf](https://github.com/severindupouy/conky.conf/blob/master/conky.conf)
-
-
-### 4k_simple_system_zfs
-[![screenshot](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)
-* [conky.conf](https://github.com/pascalwhoop/conky.conf)
-
-
-### justLearning2
-[![screenshot](https://user-images.githubusercontent.com/10855264/32119467-33bf58ec-bb0a-11e7-8288-e6751e6d3588.png)](https://user-images.githubusercontent.com/10855264/32119507-59b6e9de-bb0a-11e7-96d5-710da3584fa6.png)
-[![screenshot](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f-e8a3749bb24c.png)](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f-e8a3749bb24c.png)
-* [4k orange conky.conf](https://gist.github.com/anonymous/fa08c4e430e5ef8db76e5c78c77211a6#file-conkyrc_orange_4k)
-* [4k orange script.lua](https://gist.github.com/anonymous/fa08c4e430e5ef8db76e5c78c77211a6#file-conky_orange_4k-lua)
-
-### haroldthebarrel
-* [![screenshot](https://imgur.com/a/YT0oN)](https://imgur.com/a/YT0oN)
-* [conky.conf](https://gist.github.com/Harpo3/0eeb4cf14058131d231eb5a5e22b739c)
-
-### philosophos
-[![screenshot](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!30p)](http://on9we3d4u.bkt.clouddn.com/conky.jpg?imageMogr2/thumbnail/!90p)
-* [conky.conf](https://github.com/philosophos/conky.conf/blob/master/conky.conf)
-* [conky-net.conf](https://github.com/philosophos/conky.conf/blob/master/conky-net.conf)
-
-### Carelli -> Vertical
-[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Vertical/conky_carelli_Doc-thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Vertical/conky_carelli_Doc.png)
-* [conky.conf](https://github.com/antoniocarelli/conky/blob/master/Vertical/conky_carelli_Doc.conf)
-* [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
-
-### Carelli -> Horizontal
-[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Horizontal/Conky_Carelli-thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Horizontal/Conky_Carelli.png)
-* [conky.conf](https://github.com/antoniocarelli/conky/blob/master/Horizontal/conky_carelli.conf)
-* [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
-
-### Carelli -> Painel (with Lua)
-[![screenshot](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Detalhe-Thumb.png)](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel-Detalhe.png)
-* [conky.conf](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.conf)
-* [script.lua](https://github.com/antoniocarelli/conky/blob/master/Painel/conky_carelli_Painel.lua)
-* [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
-
-### doyousketch2
-[![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
-* [WUtemp.py](https://gist.github.com/doyousketch2/17602c59cdd500888e7e89ab5a30237c)
-* [ScratchMessages.py](https://gist.github.com/doyousketch2/c25ee559dccd1dcfee0a4a0bba40b692)
-* [conky.conf](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/conky.conf)
-
-### Corky Example
-[![screenshot](https://gist.githubusercontent.com/qoeb/e871fbefb34d574ab9f8e866a37899c2/raw/a11953c1ed8f137bc640b4faa7cafbc96f808b13/conky-thumb.png)](https://gist.githubusercontent.com/qoeb/e871fbefb34d574ab9f8e866a37899c2/raw/a11953c1ed8f137bc640b4faa7cafbc96f808b13/conky.png)
-* [conky.conf](https://gist.githubusercontent.com/qoeb/e871fbefb34d574ab9f8e866a37899c2/raw/a11953c1ed8f137bc640b4faa7cafbc96f808b13/conky.conf)
-* [Corky Lua modules](https://gitlab.com/goeb/corky/)
-
-### Conky with Font Awesome
-[![screenshot](https://github.com/andrea-rosa/conky-config/blob/master/screenshot-thumb.png)](https://github.com/andrea-rosa/conky-config/blob/master/screenshot.png)
-* [conky.conf](https://raw.githubusercontent.com/andrea-rosa/conky-config/master/conky.conf)
-* [fontawesome-webfont.ttf](https://github.com/FortAwesome/Font-Awesome/blob/master/fonts/fontawesome-webfont.ttf?raw=true)
-
-### Conky for laptop
-[![screenshot](https://github.com/ajitjadhav28/conky-config/blob/master/demo.gif)](https://github.com/ajitjadhav28/conky-config/blob/master/screenshot.jpg)
-* [conky.conf](https://raw.githubusercontent.com/ajitjadhav28/conky-config/master/conky.conf)
-
-### Advanced lightweight system monitor on the right 5000
-[![screenshot](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.gif)
-* [conky.conf](https://gist.github.com/programizer/c645c21525487e9d9dbe47f1611ca80b)
+${font sans-serif:normal:size=10}$sysname $kernel $alignr ${color}$machine
+${color3}dispositivo$alignr${color}$nodename
+${color3}utente$alignr${color}marco
+${color3}connesso da$alignr${color}$uptime
 
 
-## Contributed configs (old conkyrc format)
-
-You will have to [convert](Convert to new 1.10 syntax) these files to the new `conky.conf` format.
-
-### brenden
-[![screenshot](configs/brenden/screenshot-thumb.png)](configs/brenden/screenshot.png)
-* [conkyrc](configs/brenden/conkyrc)
-
-### ke49
-[![screenshot](configs/ke49/screenshot-thumb.png)](configs/ke49/screenshot.png)
-* [conkyrc](configs/ke49/conkyrc)
+${color3}${font sans-serif:normal:size=10}${top_mem name 1}${alignr}${color}${top mem 1} %
+${color3}${top_mem name 2}${alignr}${color}${top mem 2} %
+${color3}${top_mem name 3}${alignr}${color}${top mem 3} %
+${color3}${top_mem name 4}${alignr}${color}${top mem 4} %
+${color3}${top_mem name 5}${alignr}${color}${top mem 5} %
+${color3}${top_mem name 6}${alignr}${color}${top mem 6} %
+${color3}${top_mem name 7}${alignr}${color}${top mem 7} %
+${color3}${top_mem name 8}${alignr}${color}${top mem 8} %
 
 
-### unnamed01
-[![screenshot](configs/unnamed01/screenshot-thumb.png)](configs/unnamed01/screenshot.png)
-* [conkyrc](configs/unnamed01/conkyrc)
-* [metar.py](configs/unnamed01/metar.py)
-* [gmail.pl](configs/unnamed01/gmail.pl)
-* [fah_status.sh](configs/unnamed01/fah_status.sh)
+${color3}${font Roboto:pixelsize=12}CPU$alignr${color}${cpu cpu0} %
+${color0}${cpubar 10 cpu0}
+${template0 Processors}
+${color6}cpu 1  ${template1 Core\ 1} ${color}${template2}${cpu cpu1}%      ${template3}${cpubar cpu1}
+${color6}cpu 2  ${template1 Core\ 2} ${color}${template2}${cpu cpu2}%      ${template3}${cpubar cpu2}
+${color6}cpu 3  ${template1 Core\ 3} ${color}${template2}${cpu cpu3}%      ${template3}${cpubar cpu3}
+${color6}cpu 4  ${template1 Core\ 4} ${color}${template2}${cpu cpu4}%      ${template3}${cpubar cpu4}
 
-### gon
-[![screenshot](configs/gon/screenshot-thumb.png)](configs/gon/screenshot.png)
-* [xmms.sh](configs/gon/xmms.sh)
-* [conkyrc](configs/gon/conkyrc)
+${color3}${font Roboto:pixelsize=12}${voffset 12}RAM$alignr${color}${memperc} %
+${color6}$mem $alignc / $memmax
+${color}${membar 10 }
 
-### ze
-[![screenshot](configs/ze/screenshot-thumb.png)](configs/ze/screenshot.png)
-* [conkyrc](configs/ze/conkyrc)
-* [lastsync.pl](configs/ze/lastsync.pl)
-* [fahprogress.pl](configs/ze/fahprogress.pl)
 
-### drphibes
-[![screenshot](configs/drphibes/screenshot-thumb.png)](configs/drphibes/screenshot.png)
-* [conkyrc](configs/drphibes/conkyrc)
-* [imap_status.sh](configs/drphibes/imap_status.sh)
+${color3}${font Roboto:pixelsize=12}DISCO $alignr${color}${fs_used_perc /home} %
+${color6}${fs_used /home} $alignc / ${fs_size /home} $alignr 
+${color}${fs_bar 10 /}
 
-### jc
-[![screenshot](configs/jc/screenshot-thumb.png)](configs/jc/screenshot.png)
-* [conkryrc](configs/jc/conkryrc)
 
-### vert
-[![screenshot](configs/vert/screenshot-thumb.png)](configs/vert/screenshot.png)
-* [conkyrc](configs/vert/conkyrc)
+${color3}SWAP${alignr}${color}${swapperc} %
+${color6}${swap} $alignc / ${swapmax} $alignr ${color}
+${swapbar 10}
 
-### hellfire
-[![screenshot](configs/hellfire/screenshot-thumb.png)](configs/hellfire/screenshot.png)
-* [emerge-progress.sh](configs/hellfire/emerge-progress.sh)
-* [weather.tar.gz](configs/hellfire/weather.tar.gz)
-* [conkyrc](configs/hellfire/conkyrc)
-* [conky-rss.sh](configs/hellfire/conky-rss.sh)
-* [lastsync.pl](configs/hellfire/lastsync.pl)
-* [emerge-current.sh](configs/hellfire/emerge-current.sh)
-* [emerge-status.sh](configs/hellfire/emerge-status.sh)
 
-### i8k
-[![screenshot](configs/i8k/screenshot-thumb.png)](configs/i8k/screenshot.png)
-* [conkyrc](configs/i8k/conkyrc)
+${color3}${font sans-serif:normal:size=10}indirizzo IP $alignr ${color}${addr wlp0s20f0u3}
 
-### citi
-[![screenshot](configs/citi/screenshot-thumb.png)](configs/citi/screenshot.png)
-* [conkyrc](configs/citi/conkyrc)
+${font sans-serif:normal:size=10}${color3}
+down ${downspeed wlp0s20f0u3}${alignr}${color9}up ${upspeed wlp0s20f0u3}
+
+${color3}${downspeedgraph wlp0s20f0u3 22,110}${color9}${alignr}${upspeedgraph wlp0s20f0u3 22,110}
+
+${color3}totale ${totaldown wlp0s20f0u3}${alignr}${color9}totale ${totalup wlp0s20f0u3}
