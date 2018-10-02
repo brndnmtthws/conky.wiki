@@ -15,6 +15,12 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs
 
+### Custom Conky
+[![screenshot](https://github.com/xyphanajay/conky/blob/master/Conky.png)]
+* [conky.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc)
+* [conky2.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc1)
+
+
 ### Conky with Font Awesome
 [![screenshot](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)
 * [conky.conf](https://github.com/severindupouy/conky.conf/blob/master/conky.conf)
