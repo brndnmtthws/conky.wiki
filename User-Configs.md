@@ -16,7 +16,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ## Contributed configs
 
 ### Custom Conky
-![screenshot](https://github.com/xyphanajay/conky/blob/master/Conky.png)
+![screenshot](https://github.com/xyphanajay/conky/blob/master/Screenshot4.png)
 * [conky.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc)
 * [conky2.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc1)
 
