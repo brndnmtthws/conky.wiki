@@ -100,6 +100,11 @@ cd /usr/ports/sysutils/conky
 make install clean
 ```
 
+or just install the binary package:
+
+```bash
+pkg install conky
+```
 
 ## Conky on Linux
 
