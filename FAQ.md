@@ -69,7 +69,7 @@ control+alt+backspace) and enjoy.
 
 ## Why doesn't Conky work with Gnome/KDE/nautilus/enlightenment/fluxbox/Xfce/WindowManager/blackbox/<insert any other WM/DE/application that draws to the root window here>;
 
-Please see [Conky won't stop flickering](#Conky won't stop flickering)
+Please see [Conky won't stop flickering](#conky-wont-stop-flickering)
 
 
 ## Transparency doesn't work! Why is this and how can I fix it?
