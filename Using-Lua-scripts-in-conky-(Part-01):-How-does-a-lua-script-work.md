@@ -77,7 +77,7 @@ Next we have
 ```lua
 require 'cairo'
 ```
-This line loads `cairo`, which is a popular graphics library designed to draw graphical vectors to a screen. We use them in Conky to write anything (texts, drawings, etc.) via Lua scripts.
+This line loads `cairo`, which is a popular graphics library designed to draw graphical vectors to a screen. We use them in Conky to write anything (texts, drawings, etc.) via Lua scripts. Have a look at the [Cairo samples](https://cairographics.org/samples/) for usage examples.
 
 ```lua
 function conky_main()
