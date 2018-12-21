@@ -17,11 +17,8 @@ displays any kind of information on your desktop.
   * [Variables](wiki/Configuration-Variables) - **Conky**'s variables which can be used in your configuration file.
   * [Lua](wiki/Lua-API) - **Conky**'s Lua API.
 
-##### Specific usage
+### Others
   * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
-
-##### Documentation for previous versions
-  * [Configuration settings and variables](wiki/Legacy-Documentation) - **Conky**'s documentation for version 1.9.1 and previous versions.
   * [Converting to new 1.10 syntax](wiki/Convert-to-new-1.10-syntax) - Convert your old **Conky** 1.9.1 (or previous versions) configuration files to the new 1.10 (and newer) version syntax.
 
 ### Tutorial
