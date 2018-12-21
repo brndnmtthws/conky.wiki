@@ -13,7 +13,6 @@ displays any kind of information on your desktop.
 
 ### Usage
   * [Install](wiki/Installation) - Getting **Conky** on your system
-  * [Command Line](wiki/Command-Line-Options) - **Conky**'s command-line interface
   * [Configuration](wiki/Configuration-Settings) - **Conky**'s configuration settings for your configuration file.
   * [Variables](wiki/Configuration-Variables) - **Conky**'s variables which can be used in your configuration file.
   * [Lua](wiki/Lua-API) - **Conky**'s Lua API.
