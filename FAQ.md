@@ -101,7 +101,7 @@ No `conky.conf` is created automatically. To create the default one, run:
 mkdir -p ~/.config/conky
 conky -C > ~/.config/conky/conky.conf
 ````
-Also check [[User Configs]] for more examples.
+Also check [[Configs]] for more examples.
 
 
 ## Is it possible to make Conky read two config files?

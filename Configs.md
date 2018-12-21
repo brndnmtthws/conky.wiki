@@ -1,5 +1,10 @@
 When your conky config is finished you can spread the love! Share them on sites like [**DeviantArt.com**](http://www.deviantart.com), [Gnome-look.org](http://gnome-look.org), [Bunsenlabs](https://forums.bunsenlabs.org/viewforum.php?id=9) or any other site you would like!
 
+## Default configs
+
+![2018-12-20-223816_381x390_scrot](https://user-images.githubusercontent.com/852504/50325033-1089e480-04a8-11e9-8963-f64cb3d0003b.png)
+* [conky/data](https://github.com/brndnmtthws/conky/tree/master/data)
+
 ## Adding your configuration to this list
 
 Upload your `conky.conf`, any other scripts that might be needed,
@@ -20,16 +25,13 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc)
 * [conky2.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc1)
 
-
 ### Conky with Font Awesome
 [![screenshot](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)
 * [conky.conf](https://github.com/severindupouy/conky.conf/blob/master/conky.conf)
 
-
 ### 4k_simple_system_zfs
 [![screenshot](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)](https://github.com/pascalwhoop/conky.conf/blob/master/screenshot.png?raw=true)
 * [conky.conf](https://github.com/pascalwhoop/conky.conf)
-
 
 ### justLearning2
 [![screenshot](https://user-images.githubusercontent.com/10855264/32119467-33bf58ec-bb0a-11e7-8288-e6751e6d3588.png)](https://user-images.githubusercontent.com/10855264/32119507-59b6e9de-bb0a-11e7-96d5-710da3584fa6.png)

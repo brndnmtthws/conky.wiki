@@ -20,6 +20,7 @@ displays any kind of information on your desktop.
 ### Others
   * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
   * [Converting to new 1.10 syntax](wiki/Convert-to-new-1.10-syntax) - Convert your old **Conky** 1.9.1 (or previous versions) configuration files to the new 1.10 (and newer) version syntax.
+  * [Configs](wiki/Configs) - Default configs / User-submitted configs
 
 ### Tutorial
   * HOW TO: using lua scripts in conky
@@ -38,10 +39,5 @@ displays any kind of information on your desktop.
     * [Part 13: Useful functions and code](wiki/Using-Lua-scripts-in-conky-(Part-13):-Useful-functions-and-code)
     * [Part 14: CLI commands, timers and line editing](wiki/Using-Lua-scripts-in-conky-(Part-14):-CLI-commands-timers-and-line-editing)
 
-
 * Lua tips and tricks
    * [Lua tips and tricks](wiki/Lua-tips-and-tricks)
-
-### Configs
-  * [Default Config](wiki/Default-Config) - Default config that ships with **Conky**
-  * [User Configs](wiki/User-Configs) - User-submitted configs
