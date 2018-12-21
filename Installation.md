@@ -108,7 +108,7 @@ pkg install conky
 
 ## Conky on Linux
 
-### Arch
+### Arch Linux
 
 Conky is available in the Arch repositories, so you can install it the
 normal way:
@@ -119,8 +119,7 @@ $ pacman -S conky
 
 In addition, there are many variants of conky AUR.
 
-
-###  Fedora
+### Fedora
 
 Conky is available in the Fedora repositories, so you can install it
 the normal way:
@@ -129,8 +128,7 @@ the normal way:
 $ sudo yum install conky
 ```
 
-
-### RHEL/CentOS/Scientific
+### RHEL / CentOS / Scientific Linux
 
 Conky is available in the EPEL repositories, install the relevant EPEL
 config if you haven't already:
@@ -144,8 +142,7 @@ $ sudo yum localinstall --nogpgcheck http://download.fedoraproject.org/pub/epel/
 $ sudo yum install conky
 ```
 
-
-### Gentoo
+### Gentoo Linux
 
 Conky is available in the Gentoo repositories, so you can install it
 the normal way:
@@ -156,23 +153,13 @@ $ emerge conky
 $ cave resolve conky -x
 ```
 
-
-### Debian and Ubuntu
+### Debian / Ubuntu
 
 Conky is available in both the Debian and Ubuntu repositories, so you
 can install it the normal way:
 
 ```bash
 $ sudo apt-get install conky
-```
-
-
-### Foresight
-
-For Foresight Linux or any other rPath-based distro:
-
-```bash
-$ sudo conary update conky
 ```
 
 ### [NixOS](https://nixos.org)
