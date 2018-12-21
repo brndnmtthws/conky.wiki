@@ -2617,7 +2617,7 @@ Note: To see the complete list of variables that are available in your version o
 </tr>
 <tr bgcolor="#fffafa">
 <td align="center">rss</td>
-<td align="center">uri interval_in_minutes action (num_par
+<td align="center">uri interval_in_seconds action (num_par
             (spaces_in_front))</td>
 <td>
             Download and parse RSS feeds. The interval may be
