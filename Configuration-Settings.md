@@ -6,12 +6,15 @@ options of your Conky installation. If you want to alter your options, you have
 to recompile Conky. If you installed Conky as a package, you can contact the
 maintainer and ask to add a build flag or compile Conky from source.
 
-### Configuration Settings
+## Configuration Settings
 
 See `man -P "less -p 'CONFIGURATION SETTINGS'" conky` for a complete list of
-settings.
+Conky settings.
 
-### Configuration File Syntax - 1.9 and earlier versions
+## Configuration File Syntax
+
+### 1.9 and earlier versions
+
 
  * The configuration settings should be located at the beginning of the config
    file.
@@ -32,7 +35,7 @@ settings.
     Example string.
     ```
 
-### Configuration File Syntax - 1.10 and later versions
+### 1.10 and later versions
 
 The config file uses [Lua](http://www.lua.org/) syntax.
 

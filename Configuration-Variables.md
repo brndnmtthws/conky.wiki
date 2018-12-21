@@ -6,11 +6,14 @@ options of your Conky installation. If you want to alter your options, you have
 to recompile Conky. If you installed Conky as a package, you can contact the
 maintainer and ask to add a build flag or compile Conky from source.
 
-### Configuration Variables
+## Configuration Variables
 
-See `man -P "less -p 'OBJECTS/VARIABLES'" conky` for a complete list of variables.
+See `man -P "less -p 'OBJECTS/VARIABLES'" conky` for a complete list of Conky
+variables.
 
-### Configuration File Syntax - 1.9 and earlier versions
+## Configuration File Syntax
+
+### 1.9 and earlier versions
 
  * The variables should be used inside the text section after the `TEXT` line.
 
@@ -24,7 +27,7 @@ See `man -P "less -p 'OBJECTS/VARIABLES'" conky` for a complete list of variable
     are ${user_number} users on my system
     ```
 
-### Configuration File Syntax - 1.10 and later versions
+### 1.10 and later versions
 
 The config file uses [Lua](http://www.lua.org/) syntax.
 
