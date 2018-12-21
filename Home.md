@@ -13,13 +13,11 @@ displays any kind of information on your desktop.
 
 ### Usage
   * [Install](wiki/Installation) - Getting **Conky** on your system
-  * [Configuration](wiki/Configuration-Settings) - **Conky**'s configuration settings for your configuration file.
-  * [Variables](wiki/Configuration-Variables) - **Conky**'s variables which can be used in your configuration file.
+  * [Configurations](wiki/Configurations) - **Conky**'s settings / variables
   * [Lua](wiki/Lua-API) - **Conky**'s Lua API.
 
 ### Others
   * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
-  * [Converting to new 1.10 syntax](wiki/Convert-to-new-1.10-syntax) - Convert your old **Conky** 1.9.1 (or previous versions) configuration files to the new 1.10 (and newer) version syntax.
   * [Configs](wiki/Configs) - Default configs / User-submitted configs
 
 ### Tutorial
