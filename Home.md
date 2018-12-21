@@ -2,7 +2,6 @@ Welcome to **Conky** - a free, light-weight system monitor for X, that
 displays any kind of information on your desktop.
 
 ### About
-  * [News](wiki/News) - News
   * [What is Conky?](wiki/What-Is-Conky%3F) - High-level overview
   * [Contacts](wiki/Contacts) - Contacting the team
   * [Development](wiki/Development) - Contributing to **Conky**
