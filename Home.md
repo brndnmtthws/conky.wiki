@@ -3,10 +3,13 @@ displays any kind of information on your desktop.
 
 ### About
   * [What is Conky?](wiki/What-Is-Conky%3F) - High-level overview
-  * [Contacts](wiki/Contacts) - Contacting the team
   * [Development](wiki/Development) - Contributing to **Conky**
   * [FAQ](wiki/FAQ) - Frequently Asked Questions
   * [Conky in the Press](wiki/Articles-By-Others) - Articles, Blog posts and other fanfare concerning **Conky**
+
+### Support
+  * Open an issue or pull request.
+  * `#conky` on `irc.freenode.net`.
 
 ### Usage
   * [Install](wiki/Installation) - Getting **Conky** on your system
