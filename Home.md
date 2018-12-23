@@ -14,7 +14,7 @@ displays any kind of information on your desktop.
 ### Usage
   * [Install](wiki/Installation) - Getting **Conky** on your system
   * [Configurations](wiki/Configurations) - **Conky**'s settings / variables
-  * [Lua](wiki/Lua-API) - **Conky**'s Lua API.
+  * [Lua](wiki/Lua) - **Conky**'s Lua APIs / Tips and tricks
 
 ### Others
   * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
@@ -36,6 +36,3 @@ displays any kind of information on your desktop.
     * [Part 12: Clock and circular things](wiki/Using-Lua-scripts-in-conky-(Part-12):-Clock-and-circular-things)
     * [Part 13: Useful functions and code](wiki/Using-Lua-scripts-in-conky-(Part-13):-Useful-functions-and-code)
     * [Part 14: CLI commands, timers and line editing](wiki/Using-Lua-scripts-in-conky-(Part-14):-CLI-commands-timers-and-line-editing)
-
-* Lua tips and tricks
-   * [Lua tips and tricks](wiki/Lua-tips-and-tricks)
