@@ -1,4 +1,4 @@
-# Using Lua scripts in conky (Part 12)
+# Using Lua scripts (Part 12)
 ```lua
 -- TODO: spell/grammar check and polish
 ```

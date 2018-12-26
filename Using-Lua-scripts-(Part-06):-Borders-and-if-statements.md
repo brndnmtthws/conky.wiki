@@ -1,4 +1,4 @@
-# Using Lua scripts in conky (Part 6)
+# Using Lua scripts (Part 6)
 
 ---
 

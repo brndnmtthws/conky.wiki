@@ -4,7 +4,7 @@ This tutorial has been written by mrpeachy and was posted on [Crunchbang](http:/
 
 The tutorial is friendly for people new to programming, besides this tutorial is a good starting point for those who want to learn to program in Lua.
 
-# Using Lua scripts in conky (Part 1)
+# Using Lua scripts (Part 1)
 
 ## How does a Lua script work?
 
