@@ -11,7 +11,7 @@
     1) [How does a Lua script work](./Using-Lua-scripts-(Part-01)%3A-How-does-a-lua-script-work)
     2) [Displaying stuff in conky](./Using-Lua-scripts-(Part-02)%3A-Displaying-stuff-in-conky)
     3) [Drawing lines](./Using-Lua-scripts-(Part-03)%3A-Drawing-lines)
-    4) [Drawing rectangles, cirlces and arcs](./Using-Lua-scripts-(Part-04)%3A-Drawing-rectangles,-cirlces-and-arcs)
+    4) [Drawing rectangles, circles and arcs](./Using-Lua-scripts-(Part-04)%3A-Drawing-rectangles,-circles-and-arcs)
     5) [Making a bar meter and a circle meter](./Using-Lua-scripts-(Part-05)%3A-Making-a-bar-meter-and-a-circle-meter)
     6) [Borders and if statements](./Using-Lua-scripts-(Part-06)%3A-Borders-and-if-statements)
     7) [Alarm colors and complex if statements](./Using-Lua-scripts-(Part-07)%3A-Alarm-colors-and-complex-if-statements)
