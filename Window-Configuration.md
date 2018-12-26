@@ -36,7 +36,7 @@ Possible issues:
 
 ## GNU screen
 
-Conky can be configured to display stats in a screen session ([GNU Screen][https://www.gnu.org/software/screen/]), see screenshot below:
+Conky can be configured to display stats in a screen session [GNU Screen](https://www.gnu.org/software/screen/).
 
 ![Gnu Screen](images/Conkyandgnuscreen.jpg)
 
