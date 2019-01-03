@@ -94,7 +94,7 @@ end
 * [Mr.Peachy](http://thepeachyblog.blogspot.be/2010_02_01_archive.html)
 * [wlourf](http://u-scripts.blogspot.be/2010/02/links-index.html)
 * [TeoBigusGeekus Weather](https://forums.bunsenlabs.org/viewtopic.php?id=189)
-* [Mr.Peachy HOW TO Lua | Using-Lua-scripts-(Part-01)%3A-How-does-a-lua-script-work]]
+* [Mr.Peachy HOW TO Lua](Using-Lua-scripts-(Part-01)%3A-How-does-a-lua-script-work)
 * ~~[Conky Archive](http://crunchbang.org/forums/viewtopic.php?id=33811)~~
 * Collection of python scripts for Conky: [Conky Companions](
 https://launchpad.net/~conky-companions/+archive/ubuntu/ppa) (abandoned)
