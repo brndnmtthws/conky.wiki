@@ -1,10 +1,4 @@
-# Using Lua scripts (Part 12)
-```lua
--- TODO: spell/grammar check and polish
-```
----
-
-## Clock and circular things
+## xii: Clock and circular things
 ### Part 1
 
 In this section I'm going to go through the code to get an analogue style clock in conky

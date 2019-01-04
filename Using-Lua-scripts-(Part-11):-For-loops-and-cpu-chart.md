@@ -1,8 +1,5 @@
-# Using Lua scripts (Part 11)
+## xii: For loops and CPU history chart
 
----
-
-# For loops and CPU history chart
 ## Part 1
 ### For-loops
 

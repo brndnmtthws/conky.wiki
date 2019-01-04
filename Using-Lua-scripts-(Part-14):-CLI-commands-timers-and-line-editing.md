@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 14)
-
----
-
-## CLI commands timers and line editing
+## xiv: CLI commands timers and line editing
 
 ### Part 1
 

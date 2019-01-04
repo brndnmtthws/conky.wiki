@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 6)
-
----
-
-## Some more drawing calculations and if statements
+## vi: Some more drawing calculations and if statements
 
 so we have our bar indicator
 i have moved the value setting and max_value setting up into the settings part of the code

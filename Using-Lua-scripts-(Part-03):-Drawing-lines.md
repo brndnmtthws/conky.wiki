@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 3)
-
----
-
-# Drawing lines
+# iii: Drawing lines
 
 **How to draw a straight line!**
 so one of the basic things to be able to do is to draw a line there are several commands we need to consider for lines

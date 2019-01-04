@@ -1,12 +1,12 @@
+# About "Using Lua scripts"
+
 This tutorial has been written by mrpeachy and was posted on [Crunchbang](http://crunchbang.org/forums/viewtopic.php?id=17246), all credit goes to him. The tutorial was slightly adapted for Conky 1.10 and onwards. The Lua syntax did not change between Conky 1.9 and 1.10 so the scripts themselves are usable in both.
 
 **The tutorial could use a rewrite with proper punctuation and sometimes more explanation, if you feel like helping out please feel free to edit/expand this tutorial! Much appreciated.**
 
 The tutorial is friendly for people new to programming, besides this tutorial is a good starting point for those who want to learn to program in Lua.
 
-# Using Lua scripts (Part 1)
-
-## How does a Lua script work?
+# i: How does a Lua script work?
 
 In Conky there are several Lua related settings and objects. Two of them are necessary for a Lua script to work:
 ```

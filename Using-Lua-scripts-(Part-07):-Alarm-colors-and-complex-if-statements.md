@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 7)
-
----
-
-# Alarm colors and complex if statements
+# vii: Alarm colors and complex if statements
 
 we were jazzing up our bar meter we added an optional border as feature 1  and we are going to have the bar change color for feature 2
 

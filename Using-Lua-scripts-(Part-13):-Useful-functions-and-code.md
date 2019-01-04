@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 13)
-
----
-
-## Useful functions and code
+## xiii: Useful functions and code
 
 in general i like to work out my own functions and write them myself, but sometimes its just easier to use existing functions that other people have made
 

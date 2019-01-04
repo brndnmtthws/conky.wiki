@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 5)
-
----
-
-# Making a bar meter and a circle meter
+# v: Making a bar meter and a circle meter
 
 ### make a cpu indicator bar
 

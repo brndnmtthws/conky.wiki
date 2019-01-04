@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 10)
-
----
-
-## Table parameters
+## x: Table parameters
 
 Tables in Lua are extremely useful and versatile, so im going to focus on using them to send information.
 

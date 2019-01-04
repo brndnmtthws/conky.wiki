@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 9)
-
----
-
-# Function parameters
+# ix: Function parameters
 
 I left off after describing how to send indicator bar setup information from the main conky (`conky_main`) function to a separate function called indicator_bar which takes the information sent to it and draws a bar indicator based on those settings
 

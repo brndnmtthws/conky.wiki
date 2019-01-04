@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 4)
-
----
-
-# Drawing rectangles, circles and arcs
+# iv: Drawing rectangles, circles and arcs
 
 there are a few things that cairo can draw other than lines
 namely:

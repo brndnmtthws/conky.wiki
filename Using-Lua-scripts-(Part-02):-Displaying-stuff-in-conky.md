@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 2)
-
----
-
-# Displaying stuff in conky
+# ii. Displaying stuff in conky
 
 so we have a blank main function
 we can set up our conkyrc to point to the script location with `lua_load`

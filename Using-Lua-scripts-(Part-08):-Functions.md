@@ -1,8 +1,4 @@
-# Using Lua scripts (Part 8)
-
----
-
-# Turn our code into a function
+# viii: Turn our code into a function
 
 take the example of the bar indicator with all the features we added and the entire lua script might look something like this
 ```lua
