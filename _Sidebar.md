@@ -1,7 +1,6 @@
 - [Home](./Home)
 - [Installation](./Installation)
 - [Configurations](./Configurations)
-- [Development](./Development)
 - [Configs](./Configs)
 - [FAQ](./FAQ)
   * [Window Configuration](./Window-Configuration)

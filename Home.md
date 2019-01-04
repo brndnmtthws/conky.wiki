@@ -19,7 +19,6 @@ Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
 ![Conky](images/conkylogosmall.png)
 
 ### About
-  * [Development](wiki/Development) - Contributing to **Conky**
   * [FAQ](wiki/FAQ) - Frequently Asked Questions
 
 ### Support
