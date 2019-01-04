@@ -1,5 +1,4 @@
 - [Home](./Home)
-  * [What Is Conky?](./What-Is-Conky%3F)
 - [Installation](./Installation)
 - [Configurations](./Configurations)
 - [Development](./Development)

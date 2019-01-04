@@ -1,8 +1,24 @@
-Welcome to **Conky** - a free, light-weight system monitor for X, that
-displays any kind of information on your desktop.
+**Conky** is a free, light-weight system monitor for X, that displays any kind of
+information on your desktop. Conky is free software and runs in X on Linux and
+BSD. Originally a fork of Torsmo, Conky's torsmo-based code is BSD licensed.
+New code in Conky has been licensed under the GPL 3.0.
+
+Since its inception, Conky has changed significantly from its predecessor,
+while maintaining simplicity and configurability. Conky can display just about
+    anything, either on your root desktop, in its own window. Not only does
+    Conky have many built-in objects, it can also display just about any piece
+    of information by using scripts and other external programs.
+
+Although Conky was originally designed for X, newer versions can also be used
+to write to log files, display in [GNU Screen](Window-Configuration#gnu-screen)
+...
+
+The name Conky comes from a character in a Canadian TV show [_Trailer
+Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
+
+![Conky](images/conkylogosmall.png)
 
 ### About
-  * [What is Conky?](wiki/What-Is-Conky%3F) - High-level overview
   * [Development](wiki/Development) - Contributing to **Conky**
   * [FAQ](wiki/FAQ) - Frequently Asked Questions
 
