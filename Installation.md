@@ -2,6 +2,8 @@
 
 ### 1.9 and earlier versions
 
+<details><summary>Outdated</summary><p>
+
 If you want to compile Conky yourself, make sure you have gcc, glibc,
 gettext, autoconf, automake and the libraries for the features you
 want and run:
@@ -15,11 +17,9 @@ $ make
 ```
 
 After doing this, Conky will be available in the `src` subdirectory, if
-you want it on a more 'sane' place, run the following as root:
+you want it on a more 'sane' place, run `make install` as root.
 
-```bash
-$ make install
-```
+</p></details>
 
 ### 1.10 and later versions
 

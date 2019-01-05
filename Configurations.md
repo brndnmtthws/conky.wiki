@@ -34,6 +34,8 @@ variables.
 
 ### 1.9 and earlier versions
 
+<details><summary>Outdated</summary><p>
+
  * Settings should start with its name, followed by a space and the argument.
 
  * Settings without arguments uses the word `yes` or `no`.
@@ -53,6 +55,7 @@ variables.
     I am on ${wireless_ap wlan0} and there
     are ${user_number} users on my system
     ```
+</p></details>
 
 ### 1.10 and later versions
 
