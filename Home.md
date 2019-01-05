@@ -18,23 +18,19 @@ Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
 
 ![Conky](images/conkylogosmall.png)
 
-### About
+### Main
+  * [Installation](wiki/Installation) - Getting **Conky** on your system
+  * [Configurations](wiki/Configurations) - **Conky**'s settings / variables
+  * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
+  * [Configs](wiki/Configs) - Default configs / User-submitted configs
   * [FAQ](wiki/FAQ) - Frequently Asked Questions
+  * [Lua](wiki/Lua) - **Conky**'s Lua APIs / Tips and tricks
 
 ### Support
   * Open an issue or pull request.
   * `#conky` on `irc.freenode.net`.
 
-### Usage
-  * [Install](wiki/Installation) - Getting **Conky** on your system
-  * [Configurations](wiki/Configurations) - **Conky**'s settings / variables
-  * [Lua](wiki/Lua) - **Conky**'s Lua APIs / Tips and tricks
-
-### Others
-  * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
-  * [Configs](wiki/Configs) - Default configs / User-submitted configs
-
-### Articles By Others
+### Articles
  * Linux Magazine published [a 2-page article about Conky][1] where it's called
 *"one of the best maintained, and definitely one of the most useful, programs in
 the world of open source"*

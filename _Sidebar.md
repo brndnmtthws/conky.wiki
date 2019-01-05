@@ -1,9 +1,9 @@
 - [Home](./Home)
 - [Installation](./Installation)
 - [Configurations](./Configurations)
+- [Window Configuration](./Window-Configuration)
 - [Configs](./Configs)
 - [FAQ](./FAQ)
-  * [Window Configuration](./Window-Configuration)
 - [Lua](./Lua)
 - Using Lua scripts
     1) [How does a Lua script work](./Using-Lua-scripts-(Part-01)%3A-How-does-a-lua-script-work)
