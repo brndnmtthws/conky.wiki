@@ -19,7 +19,7 @@ we are going to define some settings
 3. the colors for our background and indicator
 
 so our setting section might look like this
-```
+```lua
 --SETTINGS FOR CPU INDICATOR BAR
 bar_bottom_left_x= 50
 bar_bottom_left_y= 200
@@ -42,7 +42,7 @@ drawing the background is then pretty simple, we will used a filled in rectangle
 the only thing to note is that by asking for the _bottom coordinates_, when we come to set the height of the rectangle, our _height will be negative_ (because we are drawing up!)
 
 we are using the rectangle function, so we don't need to specify an end cap type and we are using fill so we don't need to specify line join type or line width
-```
+```lua
 --draw background
 cairo_set_source_rgba (cr,bar_bg_red,bar_bg_green,bar_bg_blue,bar_bg_alpha)
 cairo_rectangle (cr,bar_bottom_left_x,bar_bottom_left_y,bar_width,-bar_height)
@@ -68,7 +68,7 @@ so at a cpu % of 100 the bar will be 200 pixels long, which is what we want
 so `indicator_height=scale*value` and this is the number we plug into our rectangle drawing command
 
 all together for the indicator
-```
+```lua
 --draw indicator
 cairo_set_source_rgba (cr,bar_in_red,bar_in_green,bar_in_blue,bar_in_alpha)--set indicator color
 value=tonumber(conky_parse("${cpu}"))
@@ -102,7 +102,7 @@ but we are not joining any lines so there is no point setting line join type
 first you need to think about what kind of setting you want
 
 a reminder of how we draw an arc `cairo_arc (cr,center_x,center_y,radius,start_angle,end_angle)`
-```
+```lua
 --SETTINGS
 --rings size
 ring_center_x=200
@@ -126,7 +126,7 @@ max_value=100
 ```
 
 just as the rectangle, go ahead and draw the background ring like so
-```
+```lua
 --draw background
 cairo_set_line_width (cr,ring_width)
 cairo_set_source_rgba (cr,ring_bg_red,ring_bg_green,ring_bg_blue,ring_bg_alpha)
@@ -147,7 +147,7 @@ in this case it is the arc's end angle that will be changing relative to cpu%
 
 again we need a bit of math to get the indicator arc moving in the right proportion
 
-```
+```lua
 degrees=360
 scale=degrees/max_value--ie for every 1% increase in cpu% the arc should move an additional 3.6 degrees
 end_angle=value*scale
@@ -155,7 +155,7 @@ end_angle=value*scale
 or i could just write `end_angle=value*(360/max_value)`
 now we can plug everything into the arc drawing command like so
 
-```
+```lua
 --draw indicator
 cairo_set_line_width (cr,ring_width)
 end_angle=value*(360/max_value)
@@ -168,7 +168,7 @@ cairo_stroke (cr)
 i thought i would put this in to take a look at what to do when things go wrong :D
 
 the first thing i tried was adding a print line to the code like this:
-```
+```lua
 --draw indicator
 cairo_set_line_width (cr,ring_width)
 end_angle=value*(360/max_value)
@@ -189,7 +189,7 @@ but it looked as if the calculations were giving me the correct result, so it mu
 i hadn't compensated for the arc command quirk so actually my 0 line was 90 degrees further around my circle than i thought it was!
 
 a quick modification later:
-```
+```lua
 cairo_set_line_width (cr,ring_width)
 end_angle=value*(360/max_value)
 --print (end_angle)
@@ -197,6 +197,4 @@ cairo_set_source_rgba (cr,ring_in_red,ring_in_green,ring_in_blue,ring_in_alpha)
 cairo_arc (cr,ring_center_x,ring_center_y,ring_radius,(-90)*(math.pi/180),(end_angle-90)*(math.pi/180))
 cairo_stroke (cr)
 ```
-
 and we have a circle meter
-

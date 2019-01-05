@@ -54,7 +54,7 @@ end--of main function
 
 _usually best to `killall conky` before you go hunting the error down_
 
-```
+```lua
 Conky: llua_do_call: function conky_main execution failed: /home/benjamin/lua/codetest.lua:24: attempt to perform arithmetic on global 'math' (a table value)
 ```
 look at line 24 which in my script is this `cairo_arc (clock_centerx,clock_centery,clock_radius,0,2*math,pi)`
@@ -63,7 +63,7 @@ and the error tells me it has something to do with the "math" part
 i put in a comma math**,**pi when it should have been a period math**.**pi
 
 ok...fixed, fire it up again! ....
-```
+```lua
 Conky: llua_do_call: function conky_main execution failed: /home/benjamin/lua/codetest.lua:24: error in function 'cairo_arc'.
      argument #1 is 'number'; '_cairo' expected.
 ```
@@ -75,7 +75,7 @@ should be like this `cairo_arc (cr,clock_centerx,clock_centery,clock_radius,0,2*
 
 fixed... fire it up!  success!  i have a white circle
 the amended code...
-```
+```lua
 function conky_main
 --main function setup lines ####################################
 --CLOCK SETTINGS
@@ -123,7 +123,7 @@ how thick do we want our marks to be?
 how do we want the ends of our marks to look?
 
 we need to add to our settings...
-```
+```lua
 --gap from clock border to hour marks
 b_to_m=5
 --set mark length
@@ -141,14 +141,14 @@ then lets think about how to draw these marks.
 since we want our marks to end 5 pixels before the border we can imagine a circle that encompasses the outer points of all our marks
 
 in our drawing code section we can start doing some calculations
-```
+```lua
 --calculate mark outer radius
 m_end_rad=clock_radius-b_to_m
 ```
 m_end_rad=60-5 = 55 and that is the radius of where all our marks will end
 
 to calculate the radius of the circle from which the lines will start we can do this
-```
+```lua
 --calculate mark start radius
 m_start_rad=m_end_rad-m_length
 ```
@@ -164,7 +164,7 @@ but try punching in the numbers for the 1 or 2 o'clock mark and things get a lit
 we are going to use our point finding code to do the hard math for us!
 
 again, just for the 12 o'clock mark, which occurs at 360 or 0 degrees whichever you want to use
-```
+```lua
 --calculate end and start radius for marks
 m_end_rad=clock_radius-b_to_m
 m_start_rad=m_end_rad-m_length
@@ -269,7 +269,7 @@ we have to get our hands on the clock and get them moving but the first thing we
 we could use conky parse to get the time via the conky commands for time, but there is a more direct way
 i like to reference this page when working with time commands [PHP time manual](http://php.net/manual/en/function.strftime.php)
 
-```
+```lua
 seconds=tonumber(os.date("%S"))
 minutes=tonumber(os.date("%M"))
 hours=tonumber(os.date("%I")) -- I is 12 hour clock, H is 24 hour
@@ -280,7 +280,7 @@ this is the most direct hand to get going,
 BUT it will also be the hand at the "front" ie it will be drawn in front of the minute and hour hands
 so in terms of position in the code we will have to have our seconds hand drawn lowest down in the script
 
-```
+```lua
 --seconds hand setup
 --set length of seconds hand
 sh_length=50
@@ -298,7 +298,7 @@ shr,shg,shb,sha=1,0,0,1--fully opaque red
 so we need to convert seconds to degrees because we are going to use the same circle point calculating code as before/.  We will draw the line of the seconds hand from the center point of the circle to the point corresponding to seconds which will be at a radius equal to the length we set the hand to be
 
 in our drawing section we can do the math
-```
+```lua
 --draw seconds hand
 seconds=tonumber(os.date("%S"))--i'm using tonumber to make sure that the output is read as a number
 sec_degs=seconds*6
@@ -321,8 +321,8 @@ cairo_stroke (cr)
 
 drawing the other hands is essentially the same
 
-```
---minues hand setup
+```lua
+--minutes hand setup
 --set length of minutes hand
 mh_length=50
 --set hand width
@@ -343,7 +343,7 @@ so instead of dividing the 360 degrees into 60 increments of 6 degrees, will wil
 
 we need to convert our minutes to seconds and then add on the current seconds to achieve our smooth minute hand movement
 
-```
+```lua
 minutes=tonumber(os.date("%M"))
 --convert minutes to seconds
 m_to_s=minutes*60
@@ -380,7 +380,7 @@ so now we have 2 hands, and again you can go up to your settings and adjust till
 **FINALLY** the hours hand!
 
 settings
-```
+```lua
 --hour hand setup
 --set length of hour hand
 hh_length=30
@@ -401,7 +401,7 @@ we want our hour hand to transition nice and smoothly, moving every second
 
 we will have to add onto that the value of minutes as seconds, and the current seconds to get our smooth motion
 
-```
+```lua
 hours=tonumber(os.date("%I"))--12 hour clock
 --convert hours to seconds
 h_to_s=hours*60*60
@@ -434,7 +434,7 @@ cairo_stroke (cr)
 placement of this code will determine the order in which the hands are drawn, just as with the minutes hand
 
 here is the code all together in a functional script
-```
+```lua
 --[[drawing a clock
 in conkyrc
 
@@ -620,7 +620,7 @@ im noy using the `if updates>5` check as im not anticipating using `conky_parse(
 
 **also** ive changed the code around a little bit
 instead of having multiple lines getting the data for minutes and seconds, i pulled those lines from the tops of each hand drawing code and put them together in one place ahead of the hand drawing code
-```
+```lua
 --time calculations###########################
 hours=tonumber(os.date("%I"))--12 hour clock
 --convert hours to seconds
@@ -631,4 +631,3 @@ m_to_s=minutes*60
 --get current seconds
 seconds=tonumber(os.date("%S"))
 ```
-

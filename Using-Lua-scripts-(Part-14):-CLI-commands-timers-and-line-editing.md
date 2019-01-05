@@ -4,14 +4,14 @@
 
 this is a general piece of code for running a cli command and storing the output in a string
 
-```
+```lua
 local file = io.popen("command")
 output = file:read("*a")
 file:close()
 ```
 
 say I wanted to get info about my partitions, I could run the `df -h` command like so
-```
+```lua
 local file = io.popen("df -h")
 output = file:read("*a")
 file:close()
@@ -19,7 +19,7 @@ file:close()
 so if I were to do `print (output)`
 
 I would see in the terminal something like:
-```
+```bash
 Filesystem            Size  Used Avail Use% Mounted on
 /dev/sda1              19G  4.9G   13G  28% /
 udev                  3.9G  4.0K  3.9G   1% /dev
@@ -41,7 +41,7 @@ in the conkyrc (`conky.config = { ... };`)  you have the line `update_interval =
 
 `${updates}` simply counts how may times conky has updated
 we can get this output in lua through `conky_parse`
-```
+```lua
 updates=tonumber(conky_parse("${updates}"))
 interval=10
 timer=(updates % interval)
@@ -70,7 +70,7 @@ and so on.
 
 With interval=10, timer will be the numbers 0 to 9 in repeating order.
 We can then use the output of timer in an if statement:
-```
+```lua
 updates=tonumber(conky_parse("${updates}"))
 interval=10
 timer=(updates % interval)
@@ -83,7 +83,7 @@ timer will be 0 every 10 conky cycles and at that time codeX will be run.  So th
 **BUT** one problem still remains.  Unlike `${execi 10}`, the code in our if statement will not automatically run on conky start (or conky restart after saving the rc).  To get around this we have to think about how the lua script is being run by the rc.
 
 A simple example lua script
-```
+```lua
 require 'cairo'
 
 print("this is outside of the function")
@@ -101,7 +101,7 @@ cr=nil
 end--of function
 ```
 run that code in the conkyrc like this:
-```
+```lua
 conky.config = {
  -- conky settings above
  lua_load = '/path/file.lua';
@@ -111,7 +111,7 @@ conky.config = {
 conky.text = [[ ]];
 ```
 watch the terminal as you launch conky with `conky -c` and you will see the following
-```
+```bash
 mcdowall@mcdowall-desktop:~/Desktop$ conky -c ~/lua/conky_test
 this is outside of the function
 Conky: desktop window (e00022) is subwindow of root window (15d)
@@ -135,7 +135,7 @@ Once conky has started, and every conky update following,  only the code contain
 We can use this to our advantage to activate lua code on conky start
 
 **NOTE** - This feature can be used for lots of other things too.
-```
+```lua
 require 'cairo'
 
 conky_start=1
@@ -160,7 +160,7 @@ cr=nil
 end--of function
 ```
 now you see this in the terminal:
-```
+```bash
 mcdowall@mcdowall-desktop:~/Desktop$ conky -c ~/lua/conky_test
 Conky: desktop window (e00022) is subwindow of root window (15d)
 Conky: window type - normal
@@ -191,7 +191,7 @@ For example display the mount point for each item using `cairo_show_text`.  Or w
 
 One of the best methods for doing this in lua is the `string.find` command.
 For example, to get the mount points for each partition listed from `df -h`:
-```
+```lua
 local file = io.popen("df -h")
 output = file:read("*a")
 file:close()
@@ -337,7 +337,7 @@ none                  4.0G  288K  4.0G   1% /run/shm
 ```
 
 my first data extraction line:
-```
+```lua
 start,finish,mount1=string.find(output,"%%%s*(/[%d%a%p]*)\n")
 print (mount1) --> /
 print (finish) --> 101
@@ -345,7 +345,7 @@ print (finish) --> 101
 string.find finished matching me expressions at position 101
 
 my second data extraction line
-```
+```lua
 start,finish,mount2=string.find(output,"%%%s*(/[%d%a%p]*)\n",finish)
 print (mount2) --> /dev
 ```
@@ -359,7 +359,7 @@ This will most likely be the case as partitions may be mounted or unmounted.
 
 **READING THE OUTPUT LINE BY LINE**
 this can be an extremely useful technique.  This is the general form for the code:
-```
+```lua
 local file = io.popen("command")
     for line in file:lines() do
         --code
@@ -368,7 +368,7 @@ file:close()
 ```
 
 what this does is to take each line from the output of the command and apply the code to it individually.  For our `df -h` command we could do this:
-```
+```lua
 local file = io.popen("df -h")
     for line in file:lines() do
     print ("this is a line "..line) --line is the name of the string that contains each line from the command "df -h"
@@ -401,7 +401,7 @@ In the loop i simply had the text "this is a line" added onto the front of each 
 **Let's extract the "Used" value from each line**
 For this method I am going to extract the values into a table and I am going to put the table.
 
-```
+```lua
 updates=tonumber(conky_parse("${updates}"))
 interval=10
 timer=(updates % interval)
@@ -486,7 +486,7 @@ so `print(used_table[1]) --> 4.9 (the value for / partition)`
 
 The same methods as used to get the data from the output of `df -h`  can be used to extract information from a web page.
 The command to use here would be:
-```
+```lua
 local file = io.popen("curl 'web address'")
 output = file:read("*a")
 file:close()
@@ -501,7 +501,7 @@ For me, quoted text in lua shows pink in gedit  (medit = pink, geany = yellow).
 There are several ways you could do this
 you can set the web address as a string (for example if you wanted to construct a settings section separate to the main code)
 this can help you get round any problems related to quotes also
-```
+```lua
 updates=tonumber(conky_parse("${updates}"))
 interval=100
 timer=(updates % interval)
@@ -525,7 +525,7 @@ The first thing is to open the page, once as you would view it regularly and onc
 Right now, the top thread in the list is titled: `Indefinite Hang on Reboot/Shutdown`
 
 Go to the source code and search for those exact terms, then look around a bit at the code.
-```
+```html
     </div>
     <div class="main-content main-forum forum-noview">
         <div class="main-item odd main-first-item new">
@@ -567,7 +567,7 @@ which becomes: `</a>%s<span%sclass=`
 INSIDE the capture brackets we are going to match any combination of 0 or more numbers, letters, punctuation and spaces: `([%d%a%p%s]*)`
 
 The entire code to get the first entry from the "Active topics" page on the crunchbang forum is then:
-```
+```lua
 updates=tonumber(conky_parse("${updates}"))
 interval=100
 timer=(updates % interval)
@@ -583,7 +583,7 @@ print (topic1)
 end
 ```
 which outputs in the terminal:
-```
+```bash
 mcdowall@mcdowall-desktop:~/Desktop$ conky -c ~/lua/conky_test
 Conky: desktop window (e0aafa) is subwindow of root window (15d)
 Conky: window type - normal

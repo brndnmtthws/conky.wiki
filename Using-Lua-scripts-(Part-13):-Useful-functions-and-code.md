@@ -6,7 +6,7 @@ here are some examples of function that i use regularly in scripts.
 
 ### Split string function
 
-```
+```lua
 function string:split(delimiter)
 local result = { }
 local from = 1
@@ -25,7 +25,7 @@ this function takes a string, and splits it up at a given delimiter then puts al
 you put this function into your lua script (either above the main function, or below (which will work due to the way conky and lua work together))
 
 in the main function you use it like this
-```
+```lua
 text_string="this is some text i want to split up into individual words"
 split_table=string.split(text_string," ")
 ```
@@ -45,7 +45,7 @@ in this case i have set a single space (text_string, `" "`)
 you can use anything you like to split the string up
 
 so what you get is a tabel called `split_table` which looks like this
-```
+```lua
 split_table={
 "this",
 "is",
@@ -62,7 +62,7 @@ split_table={
 }
 ```
 so we can access each entry in the table individually, for example
-```
+```lua
 print (split_table[1]) --> "this"
 print (split_table[6]) --> "want"
 ```
@@ -78,7 +78,7 @@ so in this case 1,1,1,1 will give me fully opaque white
 BUT if you are more familiar with setting colors with hexidecimal values then you need to convert the hexidecimal values to RGBA values
 
 you can do it using this function:
-```
+```lua
 function color_convert(c,a)
 return ( (c/0x10000) % 0x100)/255,( (c/0x100) % 0x100)/255,(c % 0x100)/255,a
 end--local function
@@ -90,7 +90,7 @@ just remember that it is only due to the way that conky and lua work together th
 if you ever write a standalone lua script (i do this as an alternative to bash scripts) then you HAVE to define your functions BEFORE they are used, ie ABOVE
 
 there are a few different ways you can use this:
-```
+```lua
 hex_color=0xffffff
 alpha=1
 red,green,blue,alpha=color_convert(hex_color,alpha)
@@ -105,14 +105,14 @@ in this case the colorconvert funtion is returning 4 values, so we need to set 4
 when we do this we get the string set in the same order that they are returned:
 for example:
 you have in your function:
-```
+```lua
 function number()
 return 1,2,3,4
 end
 ```
 
 and you call it like this:
-```
+```lua
 one,two,three,four=numbers()
 print (one) --> 1
 print (three) -->3
@@ -129,7 +129,7 @@ in this case the returned vales are being fed directly to the color setting func
 
 ### Image display function
 
-```
+```lua
 function image(im)--#################################################################
 x=nil
 x=(im.x or 0)
@@ -181,7 +181,7 @@ does the same things as: `image({file="/home/username/cute_puppy.png",h=50,x=100
 
 **NOTE**
 the function contains these lines
-```
+```lua
 function image(im)
 x=nil
 x=(im.x or 0)
@@ -196,7 +196,7 @@ file=tostring(im.file)
 ```
 so everything you send the function is received by the function and put as separate entries in a table called **"im"**
 if we sent the info as described above, if we were then to look in the table "im" we would see this:
-```
+```lua
 im={
 x=100,
 y=100,
@@ -211,13 +211,13 @@ in this case i am accessing the info using this method
 table_name`.`entry_in_table
 
 so to get the vale of **x** that we set in the main function when we called the function:
-```
+```lua
 x_value=im.x
 print (x_value) --> 100
 ```
 
 also not that i am doing this:
-```
+```lua
 x=nil
 x=(im.x or 0)
 ```
@@ -242,7 +242,7 @@ i sey the table to the function, the table gets read, there is no values for x o
 ### Text output
 
 i also wanted to streamline the output of text onto the conky display
-```
+```lua
 function out(tx)--####################################################################
 c=nil
 c=(tx.c or 0xffffff)

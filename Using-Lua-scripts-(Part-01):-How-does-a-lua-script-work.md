@@ -9,7 +9,7 @@ The tutorial is friendly for people new to programming, besides this tutorial is
 # i: How does a Lua script work?
 
 In Conky there are several Lua related settings and objects. Two of them are necessary for a Lua script to work:
-```
+```lua
 lua_load
 lua_draw_hook
 ```

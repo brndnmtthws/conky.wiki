@@ -3,7 +3,7 @@
 I left off after describing how to send indicator bar setup information from the main conky (`conky_main`) function to a separate function called indicator_bar which takes the information sent to it and draws a bar indicator based on those settings
 
 we did this in `conky_main`
-```
+```lua
 indicator_bar(100,100,30,100,tonumber(conky_parse("${cpu}")),100,0.5,0.5,0.5,1,1,0,1,1,1,10,50,0,1,0,1,1,1,0,1,80,1,0,0,1)
 ```
 putting all our settings right into the function call
@@ -15,14 +15,14 @@ first of all its just hard to keep track of what each number means and second it
 
 i prefer to define my strings, and then duplicate each string name in the function call
 for example using the multiply function it would look like this
-```
+```lua
 number=16
 result=multiply(number)
 ```
 now we dont have to touch our function call change the number we are sending to the function, we only need change the value we are assigning to the string called "number"
 
 so for our indicator bar setup we would just take the settings lines we already have, and add the call at the end
-```
+```lua
 --SETTINGS FOR INDICATOR BAR
 bar_bottom_left_x= 100
 bar_bottom_left_y= 100
@@ -76,7 +76,7 @@ this is just like the function we made, except you don't see the rectangle drawi
 we call the function `cairo_rectangle` and send it the information it needs inside curved brackets `()`
 
 **BUT** once the curved brackets are opened (_the opening bracket has to be on the same line as the function call_) we can then split up our entries on to separate lines
-```
+```lua
 cairo_rectangle (cr,
 50,
 50,
@@ -84,7 +84,7 @@ cairo_rectangle (cr,
 -100)
 ```
 we have to make sure that we have still have **commas** separating the entries but entering data this way has the advantage that we can write comments on each line and everything still works
-```
+```lua
 cairo_rectangle (cr,
 50,--rectangle x position
 50,--rectangle y position
@@ -94,7 +94,7 @@ cairo_rectangle (cr,
 ```
 we could do this just the same with out indicator bar function
 you can see below i have split some entries onto separate lines but kept others together on the same line where it makes sense
-```
+```lua
 indicator_bar(
 750,400,--position x,y
 30,--bar width
@@ -125,7 +125,7 @@ one function is going to be for drawing arcs
 the second function will convert degrees into radians and adjust for the `cairo_arc` quirk so that 0 degrees is the top of the circle
 
 our angle conversion function might look like this
-```
+```lua
 function arad(degrees)
 --compensate for cairo_arc quirk
 degrees=degrees-90
@@ -157,7 +157,7 @@ ea for end angle
 
 i want all my circles to be white with a line thickness of 1, so im going to set color,alpha and line_width in the function itself
 
-```
+```lua
 function circle(mx,my,rad,sa,ea)
 cairo_set_source_rgba (cr,1,1,1,1)
 cairo_set_line_width (cr,1)
@@ -170,7 +170,7 @@ the important line to note is this one `cairo_arc (cr,mx,my,rad,arad(sa),arad(ea
 i can use the arad function inside the `cairo_arc` command to convert the degree values we send "circle" into adjusted radian values to use with `cairo_arc`
 
 then last of all we have our `conky_main` function
-```
+```lua
 function conky_main ()
 --conky function setup lines
 --##########################

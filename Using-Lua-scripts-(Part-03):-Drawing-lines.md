@@ -10,7 +10,7 @@ line thickness
 we set the value of cr in our main function setup lines, and every time you use a cairo command, the first thing within the curved brackets will be `cr`
 
 line end cap
-```
+```lua
 cairo_set_line_cap  (cr, CAIRO_LINE_CAP_BUTT)
 or
 cairo_set_line_cap  (cr, CAIRO_LINE_CAP_ROUND)
@@ -25,7 +25,7 @@ and then commands we have seen before `cairo_set_source_rgba (cr,1,1,1,1)`
 and we need to specify where the line is going to start `cairo_move_to (cr,100,100)`
 
 we could do our setup like we did for our text
-```
+```lua
 line_width=1
 line_cap=CAIRO_LINE_CAP_BUTT
 red,green,blue,alpha=1,1,1,1
@@ -54,7 +54,7 @@ once we have finished specifying the coordinates we then tell cairo to actually 
 
 i tend to use the absolute method, "line_to" rather than the relative method
 so altogether:
-```
+```lua
 line_width=1
 line_cap=CAIRO_LINE_CAP_BUTT
 red,green,blue,alpha=1,1,1,1
@@ -85,7 +85,7 @@ I will use tonumber just to make sure... it can be easy to get lost in curved br
 
 this will output a number between 0 and 100
 the line we have already drawn is 100 pixels long so its easy enough to do the following
-```
+```lua
 cpu_perc=tonumber(conky_parse("${cpu}"))
 line_width=1
 line_cap=CAIRO_LINE_CAP_BUTT
@@ -125,7 +125,7 @@ there are some other things to consider when using multiple lines
 one thing is how to join the lines together
 which is set by the following
 
-```
+```lua
 cairo_set_line_join (cr, CAIRO_LINE_JOIN_MITER)
 or
 cairo_set_line_join (cr, CAIRO_LINE_JOIN_BEVEL)
@@ -147,7 +147,7 @@ this is using the default MITER line join also
 **NOTE** as soon as you set `cairo_close_path` the setting for line cap type becomes redundant, as there are no longer any line ends
 
 here is the code for the figure on the right above
-```
+```lua
 line_width=20
 line_cap=CAIRO_LINE_CAP_BUTT --we don't need this any more after closing the path
 line_join=CAIRO_LINE_JOIN_MITER --but this will still affect how the lines look
@@ -193,7 +193,7 @@ here is stroke vs fill
 
 and if you want the shape outlined and filled (for example in different colors)
 we would first use `cairo_fill_preserve` (instead of just `cairo_fill`), then set our second color and use cairo_stroke to draw the outline
-```
+```lua
 cairo_set_line_width (cr,20)
 cairo_move_to (cr,100,100)--start point
 cairo_line_to (cr,200,200)--diagonal line down
@@ -204,5 +204,3 @@ cairo_fill_preserve (cr)--fills in the triangle in white
 cairo_set_source_rgba (cr,1,0,0,1)--red
 cairo_stroke (cr)--draws the triangle outline in red
 ```
-
-

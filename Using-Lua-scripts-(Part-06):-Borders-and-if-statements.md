@@ -3,7 +3,7 @@
 so we have our bar indicator
 i have moved the value setting and max_value setting up into the settings part of the code
 and put "`bar_`" in front of each just to keep to my naming convention :)
-```
+```lua
 --SETTINGS FOR CPU INDICATOR BAR
 bar_bottom_left_x= 750
 bar_bottom_left_y= 200
@@ -46,7 +46,7 @@ but we want to jazz it up a bit and add a few additional features
 
 ### adding an border
 in our settings section we need some new options
-```
+```lua
 bar_border=1 --set 1 for border or 0 for no border
 --set border color rgba
 border_red=0
@@ -85,13 +85,13 @@ we need to compensate for the encroachment of the border into the middle of our 
 this is how i would do it
 
 first we need to set the x and y coordinates for our border relative to `bar_bottom_left_x` and `bar_bottom_left_y` so that when we want to move our bar around we only need to edit `bar_bottom_left_x` and `bar_bottom_left_y` and all other strings change automatically  in relation to those settings
-```
+```lua
 border_bottom_left_x=bar_bottom_left_x-(border_width/2)--we [u]subtract[/u] because we are going to the [u]left[/u]
 border_bottom_left_y=bar_bottom_left_y+(border_width/2)--we [u]add[/u] because we are going [u]down[/u]
 ```
 this starts our border rectangle to the left and lower than we start our bar to compensate for line_width
 but now we also have to make the border rectangle wider and bigger than our bar rectangle so that it surrounds the bar rectangle
-```
+```lua
 brec_width=bar_width+border_width
 brec_height=bar_height+border_width
 ```
@@ -99,7 +99,7 @@ brec_height=bar_height+border_width
 **BUT** i realised that i couldn't use `border_width` because i have already used it to name the string that holds the value of `line_width` for the border, so i had to come up with something else
 
 and we can set up our border and plug those strings into the rectangle drawing command like so
-```
+```lua
 cairo_set_source_rgba (cr,border_red,border_green,border_blue,border_alpha)
 cairo_set_line_width (cr,border_width)
 border_bottom_left_x=bar_bottom_left_x-(border_width/2)
@@ -117,7 +117,7 @@ to do that we need an if statement
 
 ### IF STATEMENTS
 for example:
-```
+```lua
 if bar_border==1 then
 --border drawing code
 end

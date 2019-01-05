@@ -37,7 +37,7 @@ loop repeats, i=4, print 4 to terminal
 and so on until i=10 and then the loop is done
 
 so in the terminal we see
-```
+```lua
 1
 2
 3
@@ -54,7 +54,7 @@ what makes this useful is that we can then use the changing values for i in calc
 Say you wanted a horizontal row of 10 filled in white circles with each circle center 20 pixels away from the next with the first circle starting at coordinates 10,10
 
 we would set our colors and set up the `cairo_arc` function (x,y,radius,start_angle, end_angle) then draw the circle like this
-```
+```lua
 cairo_set_source_rgba (cr,1,1,1,1)
 cairo_arc (cr,10,10,10,0,2*math.pi)
 cairo_fill (cr)
@@ -141,7 +141,7 @@ we can set up a blank table like this: `datatable={}`
 
 then we can use this code to put the number 16 into the first position of the table `datatable[1]=16` and we can continue adding values using the same method
 **AS LONG AS** we don't skip over any positions
-```
+```lua
 datatable[2]=18
 datatable[3]=20
 datatable[4]=22
@@ -211,6 +211,7 @@ end--if updates>5
 conky updates are quite useful for controlling other things too.
 
 now if we had a setup like this:
+
 ```lua
 function conky_main()
 --main conky function setup lines
@@ -239,7 +240,7 @@ we want the script to "remember" the values for cpu from previous conky cycles
 **SO** we have to come up with a situation where the table "cputable" is set up blank only once and not blanked each time the lua script is executed
 
 something like this will do it
-```
+```lua
 function conky_main()
 --main conky function setup lines
 
@@ -271,7 +272,7 @@ Now we have to get the information into the table in a useful way.
 Say we wanted to record 10 readings of cpu data, the value now plus the previous 9 values...
 
 it may have been:
-```
+```lua
 5 -- 9 seconds ago
 6
 8
@@ -299,7 +300,7 @@ So we need to specify how many entries we want and set a string: `table_length=1
 As ever, there are many ways you could go about getting this result...
 
 when i first wrote a script to give moving bars I wasnt aware of the use of for loops, wlourf then came up with the following code:
-```
+```lua
 for i = 1, tonumber(table_length) do
             if cpu_table[i+1]==nil then cpu_table[i+1]=0 end
 cpu_table[i]=cpu_table[i+1]
@@ -357,7 +358,7 @@ position 2 in the table=0
 
 the loop continues in the same fashion, setting up our table on the first run of the script, so that position 1 to 9 are 0.
 **BUT** when we get to the last repeat of the loop we activate the next part of the script:
-```
+```lua
             if i==table_length then
             cpu_table[table_length]=tonumber(conky_parse('${cpu}'))
             end
@@ -376,7 +377,7 @@ the next conky cycle the script is run again and our for loop runs
 this line `cpu_table[i]=cpu_table[i+1]`
 
 shifts all the values in our table 1 position to the left and these lines
-```
+```lua
             if i==table_length then
             cpu_table[table_length]=tonumber(conky_parse('${cpu}'))
             end
@@ -392,7 +393,7 @@ and so on: shift existing values one place to the left, put latest value into po
 ***
 
 here is what we have so far, with a couple of additions and ive added a comment here and there
-```
+```lua
 --this script draws history graphs
 
 require 'cairo'
@@ -434,12 +435,12 @@ function draw_graph(data,table_length)
     print (data[i])
     end
 end--of function draw_graph
-```
+```lua
 
 i have started to think about writing a separate function to do the drawing part of the script...
 so far i have the function call in the main function: `draw_graph(cpu_table,table_length)`
 and i have the function itself started below the main function
-```
+```lua
 function draw_graph(data,table_length)
     for i=1,table_length do
     print (data[i])
@@ -476,7 +477,7 @@ that should do for now...
 
 im also going to make a string to hold the value to be displayed instead of using `conky_parse` directly in the code
 and im going to make a setting to specify max_value in case we want to use something other than % outputs in the main function
-```
+```lua
 --you will need to copy and paste this section for each different graph you want to draw
 --SETTINGS ##############################################
 --set coordinates of bottom left corner of graph
@@ -506,7 +507,7 @@ draw_graph(cpu_table,max_value,table_length,blx,bly,red,green,blue,alpha,width,c
 --end of graph setup
 ```
 and in the drawing function
-```
+```lua
 function draw_graph(data,max_value,table_length,blx,bly,red,green,blue,alpha,width,cheight)
     for i=1,#data do
     print (data[i])
@@ -532,7 +533,7 @@ im going to go with drawing lines for this graph.
 we can go ahead and set up out colors and line width commands
 we have our loop set up, and we can start to think about how we will get the lines drawn...
 
-```
+```lua
 function draw_graph(data,max_value,table_length,blx,bly,red,green,blue,alpha,width,cheight)
 cairo_set_source_rgba (cr,red,green,blue,alpha)
 cairo_set_line_width (cr,width)
@@ -554,7 +555,7 @@ we want our oldest value on the left, and we want the graph relative to the bott
 **BUT** we do have the hiccup of line width to think about
 
 _say we did this to draw a vertical line 100 pixels long:_
-```
+```lua
 cairo_set_line_width (cr,10)
 cairo_move_to (cr,100,200)
 cairo_line_to (cr,100,100)
@@ -565,7 +566,7 @@ our "move to" coordinates would be the bottom MIDDLE of the line.  The line woul
 So the actual  coordinates of the bottom left corner of the line would be 95,200
 
 to put that as a calculation
-```
+```lua
 --set value of blx
 blx=100
 --calculate actual coordinate to use with line so that bottom left x is actually  at 100
@@ -601,7 +602,7 @@ of course there are times when you want to start at 0 or a different number
 
 so in our code so far we can put
 
-```
+```lua
 function draw_graph(data,max_value,table_length,blx,bly,red,green,blue,alpha,width,cheight)
 cairo_set_source_rgba (cr,red,green,blue,alpha)
 cairo_set_line_width (cr,width)
@@ -627,7 +628,7 @@ and we want the y value to change and represent our cpu value
 
 so put all that together our drawing function looks like this
 
-```
+```lua
 function draw_graph(data,max_value,table_length,blx,bly,red,green,blue,alpha,width,cheight)
 cairo_set_source_rgba (cr,red,green,blue,alpha)
 cairo_set_line_width (cr,width)

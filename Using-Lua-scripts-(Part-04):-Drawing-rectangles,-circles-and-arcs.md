@@ -11,7 +11,7 @@ namely:
 we could use lines as in the triangle to draw ourselves a rectangle, but cairo has the ability to draw rectangles built in so might as well use it `cairo_rectangle (cr, x, y, width, height)` the x,y coordinates are the top left corner of the rectangle
 
 just like our triangle we can set up our shape like so
-```
+```lua
 --settings
 line_width=5
 top_left_x=20
@@ -31,7 +31,7 @@ then use stroke to draw the outline `cairo_stroke(cr)` or `cairo_fill(cr)` to fi
 
 or if you want the rectangle filled with one color and line in a different colors
 we would first fill with `cairo_fill_preserve`, then set our second color and draw our line with `cairo_stroke`
-```
+```lua
 --settings
 line_width=5
 top_left_x=20
@@ -57,7 +57,7 @@ cairo_stroke (cr)
 **NOTE** with rectangles there is no point in setting line_cap like we did for lines as there are no "loose ends" to the rectangle
 there is also no need to use `cairo_close_path`, as it is closed automatically
 however setting how the lines join will affect the look of the rectangle when we use `cairo_stroke`
-```
+```lua
 cairo_set_line_join (cr, CAIRO_LINE_JOIN_ROUND)
 cairo_stroke (cr)
 ```
@@ -80,7 +80,7 @@ the other quirk about using the arc drawing command is that angle 0 isn't the to
 rather angle 0 is the rightmost point in the circle (which i would call 90 degrees)
 
 these things don't matter if we only want to draw a complete circle, we just need the following
-```
+```lua
 center_x=100
 center_y=100
 radius=50
@@ -101,7 +101,7 @@ I wont necessarily put these setup lines, or all the available options, into cod
 **BUT** if we don't want a full circle then we need to worry about radians and setting angles to get an 1/4 circle, from the topmost point of the circle,clockwise to the rightmost point, we can do several things...
 
 my code would look like this
-```
+```lua
 center_x=100
 center_y=100
 radius=50
@@ -118,7 +118,7 @@ first i want the top of my circle to be 0 degrees (or 360 if you like) so i have
 `cairo_stroke` to get the line
 
 this in the code:
-```
+```lua
 cairo_close_path (cr)
 cairo_stroke (cr)
 ```

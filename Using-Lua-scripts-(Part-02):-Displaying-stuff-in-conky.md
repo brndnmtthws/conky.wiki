@@ -19,7 +19,7 @@ really 1 of 2 things
 lets look at how to get text onto the screen
 first, any plain text within the lua script must be contained within quotes "plain text"
 you can set strings to contain plain text like so
-```
+```lua
 text="hello world"
 print (text) --> hello world (in terminal)
 ```
@@ -30,7 +30,7 @@ I find this is easier to keep track of variables but is not necessary
 so i want to display the text "hello world" in conky...
 here are the lines to do it
 
-```
+```lua
 font="Mono"
 font_size=12
 text="hello world"
@@ -50,7 +50,7 @@ cairo_stroke (cr)
 you can see i set anything that might change to strings first, then used the strings within the code
 but it would work exactly the same way like this
 
-```
+```lua
 cairo_select_font_face (cr, "mono", CAIRO_FONT_SLANT_NORMAL, CAIRO_FONT_WEIGHT_NORMAL);
 cairo_set_font_size (cr, 12)
 cairo_set_source_rgba (cr,1,1,1,1)
@@ -63,7 +63,7 @@ with all the settings typed directly into the code.
 
 **NOTE**when i write lua scripts i usually stick to having one line do one things but you don't have to
 you can use a semi colon `;` to separate operations on the same line for example
-```
+```lua
 cairo_move_to (cr,100,100);cairo_show_text (cr,"hello world");cairo_stroke (cr)
 ```
 but i find that this can make things harder to navigate when looking back through the script to track down an error for example
@@ -89,14 +89,14 @@ another thing to note is how i have set my strings
 **xpos,ypos=100,100**
 i have set 2 different strings in the same line by using commas to separate them
 this is exactly the same as writing
-```
+```lua
 xpos=100
 ypos=100
 ```
 the same goes for setting the color
 **red,green,blua,alpha=1,1,1,1**
 is the same as
-```
+```lua
 red=1
 green=1
 blua=1
@@ -139,7 +139,7 @@ these are almost the values we want, but instead of being between 0 and 1 they a
 
 one of the advantages of script is that you can do calculations, and in lua you can set a string to be the result of a calculation
 so we can set something like this to get our values in the correct range (0 to 1)
-```
+```lua
 red=246/255
 green=155/255
 blue=11/255
@@ -148,7 +148,7 @@ alpha is a little different, simply an alpha of 0 is fully transparent, ie you w
 and an alpha of 1 == fully opaque, so set whatever value you want
 
 **finally for font_face and font_slant**
-```
+```lua
 font_slant=CAIRO_FONT_SLANT_NORMAL
 font_face=CAIRO_FONT_WEIGHT_NORMAL
 ```
@@ -162,21 +162,21 @@ to show`cpu usage: 23% `(or whatever cpu% is at the time)
 
 1.  we use conky_parse to get the cpu number
 remember that the string names i am using are just my examples, you can call them whatever
-```
+```lua
 cpu_perc=conky_parse("${cpu}")
 ```
 but our string `"cpu_perc"` is only the number value from conky, we need to add the other parts
 
 there are several ways to do this but probably easiest is to "stitch together" (or concatenate to be technical)
 the various elements we need.  Like this:
-```
+```lua
 cpu_text="cpu usage: "..cpu_perc.."%"
 ```
 we are stitching some plain text `"cpu usage: "` to the string that contains the cpu value we want (`cpu_perc`) and ending with some more plain text `"%"`
 the use of a double period is how we put these elements together
 
 **NOTE** say you only wanted the number followed by the percent you would do it like this
-```
+```lua
 cpu_text=cpu_perc.."%"
 ```
 

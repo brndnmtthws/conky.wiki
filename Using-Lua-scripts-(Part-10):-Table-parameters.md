@@ -1,4 +1,4 @@
-## x: Table parameters
+# x: Table parameters
 
 Tables in Lua are extremely useful and versatile, so im going to focus on using them to send information.
 
@@ -36,7 +36,7 @@ when function become complicated, the list of things the function needs to opera
 There are different kinds of tables.... indexed tables, "dictionary" tables and mixed tables (which have both))
 
 for this use of sending information we will be using a "dictionary" tables which usually take this general form"
-```
+```lua
 name of table
 =
 open the table with curly brackets {
@@ -47,7 +47,7 @@ close the table with }
 `table={red=1,green=0,blue=0,alpha=1,font="mono",fontsize=12}`
 
 as i mentioned before once you have your table open table={ you can space out and use multiple lines to enter the data on and allow for the use of comments... as long as you use commas in the right place!
-```
+```lua
 table={--set table and open
 red=1,
 green=0,
@@ -62,7 +62,7 @@ just as with strings, give your tables unique names with the table name giving s
 
 now when we want to send info to our "dosomething" function we can do this
 i'll be using a better name for the table below
-```
+```lua
 --setup function domsomething in main and call function
 dosettings={--set table and open
 red=1,
@@ -98,7 +98,7 @@ there are several ways we can get the info out of a dictionary type table
 
 we know our tablename, "settings"
 and when we look at what was set in the table, we see that we were setting strings
-```
+```lua
 dosettings={--set table and open
 red=1,
 green=0,
@@ -111,7 +111,7 @@ fontsize=12,
 so red,green,blue,alpha,font and fontsize are the names of the strings within the table
 
 so, we want to get our color values out of the table and into strings... we would do the following:
-```
+```lua
 redvalue=settings.red
 greenvalue=settings.green
 bluevalue=settings.blue
@@ -128,7 +128,7 @@ and we can use these string in the function like so: `cairo_set_source_rgba (cr,
 **BUT** we said earlier that we didnt want to have to send "dosomething" colorvalues every time we want to use the function.
 
 when we call the function we only want to specify the font and fontsize
-```
+```lua
 --in main function call dosomething
 dosettings={--open
 fontsize=12,
@@ -154,7 +154,7 @@ ALWAYS RUN CONKY FROM TERMINAL WHEN TESTING! :D
 its quite helpful... it tells us the name of the file that is causing the problem, it tells us the line number in that file where the error occurs and it tells us where in that line the error is
 
 here is my code, lines 10 and 11
-```
+```lua
 red=nil
 cairo_set_source_rgba (cr,red,1,1,1)
 ```
@@ -165,14 +165,14 @@ and we can see the error on line 11, the second data position within the set sou
 
 we can catch nil values using IF statements
 
-```
+```lua
 redvalue=settings.red
 if redvalue==nil then
 redvalue=1
 end
 ```
 you will usually find these short statements written on a single like like so
-```
+```lua
 redvalue=settings.red
 if redvalue==nil then redvalue=1 end
 ```
@@ -184,7 +184,7 @@ if you dont set "red" in the function call in the main function then in "dosomet
 
 To expand that idea a bit we could set up default settings in the main script then use them in the function
 
-```
+```lua
 function conky_main
 --setup lines
 --set default values for color, alpha, font and fontsize
@@ -232,7 +232,7 @@ if we want the default we simply dont send the value in the function call
 
 if we want something other than the default then we need to set it in the call,
 if we set `fontsize=14` then when we look at the relevant lines in dosomething:
-```
+```lua
 fontsizevalue=settings.fontsize
 if fontsizevalue==nil then fontsizevalue=default_fontsize end
 ```
