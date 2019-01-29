@@ -26,7 +26,7 @@ you want it on a more 'sane' place, run `make install` as root.
 Conky makes use cmake instead of autotools which means you won't need
 autoconf and automake anymore but you'll need cmake.
 
-You'll need the following development packages if you keep the default cmake configuration: `apt-get install libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev libxft-dev libxinerama-dev libxml2-dev`.  **For macOS you can get the required libraries using [these](https://npyl.github.io/emerald/conky-libraries-script) commands.**
+You'll need the following development packages if you keep the default cmake configuration: `apt-get install cmake libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev libxft-dev libxinerama-dev libxml2-dev libxext-dev libcurl4-openssl-dev liblua5.3-dev`.  Note that your version of cmake must support C++17, which means it must be >=3.8.  Also note that the specific libcurl4-*-dev package that will be required will depend on what flavor of libcurl you have installed (openssl is the default).  **For macOS you can get the required libraries using [these](https://npyl.github.io/emerald/conky-libraries-script) commands.**
 
 Then, building Conky will work like this:
 
