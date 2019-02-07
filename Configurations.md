@@ -10,13 +10,13 @@ maintainer and ask to add a build flag or compile Conky from source.
 
 Settings are used to configure the way Conky looks and behaves.
 See `man -P "less -p 'CONFIGURATION SETTINGS'" conky` for a complete list of
-Conky settings.
+Conky settings. You can read manual in your browser too: `man -H conky`.
 
 ### Variables
 
 Variables are used to make Conky display information.
 See `man -P "less -p 'OBJECTS/VARIABLES'" conky` for a complete list of Conky
-variables.
+variables. You can read manual in your browser too: `man -H conky`.
 
 ## Syntax
 
