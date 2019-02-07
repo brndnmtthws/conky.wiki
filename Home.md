@@ -26,9 +26,6 @@ Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
   * [FAQ](wiki/FAQ) - Frequently Asked Questions
   * [Lua](wiki/Lua) - **Conky**'s Lua APIs / Tips and tricks
 
-### Reference
-Lists of all the available [configuration options](http://conky.sourceforge.net/config_settings.html) and [variables](http://conky.sourceforge.net/variables.html).
-
 ### Support
   * Open an issue or pull request.
   * `#conky` on `irc.freenode.net`.
