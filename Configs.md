@@ -150,3 +150,7 @@ You will have to [convert](Convert to new 1.10 syntax) these files to the new `c
 ### citi
 [![screenshot](configs/citi/screenshot-thumb.png)](configs/citi/screenshot.png)
 * [conkyrc](configs/citi/conkyrc)
+
+### zjuyk
+![mydesign](https://github.com/zjuyk/conky/images/archived.png)
+[.conkyrc](https://github.com/zjuyk/conky/.conkyrc)
