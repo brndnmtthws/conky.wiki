@@ -153,4 +153,4 @@ You will have to [convert](Convert to new 1.10 syntax) these files to the new `c
 
 ### zjuyk
 ![mydesign](https://s2.ax1x.com/2019/04/06/AfKlsf.png)
-[.conkyrc](https://github.com/zjuyk/conky/.conkyrc)
+- [.conkyrc](https://github.com/zjuyk/conky/.conkyrc)
