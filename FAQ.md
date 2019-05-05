@@ -83,10 +83,10 @@ layer above the root window. To fix this, you can use an application
 such as [qiv][qiv], "esetroot" which is included with [Eterm][eterm] ,
 "fbsetbg" which is included with [fluxbox][fluxbox], or [feh][feh].
 
-[qiv]: http://www.klografx.net/qiv/
+[qiv]: http://spiegl.de/qiv/
 [eterm]: http://www.eterm.org
 [fluxbox]: http://www.fluxbox.org
-[feh]: http://linuxbrit.co.uk/feh/
+[feh]: https://feh.finalrewind.org/
 
 Specifically, for KDE4 you could call feh from inside your `conky.conf`
 with the following line:
