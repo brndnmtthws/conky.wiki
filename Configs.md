@@ -88,6 +88,14 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 [![screenshot](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.gif)
 * [conky.conf](https://gist.github.com/programizer/c645c21525487e9d9dbe47f1611ca80b)
 
+### Custom Conky on LinuxMint 19
+
+[![screenshot](https://raw.githubusercontent.com/kematzy/conky/master/LinuxMint/Conky-LinuxMint-1080-sceen-thumb.png)](https://raw.githubusercontent.com/kematzy/conky/master/LinuxMint/Conky-LinuxMint-1080-sceen.png)
+* [conky.conf](https://github.com/kematzy/conky/blob/master/LinuxMint/conky.conf)
+
+
+
+
 
 ## Contributed configs (old conkyrc format)
 
