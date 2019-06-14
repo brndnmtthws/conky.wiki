@@ -6,7 +6,6 @@ desire) to the root window in X11. Conky normally does this by drawing
 to the root window, however Conky can also be run in windowed mode,
 though this is not how Conky was meant to be used.
 
-
 ## Syntax of configuration files
 
 ```${var arg1 arg2 ... argn}```
@@ -17,7 +16,6 @@ e.g. `${audacious_bar 6 220}` to get a bar with 6 pixel height and 220
 pixel width.  In that case you could write `${audacious_bar 6,220}` as
 well.
 
-
 ## What's wrong with Torsmo?
 
 Conky is a fork of Torsmo, so there is nothing stopping anyone from
@@ -27,7 +25,6 @@ maintained. Also, Conky 2.x is entirely original code. Only Conky 1.x
 is based on the Torsmo code. Full credit is also given in the code to
 the original Torsmo authors (who deserve plenty of credit for
 originally creating such a cool little application).
-
 
 ## Conky won't stop flickering
 
@@ -49,7 +46,6 @@ this problem:
   around and resize it by right-clicking or left-clicking on the
   window while holding down the Alt key.
 
-
 ## Double buffer isn't working!
 
 More than likely you aren't loading the double buffer extension when
@@ -66,11 +62,9 @@ Then, after that line, add:
 Restart Xorg (my preferred method is the good-old
 control+alt+backspace) and enjoy.
 
-
 ## Why doesn't Conky work with Gnome/KDE/nautilus/enlightenment/fluxbox/Xfce/WindowManager/blackbox/<insert any other WM/DE/application that draws to the root window here>;
 
 Please see [Conky won't stop flickering](#conky-wont-stop-flickering)
-
 
 ## Transparency doesn't work! Why is this and how can I fix it?
 
@@ -93,7 +87,6 @@ with the following line:
 
     ${texeci 3600 feh --bg-scale "`grep 'wallpaper=' ~/.kde/share/config/plasma-appletsrc | tail -n1 | tail --bytes=+11`"}
 
-
 ## Where is conky.conf?
 
 No `conky.conf` is created automatically. To create the default one, run:
@@ -113,7 +106,6 @@ Conky running at the same time with different config files, e.g.
     conky -c ~/.config/conky/conky2.conf
 
 You might consider launching it in its own window (`-o` arg) in this case.
-
 
 ## Can I monitor another computer with Conky?
 
@@ -143,6 +135,40 @@ you — ugly at this time) just drop me a mail to ldetv-a NOSPAM yahoo
 DOT com. It would really kick ass to make real-time network monitoring
 with Conky / lua / cairo a reality.
 
+## How can I run custom scripts?
+
+Use `${exec*` variables. See `man conky` for more information.
+
+**# config: conky.conf**
+```lua
+conky.config = {
+    own_window = true,
+    alignment = "middle_middle",
+}
+conky.text = [[
+${execp /tmp/bash.sh}
+${execp /tmp/python.py}
+${execp /tmp/lua.lua}
+]]
+```
+
+**# script: /tmp/bash.sh**
+```bash
+#!/usr/bin/env bash
+echo "hello via bash"
+```
+
+**# script: /tmp/python.py**
+```python
+#!/usr/bin/env python3
+print("hello via python")
+```
+
+**# script: /tmp/lua.lua**
+```lua
+#!/usr/bin/env lua
+print("hello via lua")
+```
 
 ## How can I get involved?
 
@@ -153,7 +179,6 @@ to the Conky IRC channel `#conky` on `irc.freenode.net`. There is
 usually at least one developer there at any given time. If you don't
 like IRC, you can start submitting patches uses the SourceForge
 trackers or the mailing lists.
-
 
 ## Conky doesn't compile on NetBSD!
 
@@ -166,7 +191,6 @@ uncomment appropriate lines in `configure.ac` and `Makefile.am` and
 then add empty stubs for missing functions to
 `src/{net,open}bsd.c`. If you're really willing to make Conky work,
 please mail to [novel@FreeBSD.org](mailto:novel@FreeBSD.org).
-
 
 ## My question wasn't answered here.  Where can I get help?
 
