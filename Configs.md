@@ -93,6 +93,9 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 [![screenshot](https://raw.githubusercontent.com/kematzy/conky/master/LinuxMint/Conky-LinuxMint-1080-sceen-thumb.png)](https://raw.githubusercontent.com/kematzy/conky/master/LinuxMint/Conky-LinuxMint-1080-sceen.png)
 * [conky.conf](https://github.com/kematzy/conky/blob/master/LinuxMint/conky.conf)
 
+### 3 Confs(Weather, Markets, System)
+[![screenshot](https://github.com/rpungartnik/MyConkyConfig/blob/master/screenshot-thumb.png)](https://github.com/rpungartnik/MyConkyConfig/blob/master/screenshot.png)
+* [Configuration](https://github.com/rpungartnik/MyConkyConfig)
 
 
 
