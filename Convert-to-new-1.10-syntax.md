@@ -1,3 +1,4 @@
+```
 -- vim: ts=4 sw=4 noet ai cindent syntax=lua
 --[[
 Conky, a system monitor, based on torsmo
@@ -128,3 +129,4 @@ ${top name 5} $alignr ${top pid 5} ${top cpu 5}% ${top mem 5}%
 ${top name 6} $alignr ${top pid 6} ${top cpu 6}% ${top mem 6}%
 ${top name 7} $alignr ${top pid 7} ${top cpu 7}% ${top mem 7}%
 ]];
+```
