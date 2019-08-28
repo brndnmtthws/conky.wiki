@@ -128,7 +128,7 @@ I'll discuss other function in a separate part of the guide so for now lets look
 
 For example, you can open up gimp and use it to get a color you like:
 
-![](http://en.zimagez.com/miniature/screenshotfedbe72853dc84448e6e966cfce4ceee.png)
+![2019-08-28-164753_428x368_scrot](https://user-images.githubusercontent.com/852504/63895075-c69cbb00-c9b3-11e9-8b06-74e22c080d01.png)
 
 here i have picked an orangey color and you can see in the window the various values for the color
 for this purpose look at the RGB values
