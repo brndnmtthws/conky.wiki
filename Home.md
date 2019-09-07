@@ -29,6 +29,11 @@ Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
 ### Support
   * Open an issue or pull request.
   * `#conky` on `irc.freenode.net`.
+  * Reach out directly to developers:
+
+[![Contact Brenden 😎 on Umpyre](https://api.umpyre.com/badge/634c76f3513240a4bec1eda7fb5db7ea/badge.svg?width=211.275&height=68.04&name=Brenden%20%F0%9F%98%8E&font_size=18&style=light)](https://umpyre.com/u/634c76f3513240a4bec1eda7fb5db7ea)
+
+_Want to offer support? Add yourself above._
 
 ### Articles
  * Linux Magazine published [a 2-page article about Conky][1] where it's called
