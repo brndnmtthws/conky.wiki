@@ -394,7 +394,7 @@ for i = 1, tonumber (table_length) do
 	if cpu_table[i + 1] == nil then
 		cpu_table[i + 1] = 0
 	end
-cpu_table[i] = cpu_table[i + 1]
+        cpu_table[i] = cpu_table[i + 1]
 	if i == table_length then
 		cpu_table[table_length] = tonumber (conky_parse ('${cpu}'))
 	end
@@ -563,7 +563,8 @@ function draw_graph (data, table_length)
 		print (data[i])
     end
 end
-```lua
+
+```
 
 I have started to think about writing a separate function to do the
 drawing part of the script ... so far I have the function call in the
@@ -843,27 +844,26 @@ change and represent our cpu value.
 So put all that together our drawing function looks like this:
 
 ```lua
-
 function draw_graph (data, max_value, table_length, blx, bly, red,
 		green, blue, alpha, width, cheight) 
 	cairo_set_source_rgba (cr, red, green, blue, alpha)
 	cairo_set_line_width (cr, width)
-		for i = 1, table_length do
+	for i = 1, table_length do
 
-			-- Calculate bar height.
-			bar_height = (cheight / max_value) * data[i]
+		-- Calculate bar height.
+		bar_height = (cheight / max_value) * data[i]
 
-			-- Set start position for each bar, and modify with the value
-			-- 		of "i".
-			cairo_move_to (cr, blx + (width / 2) + ((i - 1) * width), bly)
+		-- Set start position for each bar, and modify with the value
+		-- 		of "i".
+		cairo_move_to (cr, blx + (width / 2) + ((i - 1) * width), bly)
 
-			-- Draw relative line, y becomes equal to bar height and
-			-- 		must be negative to draw up. 
-			cairo_rel_line_to (cr, 0, bar_height*-1)
+		-- Draw relative line, y becomes equal to bar height and
+		-- 		must be negative to draw up. 
+		cairo_rel_line_to (cr, 0, bar_height*-1)
 
-			-- Draw the line.
-			cairo_stroke (cr)
-		end
+		-- Draw the line.
+		cairo_stroke (cr)
+	end
 end 
 ```
 
