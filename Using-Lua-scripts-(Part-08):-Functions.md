@@ -1,201 +1,468 @@
-# vii: Alarm colors and complex if statements
+# viii: Turn our code into a function
 
-We were jazzing up our bar meter. We added an optional border as
-feature 1. For feature 2 we will have the bar change color.
-
-To get the color change we I'll need to add a few more settings! Most
-likely if you are going to set an alarm color, you'll think of red (as
-I did) so we would have to re-color our background bar also (which is
-also currently red) I'm feeling a little lazy so I'm going to go for
-some shorter string names, particularly for all the reds greens blues
-and alphas coming up :).
+Take the example of the bar indicator with all the features we added
+and the entire Lua script might look something like this:
 
 ```lua
--- Set alarm value. This is the value at which bar color will change.
-alarm_value = 80
+--[[This Lua script draws vertical bar indicators]]
 
--- Set alarm bar color, 1, 0, 0, 1 = red fully opaque.
-ar, ag, ab, aa = 1, 0, 0, 1
-```
+require 'cairo'
 
-We already have a base bar color. We want the bar to be that color 
-unless the cpu% reading equals or goes above 80%.
+function conky_main ()
+	if conky_window == nil then return end
 
-We are going to be using another IF to get the colors to change. As
-with most code there are multiple ways we could go about doing things.
-Lets first remind ourselves of the code that is drawing the indicator
-part of the bar. It is that part that we will be editing as it is that
-part which will change color.
+	local cs = cairo_xlib_surface_create (conky_window.display,
+			conky_window.drawable, conky_window.visual, conky_window.width,
+			conky_window.height)
 
-```lua
--- Set indicator color.
-cairo_set_source_rgba (cr, bar_in_red, bar_in_green, bar_in_blue, bar_in_alpha)
-scale = bar_height / bar_max_value
-indicator_height = scale * bar_value
-cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y, bar_width,
-		-indicator_height)
-cairo_fill (cr)
-```
+	cr = cairo_create (cs)
 
-To apply our if statement to colors we could do the following
-(remember, `bar_value` is the name of the string holds the value of
-cpu% and we set `alarm_value` above to 80):
+	local updates = tonumber (conky_parse ('${updates}'))
 
-```lua
-if bar_value < alarm_value then
-    cairo_set_source_rgba (cr, bar_in_red, bar_in_green, bar_in_blue,
-			bar_in_alpha)
-else
-    cairo_set_source_rgba (cr, ar, ag, ab, aa)
+	if updates > 5 then
+
+		-- SETTINGS FOR INDICATOR BAR
+		bar_bottom_left_x = 100
+		bar_bottom_left_y = 100
+		bar_width = 30
+		bar_height = 100
+		bar_value = tonumber (conky_parse ("${cpu}"))
+		bar_max_value = 100
+
+		-- Set bar background colors, 0.5, 0.5, 0.5, 1 = fully opaque grey.
+		bar_bg_red = 0.5
+		bar_bg_green = 0.5
+		bar_bg_blue = 0.5
+		bar_bg_alpha = 1
+
+		-- Bar border settings.
+		bar_border = 1 -- Set 1 for border or 0 for no border.
+
+		-- Set border color rgba.
+		border_red = 0
+		border_green = 1
+		border_blue = 1
+		border_alpha = 1
+
+		-- Set border thickness.
+		border_width = 10
+
+		-- Color change.
+		-- Set value for first color change, low cpu usage to mid cpu usage.
+		mid_value = 50
+
+		-- Set "low" cpu usage color and alpha, ie bar color below 50% - 0, 1, 0,
+		-- 1 = fully opaque green.
+		lr, lg, lb, la = 0, 1, 0, 1
+
+		-- Set "mid" cpu usage color, between 50 and 79 - 1, 1, 0, 1 = fully.
+		-- Opaque yellow.
+		mr, mg, mb, ma = 1, 1, 0, 1
+
+		-- Set alarm value, this is the value at which bar color will change.
+		alarm_value = 80
+
+		-- Set alarm bar color, 1, 0, 0, 1 = red fully opaque.
+		ar, ag, ab, aa = 1, 0, 0, 1
+
+		-- End of settings.
+
+		-- Draw bar.
+		-- Draw background.
+		cairo_set_source_rgba (cr, bar_bg_red, bar_bg_green, bar_bg_blue,
+			bar_bg_alpha)
+		cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y,
+			bar_width, -bar_height)
+		cairo_fill (cr)
+		-- Draw indicator.
+		if bar_value >= alarm_value then -- ie if value is greater or equal to 50.
+			cairo_set_source_rgba (cr, ar, ag, ab, aa) -- Yellow.
+		elseif bar_value >= mid_value then -- if bar_value is greater or equal to 80
+			cairo_set_source_rgba (cr, mr, mg, mb, ma) -- Red.
+		else
+			cairo_set_source_rgba (cr, lr, lg, lb, la) -- Green.
+		end
+		scale = bar_height / bar_max_value
+		indicator_height = scale * bar_value
+		cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y, bar_width,
+			-indicator_height)
+		cairo_fill (cr)
+		-- Draw border.
+		cairo_set_source_rgba (cr, border_red, border_green, border_blue,
+			border_alpha)
+		cairo_set_line_width (cr, border_width)
+		border_bottom_left_x = bar_bottom_left_x-(border_width / 2)
+		border_bottom_left_y = bar_bottom_left_y+(border_width / 2)
+		brec_width = bar_width + border_width
+
+		-- Remember that we need to make this value negative at some point because
+		-- we are drawing up.
+		brec_height = bar_height + border_width 
+		cairo_rectangle (cr, border_bottom_left_x, border_bottom_left_y,
+			brec_width, -brec_height)
+		cairo_stroke (cr)
+	end
+
+	cairo_destroy (cr)
+	cairo_surface_destroy (cs)
+	cr = nil
+
 end
 ```
 
-If bar_value is less than alarm_value, then we set the color to the
-base_indicator_color. If not, we set it to the alarm color. 
-
-This would have also worked:
+We can run the script from Conky by adding these lines to the conky.conf.
 
 ```lua
-if bar_value >= 80 then
-    cairo_set_source_rgba (cr, ar, ag, ab, aa)
-else
-    cairo_set_source_rgba (cr, bar_in_red, bar_in_green, bar_in_blue,
-			bar_in_alpha)
+conky.config = {
+	lua_load = '/path-to-file/filename.lua',
+	lua_draw_hook_post  = 'main',
+};
+
+conky.text = [[ ]];
+```
+
+But as it currently stands we only get one indicator bar out of it,
+currently set to display cpu%
+
+There are plenty of other Conky objects that we might want use our
+indicator bar with.
+
+One thing we could do is copy all the code required to draw the bar,
+all the settings and all the drawing code, and paste it over and over,
+duplicating the code within the main Lua function for as many bars as
+you want.
+
+Then you would go to each repetition of code, edit the settings (a
+minimum of setting a different Conky object and new coordinates)
+
+There is nothing wrong with this approach. Plenty of my script has
+code repetition in them and our code isnt all that long (we would
+have about 60 code lines per bar) ...
+
+**BUT**, if our code was longer, and even for code this length, if we
+wanted lots of bars we would end up with a pretty large main function
+with settings and drawing code all mixed together.  This can make
+harder work of editing when you want to make a change.
+
+**FUNCTIONS** are a simple way to execute the same piece of code over
+and over again without increasing your line count. They keep your
+main function free from clutter, which makes it easier to navigate and
+edit.
+
+Before we go about editing our Lua script to turn the bar code into a
+function, I'll do my best to explain what functions are all about!
+
+If you look at other pre-made Lua scripts out there you will see that
+there are almost always other functions in the script in addition to
+the main function that is called in the conky.conf.
+
+Functions can be as simple or as complex as you need the function to
+be. For use in Conky, other functions are written outside of the main
+function, either above or below.
+
+Due to the way Lua scripts work, writing other functions below the
+main function isnt a problem.
+
+From a programming point of view it would be more "proper" to have
+your other functions above the main.  BUT many times you want to enter
+settings into the Lua script, and more often than not these settings
+will go into the main function which is one reason why you may not
+want to bury your main function below the other functions.
+
+All your other functions do not need the Conky setup lines that the
+main function needs. You will be calling these other function from
+within the main function, so imagine that whenever you call a function,
+the script is simply substituting the function call with the code it
+contains, so that in essence the code exists within the main function.
+
+So all you need for other functions is to
+
+* start the function
+* give it a name
+* set out what the function is going to do
+* end the function
+
+Here is an example of a simple function
+
+```lua
+function multiply (number)
+	return number * 2
 end
 ```
 
-**How do we know its working?**
+This function accepts a number and returns the result of that number
+multiplied by 2.
 
-We think that we have our code right and we expect that if our cpu%
-gets to 80% or more that our bar color will change from white to red,
-but its always a good idea to check that things are working the way we
-expect.
+(For the sake of brevity I wont write out all the setup code for the
+main function. Just remember you need all the elements I described in
+part 1 of this how-to for the main function if you want Lua to display
+stuff in Conky).
 
-We could do something on the computer that would drive the actual CPU%
-reading up to 80 or above but there is an easier way. In our settings
-we have the line that sets the value of `bar_value`, `bar_value =
-tonumber (conky_parse ("${cpu}"))`.
+So how do we use the function I just wrote?
 
-Just edit that line and "hard code" `bar_value` to a test value like
-this `bar_value = 80 -- tonumber (conky_parse ("${cpu}"))`.
-
-I don't like to completely replace the line with our test value as it
-simply harder to reinstate the line afterwards. With the test value in
-place and the rest of the line commented out, once we are sure our
-feature is working we just delete the test value and the comments and
-everything is back to being operational.
-
-Now, we like the color change, and we want to implement another.
-We want the bar to be, say green up to 50% and yellow between 50% and
-80%. 
-
-So, back to the settings. We already have our alarm (or high cpu
-usage) value and color.
+Lets say that we put it under the main function we would have a script like so:
 
 ```lua
--- Set value for first color change, low cpu usage to mid cpu usage.
-mid_value = 50
+function conky_main ()
+	-- *Setup lines*.
+	result = multiply (16)
+	print (result)
+	-- *Close out lines.
+end-- main function
 
--- Set "low" cpu usage color and alpha, ie bar color below 50% - 0, 1, 0, 1 =.
--- 		fully opaque green.
-lr, lg, lb, la = 0, 1, 0, 1
-
--- Set "mid" cpu usage color, between 50 and 79 - 1, 1, 0, 1 = fully opaque.
--- 		yellow.
-mr, mg, mb, ma = 1, 1, 0, 1
-```
-
-While we could reuse our base bar color settings and just change the
-numbers to green or yellow, like:
-
-```lua
-bar_in_red = 1
-bar_in_green = 1
-bar_in_blue = 1
-bar_in_alpha = 1
-```
-
-But since we are making some significant changes to how our colors are
-working I would just go ahead and delete them and replace them with
-the new low mid and alarm values. I tend to like to stick to a single
-naming convention because it helps me to remember what I have named
-strings (and maybe also because of some mild OCD), but again, that's just
-me, you can call your string whatever you want to!
-
-So now we need to think about how to set up our if statement. When CPU
-is between 0 and 49 we want green; when CPU is between 50 and 79 we
-want yellow; when CPU is 80 or above we want red.
-
-So lets put them into a statement
-
-```lua
-if bar_value >= mid_value then -- ie if value is greater or equal to 50
-    cairo_set_source_rgba (cr, mr, mg, mb, ma) -- Yellow (mid color).
-elseif bar_value>=alarm_value then -- ie if bar_value is greater or equal to 80
-    cairo_set_source_rgba (cr, ar, ag, ab, aa) -- Red (alarm color).
-else
-    cairo_set_source_rgba (cr, lr, lg, lb, la) -- Green (low color).
+function multiply (number)
+	return number * 2
 end
 ```
 
-We use an **elseif**, because it is no longer an either or situation
--- there are 3 possibilities we need to sort out.
+**The round brackets are very important here**. This is how we send
+information to our other functions.
 
-Test the setup by setting `bar_value` to some test value. We set:
+I am using the function inside main like this: `result =
+multiply (16)`. So I am sending the multiply function the number 16
+inside the curved brackets.
 
-**bar_value = 49** and we get a green bar, and it is green for any
-number below 50 we set. **bar_value = 50** and we get a yellow bar.
-Then try. **bar_value = 80** and the bar is still yellow! and it is
-yellow all the way up to 100.
+The multiply function takes the number 16 and sets a string called
+"number" to that value. So hopefully you can see the relationship
+between what is written between curved brackets when sending
+information to functions.
 
-Our statement seems entirely logical, but this is one of the pitfalls
-you can get stuck in to understand it we need to think about how our
-if statement works and we can see that the problem is in the order of
-our comparisons.
+This string could be called anything I wanted (as long as it didn't
+start with a number or have spaces). There is nothing special about
+calling it "number" -- it could just as easily be "baboons" but as ive
+said elsewhere I think its a good idea for the string name to reflect
+the contents of that string :).
 
-```lua
-if bar_value >= mid_value then -- ie if value is greater or equal to 50.
-    cairo_set_source_rgba (cr, mr, mg, mb, ma)-- yellow (mid color)
-```
+The function takes the value held in "number", multiplies it by 2 and
+returns the result. In this case the result returned by the multiply
+function is assigned to a string called "result". `print (result) -->
+32`.
 
-This first line does indeed match any number from 50 to 100 and so any
-cpu value from 50 to 100 will result in a yellow bar.
+A function doesn't have to return a value. They can be used for as
+many different purposes as you can think of.
 
-The script comes to the line, takes the value of `bar_value`
-calculates if it is greater or equal to the value of `mid_value` if it
-passes the comparison, the script runs the corresponding code and then
-its done with the if statement.
+### SO lets work on getting our bar drawing code into its own function
 
-Only if **bar_value** is less than 50 then the first comparison will
-fail and the script will move on to the next comparison. But of course
-this comparison will fail also as if a value is not greater or equal
-to 50 then it wont be greater or equal to 80.
+Think of what we are going to call the function. Lets call it `indicator_bar`.
 
-Once past the **if** and the following **elseif** the script
-automatically runs the code following **else** which doesn't require a
-comparison. Again there are plenty of ways we can fix this we can try
-and reorder our comparisons like so:
+So we can start our new function, and we will go and start the
+function below our main function we might as well put our "end" in
+there too, and comment it so we dont forget what its for :).
 
 ```lua
-if bar_value>=alarm_value then -- ie if value is greater or equal to 80
-    cairo_set_source_rgba (cr, ar, ag, ab, aa)-- Red (alarm color).
-elseif bar_value >= mid_value then -- ie if bar_value is greater or equal to 50
-    cairo_set_source_rgba (cr, mr, mg, mb, ma)-- Yellow (mid color).
-else
-    cairo_set_source_rgba (cr, lr, lg, lb, la)-- Green (low color).
+function indicator_bar ()
+  -- Insert function code.
 end
 ```
 
-Take a value of say 90. Check 1: is 90 greater or equal to 80?
-Yes? Pass the first comparison and run the code to set color to red.
-Done!
+Now we need to think about what code are going to put into our
+function?
 
-Set a value of 60. Check 1: is 60 greater or equal to 80? No? fail the
-first comparison, move onto the next. Check 2: is 60 greater or equal
-to 50? Yes? Pass the second comparison and run the code to set color
-to yellow. Done!
+This is one reason why I wrote my initial code so that there was a
+separate _settings_ part where we assigned all the input values to
+strings and a separate _drawing_ part where we manipulated our strings
+and plugged them into the commands that are responsible for getting
+the actual bar graphics onto the screen.
 
-Set a value of 48. Check 1: is 48 greater or equal to 80? No? Fail the
-first comparison, move onto the next. Check 2: is 48 greater or equal
-to 50? No? Fail the second comparison, move onto the next. No more
-checks, run code following else and set color to green. Done!
+The point of making the function is that we want to be able to send
+our function different sets of settings and have the function output
+the graphics for each set.
+
+**SO** we will retain the setup portion for each bar within the main
+Conky function and put the bar drawing code into the `indicator_bar`.
+
+We can just go ahead and cut the code out of the main Conky function
+and paste it into the `indicator_bar` function.
+
+Once separated, the code would look something like this:
+
+```lua
+function conky_main ()
+	-- *Setup lines*
+
+	-- SETTINGS FOR INDICATOR BAR
+	bar_bottom_left_x= 100
+	bar_bottom_left_y= 100
+	bar_width= 30
+	bar_height= 100
+	bar_value = tonumber (conky_parse ("${cpu}"))
+	bar_max_value = 100
+
+	-- Set bar background colors, 0.5, 0.5, 0.5, 1 = fully opaque grey.
+	bar_bg_red = 0.5
+	bar_bg_green = 0.5
+	bar_bg_blue = 0.5
+	bar_bg_alpha = 1
+
+	-- Bar border settings.
+	bar_border = 1 -- Set 1 for border or 0 for no border.
+
+	-- Set border color rgba.
+	border_red = 0
+	border_green = 1
+	border_blue = 1
+	border_alpha = 1
+
+	-- Set border thickness.
+	border_width = 10
+
+	-- Color change.
+	-- Set value for first color change, low cpu usage to mid cpu usage.
+	mid_value = 50
+
+	-- Set "low" cpu usage color and alpha, ie bar color below 50% - 0,
+	-- 		1, 0, 1 = fully opaque green.
+
+	lr, lg, lb, la = 0, 1, 0, 1
+
+	-- Set "mid" cpu usage color, between 50 and 79 - 1, 1, 0, 1 = fully
+	-- 		opaque yellow. 
+	mr, mg, mb, ma = 1, 1, 0, 1
+
+	-- Set alarm value, this is the value at which bar color will change.
+	alarm_value = 80
+
+	-- Set alarm bar color, 1, 0, 0, 1 = red fully opaque.
+	ar, ag, ab, aa = 1, 0, 0, 1
+
+	-- End of settings.
+end
+
+
+function indicator_bar ()
+
+	-- Draw bar.
+	-- Draw background.
+	cairo_set_source_rgba (cr, bar_bg_red, bar_bg_green, bar_bg_blue,
+			bar_bg_alpha)
+	cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y, bar_width,
+			-bar_height)
+	cairo_fill (cr)
+
+	-- Draw indicator.
+	if bar_value >= alarm_value then -- ie if value is greater or equal to 50.
+		cairo_set_source_rgba (cr, ar, ag, ab, aa)-- Yellow.
+	elseif bar_value >= mid_value then 	-- ie if bar_value is greater or equal
+										-- 		to 80.
+		cairo_set_source_rgba (cr, mr, mg, mb, ma) -- Red.
+	else
+		cairo_set_source_rgba (cr, lr, lg, lb, la) -- Green.
+	end
+
+	scale = bar_height / bar_max_value
+	indicator_height = scale * bar_value
+
+	cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y,
+			bar_width, -indicator_height)
+
+	cairo_fill (cr)
+
+	-- Draw border.
+
+	cairo_set_source_rgba (cr, border_red, border_green, border_blue,
+			border_alpha)
+
+	cairo_set_line_width (cr, border_width)
+	border_bottom_left_x = bar_bottom_left_x - (border_width / 2)
+	border_bottom_left_y = bar_bottom_left_y + (border_width / 2)
+	brec_width = bar_width + border_width
+
+	-- Remember that we need to make this value negative at some point because
+	-- we are drawing up.
+	brec_height = bar_height + border_width
+	cairo_rectangle (cr, border_bottom_left_x, border_bottom_left_y,
+			brec_width,-brec_height)
+	cairo_stroke (cr)
+end 
+```
+
+The next thing is to think about how we get the settings information
+inside the `conky_main` function to the bar drawing code inside the
+`indicator_bar` function. We do this using curly brackets:
+
+```
+indicator_bar (information to send to the function)
+```
+
+And we need to set up the function to accept the information.
+
+```
+function indicator_bar (information that was sent to the function)
+```
+
+There are a couple of ways to ago about this (as always), but for this
+example we will be sending and receiving strings.
+
+So what strings does the drawing code in indicator_bar need? The same
+strings that we set in the settings part,
+
+We can write them in one line between our curved brackets, separating
+each string from the next by a comma. These are the strings that
+`indicator_bar` needs to receive to work properly so we can write the
+following:
+
+```lua
+function indicator_bar (bar_bottom_left_x, bar_bottom_left_y, bar_width,
+		bar_height, bar_value, bar_max_value, bar_bg_red, bar_bg_green,
+		bar_bg_blue, bar_bg_alpha, bar_border, border_red, border_green,
+		border_blue, border_alpha, border_width, mid_value, lr, lg, lb,
+		la, mr, mg, mb, ma, alarm_value, ar, ag, ab, aa)
+```
+
+That is our indicator_bar function finished.
+
+**NOTE**: the first code line in this function is a color setup line
+(`cairo_set_source_rgba (cr, bar_bg_red, bar_bg_green, bar_bg_blue,
+bar_bg_alpha)`) and the first string this line needs is `bar_bg_red`. In
+our function the code takes the value for `bar_bg_red` directly from
+the string of the same name found in the curved brackets following the
+function name.
+
+The same goes for all the other string values that the code needs.
+
+So when we call the function inside `conky_main`, these are the things
+that we need to send:
+
+```lua
+indicator_bar (bar_bottom_left_x, bar_bottom_left_y, bar_width, bar_height,
+		bar_value, bar_max_value, bar_bg_red, bar_bg_green, bar_bg_blue,
+		bar_bg_alpha, bar_border, border_red, border_green, border_blue,
+		border_alpha, border_width, mid_value, lr, lg, lb, la, mr, mg, mb,
+		ma, alarm_value, ar, ag, ab, aa)
+```
+
+**NOTE**: when sending the information in the function call above
+there are several ways we can go about it:
+
+*  We can input our values directly into the function call like so:
+   `indicator_bar (100, 100, 30, 100, tonumber (conky_parse
+   ("${cpu}")), 100, 0.5, 0.5, 0.5, 1, 1, 0, 1, 1, 1, 10, 50, 0, 1, 0,
+   1, 1, 1, 0, 1, 80, 1, 0, 0, 1)`.
+
+It takes the first string in its "string list" (the list inside the
+curly brackets following the function's name) and sets that string to
+the value of the first thing in the "received list", which is the list
+of values received from the function call: `bar_bottom_left_x = 100 `.
+
+Then it sets each subsequent string in its "string list" to each
+subsequent value the "received list" next, 2nd entry in "string list"
+= 2nd entry in "received list" (`bar_bottom_left_y = 100`); next, 3rd
+entry in "string list" = 3rd entry in "received list" (`bar_width = 30`) ...
+
+**SO** every string in the functions "string list" requires a matching
+value in the list of things the function received from the function
+call.
+
+If we miss out a value (or put in an extra value) between () in the
+function call, the function just keeps on assigning vales in the order
+they are received leading to strings being assigned the wrong values.
+
+If we send 9 values in the function call but there are 10 strings to
+be set in the functions "string list" then the 10th string will have
+no value and be set to nil.
+
+_Trying to perform operations on strings that have a value of nil is a
+sure way to an error_.
+
+I'll continue with function in a next part, I think I have already
+over-explained everything :D.
