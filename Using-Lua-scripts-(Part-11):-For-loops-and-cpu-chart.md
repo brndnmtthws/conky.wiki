@@ -1,4 +1,4 @@
-## xii: For loops and CPU history chart
+## xi: For loops and CPU history chart
 
 ## Part 1
 
