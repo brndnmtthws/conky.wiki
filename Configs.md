@@ -81,8 +81,8 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [fontawesome-webfont.ttf](https://github.com/FortAwesome/Font-Awesome/blob/master/fonts/fontawesome-webfont.ttf?raw=true)
 
 ### Conky for laptop
-[![screenshot](https://github.com/ajitjadhav28/conky-config/blob/master/demo.gif)](https://github.com/ajitjadhav28/conky-config/blob/master/screenshot.jpg)
-* [conky.conf](https://raw.githubusercontent.com/ajitjadhav28/conky-config/master/conky.conf)
+[![screenshot](https://github.com/ajitjadhav28/conky-config/blob/master/demo.gif)](https://github.com/ajitjadhav28/conky-config/blob/master/screenshot_full.jpg)
+* [Repository](https://github.com/ajitjadhav28/conky-config)
 
 ### Advanced lightweight system monitor on the right 5000
 [![screenshot](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.png)](https://raw.githubusercontent.com/programizer/conky-config-examples/master/conky1.gif)
