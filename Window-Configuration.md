@@ -39,7 +39,7 @@ for new users or annoying when changing distos this page gives some distro
     your favourite distro (or alternative settings) to help people getting
     started with conky!
 
-## Cinnamon
+## Cinnamon, XFCE
 
 The following settings should work to enable transparency.
 
