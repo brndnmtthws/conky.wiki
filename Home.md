@@ -41,7 +41,7 @@ _Want to offer support? Add yourself above._
 the world of open source"*
 * [Article about configuring Conky on Linux.com](http://www.linux.com/archive/feature/136147)
 * [A short description about Conky on Linux.com](http://www.linux.com/archive/articles/56931)
-* [A review by someone with the nick 'mulander'](http://my.opera.com/mulander/blog/show.dml/403237)
+* [A review by someone with the nick 'mulander'](https://web.archive.org/web/20131210110238/http://my.opera.com/mulander/blog/show.dml/403237)
 * [Thread on the ubuntu forums that lists many different configurations](http://ubuntuforums.org/showthread.php?p=1645914)
 * [Thread on the polish debian forum](http://debian.linux.pl/viewtopic.php?t=913)
 * [The Dutch version of Linux Magazine](http://wiki.conky.be/LINUXMAG_0903_Workshop_Conky.pdf) has a 5-page article about Conky (in Dutch).
