@@ -97,7 +97,9 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 [![screenshot](https://github.com/rpungartnik/MyConkyConfig/blob/master/screenshot-thumb.png)](https://github.com/rpungartnik/MyConkyConfig/blob/master/screenshot.png)
 * [Configuration](https://github.com/rpungartnik/MyConkyConfig)
 
-### Modified MX-Elementary (MX Linux Conky Widget) to fit over desktop backgrounds
+### Modified MX-Elementary to fit over desktop backgrounds
+(MX-Elementary is a MX Linux Conky Widget)
+
 ![screenshot](https://i.imgur.com/KYlmxKz.png)
 * [MX-Elementary_sys2](https://gist.github.com/norfindel/097fbd50fda3204c4193cfc8895c9954)
 * [conky_lua_scripts.lua](https://gist.github.com/norfindel/584d120877e2b8c71176b0cd2f90e45f)
