@@ -5,6 +5,7 @@
 - [Configs](./Configs)
 - [FAQ](./FAQ)
 - [Lua](./Lua)
+- [Variables](https://conky.sourceforge.net/variables.html)
 - Using Lua scripts
     1) [How does a Lua script work](./Using-Lua-scripts-(Part-01)%3A-How-does-a-lua-script-work)
     2) [Displaying stuff in conky](./Using-Lua-scripts-(Part-02)%3A-Displaying-stuff-in-conky)
