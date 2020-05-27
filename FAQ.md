@@ -33,7 +33,7 @@ are several other applications that like drawing to the root desktop
 window. Because of this, Conky has two options available to get around
 this problem:
 
-* You can try [enabling double-buffer](#Double buffer isn't working!)
+* You can try [enabling double-buffer](#Double-buffer-isnt-working)
   by adding `double_buffer = true` to your `conky.conf` file. Conky's
   double-buffer option uses the X double-buffer extension to provide a
   flicker-free Conky.
