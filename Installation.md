@@ -108,7 +108,7 @@ $ yay -Ss conky
 ### Fedora
 
 ```bash
-$ sudo yum install conky
+$ sudo dnf install conky
 ```
 
 ### FreeBSD
