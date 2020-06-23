@@ -21,7 +21,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ## Contributed configs
 
 ### Conky Green Linux Mint 19.3
-![screenshot](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)
+[![screenshot](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)
 * [conky.conf](https://gist.github.com/jdromero88/0ff146c55061d42cc59d4d7e4636fb60)
 
 ### Custom Conky
