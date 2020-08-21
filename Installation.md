@@ -33,7 +33,7 @@ Then, building Conky will work like this:
 ```bash
 $ mkdir build
 $ cd build
-$ ccmake ..
+$ cmake ..
 # this will launch a curses-based UI where you can configure
 # everything, when you are ready you can build as usual:
 $ make  # This will compile Conky in the `src` subdirectory
