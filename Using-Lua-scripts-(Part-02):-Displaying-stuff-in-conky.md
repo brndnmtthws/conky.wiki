@@ -1,6 +1,21 @@
 # ii. Displaying stuff in Conky
 
-So we have a blank main function.
+**NOTE:** The following examples require your conky.cfg file to have the following settings at a minimum:
+```
+conky.config =
+{
+  minimum_height = 200,
+  minimum_width = 200,
+  own_window = true,
+  own_window_class = 'Conky',
+  own_window_type = 'normal',
+  own_window_transparent = false,
+}
+conky.text = [[
+]]
+```
+
+So now we have a blank conky window and a blank main function.
 We can set up our conky.conf to point to the script location with `lua_load`,
 and we can activate the main function through `lua_draw_hook`.
 
@@ -132,7 +147,7 @@ So `x, y = 100, 100` will move 100 pixels down from the top of the
 window, 100 pixels across from the left then it will display the text
 above and to the right of that point.
 
-**Color**. Lua requires values for red green blue and alpha that in
+**Color**. Lua requires values for red, green, blue and alpha that are in
 the range of 0 and 1.
 
 So how do you get your values?
