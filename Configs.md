@@ -108,6 +108,11 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [MX-Elementary_sys2](https://gist.github.com/norfindel/097fbd50fda3204c4193cfc8895c9954)
 * [conky_lua_scripts.lua](https://gist.github.com/norfindel/584d120877e2b8c71176b0cd2f90e45f)
 
+### Klaatu's Conky config
+Kind of based on [severindupouy's config](https://github.com/severindupouy/conky.conf) above.
+
+![screenshot](https://raw.githubusercontent.com/Eboreg/klaatu-conky-conf/main/screenshot.png)
+* [Github repo](https://github.com/Eboreg/klaatu-conky-conf)
 
 ## Contributed configs (old conkyrc format)
 
