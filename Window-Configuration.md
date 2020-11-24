@@ -31,7 +31,7 @@ right term) are very picky on what window settings (`own_window_[foo]`, see
 [Configurations](https://github.com/brndnmtthws/conky/wiki/Configurations))
 Conky uses. Using the wrong settings may cause issues like: wrong window
 alignment, disappearing conky windows, flickering windows, bugged transparency,
-no click-through, hidden desktop short-cuts, ect... since this may be confusing
+no click-through, hidden desktop short-cuts, etc... since this may be confusing
 for new users or annoying when changing distos this page gives some distro
     specific tips and default window settings which should work. Keep in mind
     the given settings may be altered by your preference (eg. transparency
