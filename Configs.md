@@ -185,5 +185,5 @@ You will have to [convert](Convert to new 1.10 syntax) these files to the new `c
 * [repo](https://github.com/aekiratli/conky_desktop)
 
 ### lambo
-[![screenshot](https://github.com/ahamshubham/conkyfiles/blob/main/ezgif-3-6b5430487349.gif)](https://github.com/ahamshubham/conkyfiles/blob/main/Screenshot%20from%202020-11-29%2007-13-24.png)
-* [.conkyrc](https://gist.github.com/ahamshubham/e402f5ca2685c38ce430e98810ce529d)
+[![screenshot](https://github.com/ahamshubham/conkyfiles/blob/main/Screenshot%20from%202020-11-29%2007-13-24.png)](https://github.com/ahamshubham/conkyfiles/wiki/Lambo-Conky)
+* [.conkyrc](https://github.com/ahamshubham/conkyfiles/blob/main/.conkyrc)
