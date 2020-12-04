@@ -139,8 +139,8 @@ cpu_perc`. The horizontal end point of my line will change in relation
 to the value of `cpu_perc` as measured through the Conky variable
 `${cpu}`.
 
-I have made a couple of other changes ... instead of saying `endx = 100
-+ cpu_perc` I have put `endx = startx + cpu_perc` and instead of
+I have made a couple of other changes ... instead of saying `endx = 100 + cpu_perc`
+I have put `endx = startx + cpu_perc` and instead of
 `endy = 100` I have `endy = starty`.
 
 Using this method, all I have to do is edit startx and starty and
