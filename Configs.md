@@ -20,6 +20,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs
 
+### Conky Desktop Guru
+[![screenshot](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)
+* [conky.conf](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/conky.config)
+
 ### Conky Green Linux Mint 19.3
 [![screenshot](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)
 * [conky.conf](https://gist.github.com/jdromero88/0ff146c55061d42cc59d4d7e4636fb60)
