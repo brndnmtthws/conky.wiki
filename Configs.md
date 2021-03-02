@@ -118,6 +118,12 @@ Kind of based on [severindupouy's config](https://github.com/severindupouy/conky
 ![screenshot](https://raw.githubusercontent.com/Eboreg/klaatu-conky-conf/main/screenshot.png)
 * [Github repo](https://github.com/Eboreg/klaatu-conky-conf)
 
+### wide-display config
+4 configs to run multiple instances of Conky in column format for a wide auxiliary display 
+
+![screenshot](https://github.com/ChrisPVille/aux-display/raw/main/example.png)
+* [Github repo](https://github.com/ChrisPVille/aux-display)
+
 ## Contributed configs (old conkyrc format)
 
 You will have to [convert](Convert to new 1.10 syntax) these files to the new `conky.conf` format.
