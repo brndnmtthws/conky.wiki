@@ -33,6 +33,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc)
 * [conky2.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc1)
 
+### Lean Conky Config
+![Lean Conky Config](https://raw.githubusercontent.com/jxai/lean-conky-config/master/screenshot.jpg "Lean Conky Config")
+* [GitHub repo](https://github.com/jxai/lean-conky-config)
+
 ### Conky with Font Awesome
 [![screenshot](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)
 * [conky.conf](https://github.com/severindupouy/conky.conf/blob/master/conky.conf)
