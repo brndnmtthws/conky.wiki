@@ -22,7 +22,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Conky Desktop Guru
 [![screenshot](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)
-* [conky.conf](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/conky.config)
+* [conky.conf](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/conky.conf)
 
 ### Conky Green Linux Mint 19.3
 [![screenshot](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)
