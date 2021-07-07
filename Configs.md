@@ -196,4 +196,4 @@ You will have to [convert](Convert to new 1.10 syntax) these files to the new `c
 
 ### lambo
 [![screenshot](https://github.com/ahamshubham/conkyfiles/blob/main/14-12-2020/Screenshot%20from%202020-12-14%2002-35-54.png)](https://raw.githubusercontent.com/ahamshubham/conkyfiles/main/14-12-2020/Screenshot%20from%202020-12-14%2002-35-54.png)
-* [.conkyrc](https://github.com/ahamshubham/conkyfiles/blob/main/14-12-2020/.conkyrc)
+* [.conkyrc](https://gist.github.com/avgprog/e402f5ca2685c38ce430e98810ce529d)
