@@ -28,6 +28,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 [![screenshot](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)](https://josedromero.com/images/desktop-conky-by-jdromero88.jpg)
 * [conky.conf](https://gist.github.com/jdromero88/0ff146c55061d42cc59d4d7e4636fb60)
 
+### Conky Simple Clock
+![screenshot](https://user-images.githubusercontent.com/67067737/135631645-85322557-e248-4d97-8371-910aae7ccf00.png)
+* [GitHub repo](https://github.com/DawidWK/conky-simple-clock)
+
 ### Custom Conky
 ![screenshot](https://github.com/xyphanajay/conky/blob/master/Screenshot4.png)
 * [conky.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc)
