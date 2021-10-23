@@ -20,6 +20,14 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs
 
+### Glass conky
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.jpg)
+* [github repository](https://github.com/ernesto1/monochrome)
+
+### Widgets conky
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/2560x1600.jpg)
+* [github repository](https://github.com/ernesto1/monochrome)
+
 ### Conky Desktop Guru
 [![screenshot](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)
 * [conky.conf](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/conky.conf)
