@@ -23,14 +23,17 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Glass conky
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/glass)
 
 ### Widgets conky for desktop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/2560x1600.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/large)
 
 ### Widgets conky for laptop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/1366x768.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/small)
 
 ### Conky Desktop Guru
 [![screenshot](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)
