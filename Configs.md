@@ -20,6 +20,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ## Contributed configs
 
+### Zorin 16 Conky
+[![screenshot](https://raw.githubusercontent.com/MarkMcCoskey/ZorinConky/main/Zorin.Conkyrc.jpg)
+* [conky.conf](https://github.com/MarkMcCoskey/ZorinConky/blob/main/conky.config)
+
 ### Glass conky
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
