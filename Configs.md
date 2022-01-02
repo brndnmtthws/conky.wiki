@@ -19,6 +19,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ```
 
 ## Contributed configs
+### compact conky
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.jpg)
+* [github repository](https://github.com/ernesto1/monochrome)
+* [conky configuration](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar-laptop)
 
 ### Zorin 16 Conky
 [![screenshot](https://raw.githubusercontent.com/MarkMcCoskey/ZorinConky/main/Zorin.Conkyrc.jpg)
@@ -35,7 +39,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky configurations](https://github.com/ernesto1/monochrome/tree/master/large)
 
 ### Widgets conky for laptop
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/1366x768.jpg)
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-small.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
 * [conky configurations](https://github.com/ernesto1/monochrome/tree/master/small)
 
