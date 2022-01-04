@@ -105,7 +105,7 @@ center_x = 100
 center_y = 100
 radius = 50
 start_angle = 0
-end_angle = 2 / math.pi -- Same thing as 360 degrees.
+end_angle = 2 * math.pi -- Same thing as 360 degrees.
 cairo_arc (cr, center_x, center_y, radius, start_angle, end_angle)
 cairo_stroke (cr)
 ```
