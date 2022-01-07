@@ -34,7 +34,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky configurations](https://github.com/ernesto1/monochrome/tree/master/glass)
 
 ### Widgets conky for desktop
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/2560x1600.jpg)
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-large.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
 * [conky configurations](https://github.com/ernesto1/monochrome/tree/master/large)
 
