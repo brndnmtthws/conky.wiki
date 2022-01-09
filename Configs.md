@@ -36,12 +36,12 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Widgets conky for desktop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-large.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
-* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/large)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets-large)
 
 ### Widgets conky for laptop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-small.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
-* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/small)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets-small)
 
 ### Conky Desktop Guru
 [![screenshot](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)
