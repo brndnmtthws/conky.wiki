@@ -21,11 +21,11 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ## Contributed configs
 
 ## Conky Mundi
-[![screenshot](https://raw.githubusercontent.com/lipebol/config_Conky/master/Conky_Mundi/screenshot_Mundi.png)
+![screenshot](https://raw.githubusercontent.com/lipebol/config_Conky/master/Conky_Mundi/screenshot_Mundi.png)
 * [conky.conf](https://github.com/lipebol/config_Conky/blob/master/Conky_Mundi/conky.conf)
 
 ## Conky Gorilla
-[![screenshot](https://raw.githubusercontent.com/lipebol/config_Conky/master/Conky_Gorilla/screenshot_Gorilla.png)
+![screenshot](https://raw.githubusercontent.com/lipebol/config_Conky/master/Conky_Gorilla/screenshot_Gorilla.png)
 * [conky.conf](https://github.com/lipebol/config_Conky/blob/master/Conky_Gorilla/conky.conf)
 
 ### compact conky
