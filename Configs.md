@@ -50,7 +50,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Widgets conky for laptop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-small.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
-* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets-small)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets-small): [sidebar-laptop](https://github.com/ernesto1/monochrome/blob/master/widgets-small/sidebar-laptop), [processes](https://github.com/ernesto1/monochrome/blob/master/widgets-small/processes), [enableSidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-small/enableSidebar)
 
 ### Conky Desktop Guru
 [![screenshot](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)
