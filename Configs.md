@@ -71,7 +71,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky2.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc1)
 
 ### Lean Conky Config
-![Lean Conky Config](https://raw.githubusercontent.com/jxai/lean-conky-config/master/screenshot.jpg "Lean Conky Config")
+[![Lean Conky Config](https://raw.githubusercontent.com/jxai/lean-conky-config/master/screenshot.jpg "Lean Conky Config")](https://github.com/jxai/lean-conky-config)
 * [GitHub repo](https://github.com/jxai/lean-conky-config)
 
 ### Conky with Font Awesome
