@@ -46,6 +46,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-large.jpg)
 * [github repository](https://github.com/ernesto1/monochrome)
 * [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets-large)
+* fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), URW Gothic
 
 ### Widgets conky for laptop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-small.jpg)
