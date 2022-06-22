@@ -30,7 +30,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### compact conky
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.jpg)
-* [github repository](https://github.com/ernesto1/monochrome)
+* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * [conky configuration](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar-laptop)
 
 ### Zorin 16 Conky
@@ -39,18 +39,18 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Glass conky
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.jpg)
-* [github repository](https://github.com/ernesto1/monochrome)
-* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/glass)
+* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [processes](https://github.com/ernesto1/monochrome/blob/master/glass/processes), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system)
 
 ### Widgets conky for desktop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-large.jpg)
-* [github repository](https://github.com/ernesto1/monochrome)
+* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets-large)
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), URW Gothic
 
 ### Widgets conky for laptop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-small.jpg)
-* [github repository](https://github.com/ernesto1/monochrome)
+* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * conky configurations: [sidebar-laptop](https://github.com/ernesto1/monochrome/blob/master/widgets-small/sidebar-laptop), [processes](https://github.com/ernesto1/monochrome/blob/master/widgets-small/processes), [time](https://github.com/ernesto1/monochrome/blob/master/widgets-small/sidebar-time), [usb devices](https://github.com/ernesto1/monochrome/blob/master/widgets-small/usbDevices), [dnf packages](https://github.com/ernesto1/monochrome/blob/master/widgets-small/packages)
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
 
