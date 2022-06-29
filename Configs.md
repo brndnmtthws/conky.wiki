@@ -31,7 +31,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### compact conky
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.jpg)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* [conky configuration](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar-laptop)
+* [conky configuration](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar)
 
 ### Zorin 16 Conky
 [![screenshot](https://raw.githubusercontent.com/MarkMcCoskey/ZorinConky/main/Zorin.Conkyrc.jpg)
