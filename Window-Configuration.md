@@ -47,7 +47,7 @@ The following settings should work to enable transparency.
 conky.config = {
     own_window = true,
     own_window_type = 'normal',
-    own_window_transparent = false,
+    own_window_transparent = true,
     own_window_hints = 'undecorated,sticky,below,skip_taskbar,skip_pager',
     own_window_argb_visual = true, own_window_argb_value = 192,
 
