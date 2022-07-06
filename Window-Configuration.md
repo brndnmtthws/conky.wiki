@@ -47,7 +47,7 @@ The following settings should work to enable transparency.
 conky.config = {
     own_window = true,
     own_window_type = 'normal',
-    own_window_transparent = true,
+    own_window_transparent = false,
     own_window_hints = 'undecorated,sticky,below,skip_taskbar,skip_pager',
     own_window_argb_visual = true, own_window_argb_value = 192,
 
@@ -61,6 +61,8 @@ selected/opened). To enable this feature your have to build conky with build
 flag `BUILD_XSHAPE=ON`, to see if your conky installation is build with this
 option check your `conky -v` output and search for `XSHAPE` under X11. If
 unavailable you have to recompile conky with said build flag enabled.
+
+Alternatively, you can specify `own_window_transparent` to `true` to make the window entirely transparent instead.
 
 Possible issues:
 
