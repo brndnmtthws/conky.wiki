@@ -237,6 +237,7 @@ You will have to [convert](Convert to new 1.10 syntax) these files to the new `c
 * [.conkyrc](https://gist.github.com/avgprog/e402f5ca2685c38ce430e98810ce529d)
 
 ### Lean Conky Config 2
-![image](https://user-images.githubusercontent.com/62522733/178377834-3a4ff8d0-b234-4fae-ae20-eb0125165fb5.png)
+![image](https://user-images.githubusercontent.com/62522733/178378756-cd368a4b-a4e0-4037-9051-bf5336f22189.png)
 * [Gist](https://gist.github.com/Xnuvers007/a05f92c8aa2f67192acbc1b1e9840e93)
+
 usage : nano /etc/conky/conky.conf  ,   overwrite conky.conf
