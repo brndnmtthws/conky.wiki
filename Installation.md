@@ -140,3 +140,14 @@ $ sudo apt-get install conky
 ```bash
 $ nix-env -i conky
 ```
+
+### macOS
+You need to Install Xcode & Xcode command-line tools
+
+```bash
+$ mkdir build
+$ cd build
+$ cmake ..
+$ make install
+```
+
