@@ -28,10 +28,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ![screenshot](https://raw.githubusercontent.com/lipebol/config_Conky/master/Conky_Gorilla/screenshot_Gorilla.png)
 * [conky.conf](https://github.com/lipebol/config_Conky/blob/master/Conky_Gorilla/conky.conf)
 
-### compact conky
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.jpg)
+### compact dock
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* [conky configuration](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memory](https://github.com/ernesto1/monochrome/blob/master/compact/memory)
 
 ### Zorin 16 Conky
 [![screenshot](https://raw.githubusercontent.com/MarkMcCoskey/ZorinConky/main/Zorin.Conkyrc.jpg)
