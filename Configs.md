@@ -28,7 +28,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ![screenshot](https://raw.githubusercontent.com/lipebol/config_Conky/master/Conky_Gorilla/screenshot_Gorilla.png)
 * [conky.conf](https://github.com/lipebol/config_Conky/blob/master/Conky_Gorilla/conky.conf)
 
-### compact dock
+### Compact dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memory](https://github.com/ernesto1/monochrome/blob/master/compact/memory)
@@ -37,8 +37,8 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 [![screenshot](https://raw.githubusercontent.com/MarkMcCoskey/ZorinConky/main/Zorin.Conkyrc.jpg)
 * [conky.conf](https://github.com/MarkMcCoskey/ZorinConky/blob/main/conky.config)
 
-### Glass conky
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.jpg)
+### Glass dock
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [processes](https://github.com/ernesto1/monochrome/blob/master/glass/processes), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system)
 
