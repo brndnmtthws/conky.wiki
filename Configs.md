@@ -51,7 +51,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Widgets dock for laptop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-small/sidebar), [time](https://github.com/ernesto1/monochrome/blob/master/widgets-small/sidebar-time)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [time](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-time)
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
 
 ### Conky Desktop Guru
