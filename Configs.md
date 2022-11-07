@@ -45,7 +45,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Widgets conky for desktop
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets.jpg)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets-large)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets)
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), URW Gothic
 
 ### Widgets dock for laptop
