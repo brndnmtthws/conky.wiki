@@ -42,13 +42,13 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [processes](https://github.com/ernesto1/monochrome/blob/master/glass/processes), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system)
 
-### Widgets conky for desktop
+### Widgets
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets.jpg)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets)
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), URW Gothic
 
-### Widgets dock for laptop
+### Widgets dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [time](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-time)
