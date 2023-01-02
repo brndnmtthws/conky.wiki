@@ -37,7 +37,7 @@ $ ccmake ..
 # this will launch a curses-based UI where you can configure
 # everything, when you are ready you can build as usual:
 $ make  # This will compile Conky in the `src` subdirectory
-$ make install
+# make install
 ```
 
 Instead of running `ccmake ..` (exactly like that, i.e. with two 'c's and two dots) you can also run `cmake ..` (with a single 'c') which will
