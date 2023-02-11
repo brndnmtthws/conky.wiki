@@ -40,7 +40,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Glass dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [processes](https://github.com/ernesto1/monochrome/blob/master/glass/processes), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system)
 
 ### Widgets
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets.jpg)
@@ -51,7 +51,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Widgets dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [time](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-time)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-panel), [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system)
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
 
 ### Conky Desktop Guru
