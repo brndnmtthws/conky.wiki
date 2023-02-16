@@ -31,7 +31,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Compact dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.gif)
 * [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memory](https://github.com/ernesto1/monochrome/blob/master/compact/memory)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph)
 
 ### Zorin 16 Conky
 [![screenshot](https://raw.githubusercontent.com/MarkMcCoskey/ZorinConky/main/Zorin.Conkyrc.jpg)
