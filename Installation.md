@@ -143,6 +143,7 @@ $ nix-env -i conky
 
 ### macOS
 You need to Install Xcode & Xcode command-line tools
+
 To install Xcode command-line tools run `xcode-select --install`
 
 ```bash
