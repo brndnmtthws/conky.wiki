@@ -34,14 +34,14 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph)
 
 ### Lean Conky Config
+[GitHub repo](https://github.com/jxai/lean-conky-config)
+
 - **Simple**: works out of the box, automatically discovers devices (storage, network etc.), resizable to fit any screen resolution with a single config
 - **Elegant**: clean, sleek and functional layout
 - **Customizable**: pick the components you need to build the panel, change colors and fonts the way you like
 - **Extensible**: modular component system, template-based, easy to extend
 
 [![Lean Conky Config](https://raw.githubusercontent.com/jxai/lean-conky-config/master/screenshot.jpg "Lean Conky Config")](https://github.com/jxai/lean-conky-config)
-
-* [GitHub repo](https://github.com/jxai/lean-conky-config)
 
 ### Zorin 16 Conky
 [![screenshot](https://raw.githubusercontent.com/MarkMcCoskey/ZorinConky/main/Zorin.Conkyrc.jpg)
