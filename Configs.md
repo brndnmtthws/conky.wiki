@@ -38,7 +38,9 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 - **Elegant**: clean, sleek and functional layout
 - **Customizable**: pick the components you need to build the panel, change colors and fonts the way you like
 - **Extensible**: modular component system, template-based, easy to extend
+
 [![Lean Conky Config](https://raw.githubusercontent.com/jxai/lean-conky-config/master/screenshot.jpg "Lean Conky Config")](https://github.com/jxai/lean-conky-config)
+
 * [GitHub repo](https://github.com/jxai/lean-conky-config)
 
 ### Zorin 16 Conky
