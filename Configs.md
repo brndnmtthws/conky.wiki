@@ -30,8 +30,8 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Compact dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.gif)
-* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph), [temperature](https://github.com/ernesto1/monochrome/blob/master/compact/temperature)
+* [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Lean Conky Config
 [GitHub repo](https://github.com/jxai/lean-conky-config)
@@ -49,20 +49,20 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Glass dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.gif)
-* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
 * conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system)
-
-### Widgets
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets.jpg)
-* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets)
-* fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), URW Gothic
+* [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Widgets dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.gif)
-* [github repository](https://github.com/ernesto1/monochrome) for images and scripts
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-panel), [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-panel), [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system), [music player](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/musicPlayer)
+* [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
+
+### Widgets
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets.jpg)
+* [conky configurations](https://github.com/ernesto1/monochrome/tree/master/widgets)
+* [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
+* fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), URW Gothic
 
 ### Conky Desktop Guru
 [![screenshot](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)](https://github.com/moabdrabou/Conky_Desktop_Guru/blob/main/DesktopGuru.png)
