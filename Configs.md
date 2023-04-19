@@ -30,7 +30,8 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Compact dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.gif)
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph), [temperature](https://github.com/ernesto1/monochrome/blob/master/compact/temperature)
+* conky sidebar configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph), [temperature](https://github.com/ernesto1/monochrome/blob/master/compact/temperature)
+* other conky configurations: [music player](https://github.com/ernesto1/monochrome/blob/master/compact/musicPlayer), [package udpates](https://github.com/ernesto1/monochrome/blob/master/compact/packages)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Lean Conky Config
@@ -54,7 +55,8 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Widgets dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.gif)
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-panel), [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system), [music player](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/musicPlayer)
+* sidebar conky configuration: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-panel)
+* other conky configuration: [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system), [music player](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/musicPlayer)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
 
