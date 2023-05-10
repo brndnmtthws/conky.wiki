@@ -50,7 +50,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Glass dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.gif)
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system), [music player](https://github.com/ernesto1/monochrome/blob/master/glass/musicPlayer)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Widgets dock
