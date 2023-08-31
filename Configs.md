@@ -31,7 +31,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Compact dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.gif)
 * conky sidebar configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph), [temperature](https://github.com/ernesto1/monochrome/blob/master/compact/temperature)
-* other conky configurations: [music player](https://github.com/ernesto1/monochrome/blob/master/compact/musicPlayer), [package udpates](https://github.com/ernesto1/monochrome/blob/master/compact/packages)
+* other conky configurations: [music player](https://github.com/ernesto1/monochrome/blob/master/compact/musicPlayer), [package udpates](https://github.com/ernesto1/monochrome/blob/master/compact/packages), [transmission](https://github.com/ernesto1/monochrome/blob/master/compact/transmission)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Lean Conky Config
@@ -50,13 +50,13 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Glass dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.gif)
-* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system), [music player](https://github.com/ernesto1/monochrome/blob/master/glass/musicPlayer)
+* conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system), [music player](https://github.com/ernesto1/monochrome/blob/master/glass/musicPlayer), [torrents + package updates](https://github.com/ernesto1/monochrome/blob/master/glass/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Widgets dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.gif)
 * sidebar conky configuration: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar-panel)
-* other conky configuration: [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system), [music player](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/musicPlayer)
+* other conky configuration: [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system), [music player](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/musicPlayer), [torrents + package updates](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
 
