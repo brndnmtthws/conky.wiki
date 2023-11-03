@@ -6,7 +6,7 @@ In order to use the mouse events, add a `lua_mouse_hook` to your conky.conf file
 ```lua
 conky.config = {
   -- other options...
-  lua_mouse_hook = my_event_handler
+  lua_mouse_hook = 'my_event_handler'
 }
 ```
 
