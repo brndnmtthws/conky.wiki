@@ -65,7 +65,7 @@ When the `event.type` is `button_down`, `button_up` or `button_scroll`, the `eve
 
 The following modifiers are supported by X11:
 - `shift` - <kbd>Shift</kbd>
-- `lock` - <kbd>Shift</kbd>
+- `lock`
 - `control` - <kbd>Ctrl</kbd>
 - `mod1` - <kbd>⊞ Win</kbd> or <kbd>⌘ Cmd</kbd>
 - `num_lock` - <kbd>Num Lock</kbd>
@@ -77,6 +77,8 @@ The following modifiers are supported by X11:
 - `mouse_middle` - indicates the middle mouse button (scroll wheel) is held (as well)
 - `scroll_up` - indicates upward scroll direction
 - `scroll_down` - indicates downward scroll direction
+
+**NOTE:** Some modifier keys aren't annotated as there's no documentation specifying their meaning/purpose or how they map to the keyboard. Feel free to improve this section if you know what they are.
 
 ### Scroll direction
 
