@@ -9,8 +9,9 @@ while maintaining simplicity and configurability. Conky can display just about
     Conky have many built-in objects, it can also display just about any piece
     of information by using scripts and other external programs.
 
-Although Conky was originally designed for X, newer versions can also be used
-to write to log files, display in [GNU Screen](Window-Configuration#gnu-screen)
+Although Conky was originally designed for **X**, newer versions can also be used
+in **Wayland** window managers that support [wlr-layer-shell](https://wayland.app/protocols/wlr-layer-shell-unstable-v1) protocol,
+write to **log files**, or display in [**GNU Screen**](Window-Configuration#gnu-screen),
 ...
 
 The name Conky comes from a character in a Canadian TV show [_Trailer
