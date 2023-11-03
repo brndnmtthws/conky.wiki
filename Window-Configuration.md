@@ -24,22 +24,34 @@ available to get around this problem:
    parameter, or by adding the following to your conky config file: `own_window
    = true`
 
-# Distro specific window configuration
+# Window manager specific configuration
 
-Some distros (WE/DE but i will use disto although it is technically not the
-right term) are very picky on what window settings (`own_window_[foo]`, see
-[Configurations](https://github.com/brndnmtthws/conky/wiki/Configurations))
-Conky uses. Using the wrong settings may cause issues like: wrong window
+Some window managers (WMs) are very picky about window settings
+(e.g. `own_window_[foo]`, see [Configurations](https://github.com/brndnmtthws/conky/wiki/Configurations))
+that are required for Conky to render properly.
+
+Using the wrong settings may cause issues like: wrong window
 alignment, disappearing conky windows, flickering windows, bugged transparency,
-no click-through, hidden desktop short-cuts, etc... since this may be confusing
-for new users or annoying when changing distos this page gives some distro
-    specific tips and default window settings which should work. Keep in mind
-    the given settings may be altered by your preference (eg. transparency
-    level) and are just a starting point. Feel free to expand this page with
-    your favourite distro (or alternative settings) to help people getting
-    started with conky!
+no click-through, hidden desktop short-cuts, etc...
 
-## Cinnamon, XFCE
+Since this may be confusing for new users or annoying when changing WMs
+this page gives some WM specific tips and default window settings which
+should work. Keep in mind the given settings may be altered by your preference
+(eg. transparency level) and are just a starting point. Feel free to expand
+this page with your favorite WM (or alternative settings) to help people
+getting started with conky!
+
+## Wayland
+
+Conky works on any Wayland WMs that support [`wlr-layer-shell`](https://wayland.app/protocols/wlr-layer-shell-unstable-v1) extension. Wayland has no concept of "background" (root window), so if a WM doesn't support layers, conky can only open as a window. If a WM has a custom layering extension, support for that can be added to conky.
+
+That means that Conky can't run in the background in following window managers:
+- Mutter (Gnome) - [WON'T FIX](https://gitlab.gnome.org/GNOME/mutter/-/issues/973)
+- Weston
+
+## X11
+
+### XFCE (Cinnamon)
 
 The following settings should work to enable transparency.
 
@@ -78,7 +90,20 @@ Possible issues:
    [SethDusek](https://github.com/brndnmtthws/conky/issues/228) for solving
    this issue.
 
-## GNU screen
+### Awesome 4.0
+
+Awesome-wm doesn't draw other windows over Conky, which then takes a lot of
+screen estate. Conky simply does not appear with `own_window = false`. Try this to
+enable background.
+
+```lua
+conky.config = {
+    own_window = true,
+    own_window_type = 'override',
+}
+```
+
+# GNU screen
 
 Conky can be configured to display stats in a screen or tmux session.
 
@@ -100,17 +125,4 @@ conky.text = [[${time %H:%M}|free space:${fs_free /}|$loadavg|free mem:$memeasyf
 hardstatus on
 backtick 1 5 5 conky -c /home/user/.conkyrc
 hardstatus alwayslastline "%=%1`"
-```
-
-## Awesome 4.0
-
-Awesome-wm doesn't draw other windows over Conky, which then takes a lot of
-screen estate. Conky simply does not appear with `own_window = false`. Try this to
-enable background.
-
-```lua
-conky.config = {
-    own_window = true,
-    own_window_type = 'override',
-}
 ```
