@@ -64,25 +64,25 @@ You'll have to test out your own specific build and hardware configuration if yo
 When the `event.type` is `button_down`, `button_up` or `button_scroll`, the `event` table contains a `mods` entry which is a nested table containing information on held down modifier buttons (e.g. <kbd>Ctrl</kbd>, <kbd>Shift</kbd>).
 
 The following modifiers are supported by X11:
-- `shift`
-- `lock`
-- `control`
-- `mod1`
-- `num_lock`
+- `shift` - <kbd>Shift</kbd>
+- `lock` - <kbd>Shift</kbd>
+- `control` - <kbd>Ctrl</kbd>
+- `mod1` - <kbd>⊞ Win</kbd> or <kbd>⌘ Cmd</kbd>
+- `num_lock` - <kbd>Num Lock</kbd>
 - `mod3`
 - `mod4`
 - `mod5`
-- `mouse_left`
-- `mouse_right`
-- `mouse_middle`
-- `scroll_up`
-- `scroll_down`
+- `mouse_left` - indicates the left mouse button is held (as well)
+- `mouse_right` - indicates the right mouse button is held (as well)
+- `mouse_middle` - indicates the middle mouse button (scroll wheel) is held (as well)
+- `scroll_up` - indicates upward scroll direction
+- `scroll_down` - indicates downward scroll direction
 
 ### Scroll direction
 
 When the `event.type` is `button_scroll`, a `direction` field is provided in the `event` table. The value of the `direction` is either an `up` or `down` string indicating corresponding scroll direction.
 
-**NOTE:** There's no scroll delta as scroll distance isn't supported by libinput (see [related patch](https://gitlab.freedesktop.org/xorg/driver/xf86-input-libinput/-/merge_requests/12)). Handle scroll amount manually.
+**NOTE:** There's no scroll delta as scroll distance isn't supported by Xorg. Handle scroll amount manually.
 
 ## Computing movement delta for `mouse_move`
 
