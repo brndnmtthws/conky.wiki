@@ -49,6 +49,14 @@ That means that Conky can't run in the background in following window managers:
 - Mutter (Gnome) - [WON'T FIX](https://gitlab.gnome.org/GNOME/mutter/-/issues/973)
 - Weston
 
+To make conky create a Wayland window, set the `out_to_x` property to `false`, and `out_to_wayland` to `true`:
+```lua
+-- ~/.config/conky/conky.conf
+conky.config = {
+    out_to_x = false,
+    out_to_wayland = true,
+};
+
 ## X11
 
 ### XFCE (Cinnamon)
