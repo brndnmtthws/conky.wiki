@@ -6,6 +6,7 @@ In order to use the mouse events, add a `lua_mouse_hook` to your conky.conf file
 ```lua
 conky.config = {
   -- other options...
+  lua_load = "./conky.lua",
   lua_mouse_hook = 'my_event_handler'
 }
 ```
@@ -15,12 +16,12 @@ In the example above, `my_event_handler` is a name of a function that will recei
 A minimal example of how it should look is:
 
 ```lua
-function my_event_handler(event)
+function conky_my_event_handler(event)
   return false
 end
 ```
 
-**NOTE:** It should be defined or imported _before_ the `conky.config` that references it.
+**NOTE:** The hook should be defined in lua file specified by the `lua_load` property and prefixed with `conky_`.
 
 This hook will get called for all mouse events and the `event` table will contain all information about the event that was captured. An example of a hook that prints out all the event information can be found in the [original PR](https://github.com/brndnmtthws/conky/pull/955). The first argument doesn't have to be called `event` (only position matters) but this article will refer to it as `event` for consistency and brevity.
 
