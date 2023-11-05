@@ -18,12 +18,12 @@ A minimal example of how it should look is:
 
 ```lua
 -- ~/.config/conky/conky.lua
-function conky_my_event_handler(event)
+function my_event_handler(event)
   return false
 end
 ```
 
-**NOTE:** The hook should be defined in lua file specified by the `lua_load` property and prefixed with `conky_`.
+**NOTE:** The hook should be defined in lua file specified by the `lua_load` property.
 
 This hook will get called for all mouse events and the `event` table will contain all information about the event that was captured. An example of a hook that prints out all the event information can be found in the [original PR](https://github.com/brndnmtthws/conky/pull/955). The first argument doesn't have to be called `event` (only position matters) but this article will refer to it as `event` for consistency and brevity.
 
