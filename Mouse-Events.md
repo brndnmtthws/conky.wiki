@@ -4,6 +4,7 @@ Conky has support for handling mouse events when compiled with `MOUSE_EVENTS` op
 
 In order to use the mouse events, add a `lua_mouse_hook` to your conky.conf file:
 ```lua
+-- .config/conky/conky.conf
 conky.config = {
   -- other options...
   lua_load = "./conky.lua",
@@ -16,6 +17,7 @@ In the example above, `my_event_handler` is a name of a function that will recei
 A minimal example of how it should look is:
 
 ```lua
+-- .config/conky/conky.lua
 function conky_my_event_handler(event)
   return false
 end
