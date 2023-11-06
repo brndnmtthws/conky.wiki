@@ -56,6 +56,7 @@ conky.config = {
     out_to_x = false,
     out_to_wayland = true,
 };
+```
 
 ## X11
 
