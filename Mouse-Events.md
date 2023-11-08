@@ -1,6 +1,6 @@
 # Mouse Events
 
-Conky has support for handling mouse events when compiled with `MOUSE_EVENTS` option.
+Conky has support for handling mouse events when compiled with `MOUSE_EVENTS` option. Given the nature of the feature, support varies between X11 and Wayland implementations (see [differences](#implementation-differences)).
 
 In order to use the mouse events, add a `lua_mouse_hook` to your conky.conf file:
 ```lua
@@ -92,3 +92,16 @@ When the `event.type` is `button_scroll`, a `direction` field is provided in the
 ## Computing movement delta for `mouse_move`
 
 Movement delta computation isn't handled by conky, but it can be done by declaring a previous position variable in your configuration and then computing the distance between previous `event.x`/`event.y` and the current.
+
+## Implementation differences
+
+This section describes differences in how mouse events behave between different backends.
+
+### X11
+
+When `own_window_type` is `"desktop"`, mouse events won't be reported by conky because trying to listen for them on _desktop_ causes a crash. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
+
+### Wayland
+
+Keyboard modifiers aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully handled (including keyboard layouts). Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
+This might change in future, but support for modifiers would be guarded by an additional compiler flag (e.g. `BUILD_KEYBOARD_EVENTS`).
