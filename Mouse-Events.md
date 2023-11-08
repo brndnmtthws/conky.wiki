@@ -103,5 +103,4 @@ When `own_window_type` is `"desktop"`, mouse events won't be reported by conky a
 
 ### Wayland
 
-Keyboard modifiers aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully handled (including keyboard layouts). Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
-This might change in future, but support for modifiers would be guarded by an additional compiler flag (e.g. `BUILD_KEYBOARD_EVENTS`).
+Keyboard modifiers aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully processed (including keyboard layouts). Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
