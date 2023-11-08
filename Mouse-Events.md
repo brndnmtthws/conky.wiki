@@ -99,7 +99,7 @@ This section describes differences in how mouse events behave between different 
 
 ### X11
 
-When `own_window_type` is `"desktop"`, mouse events won't be reported by conky because trying to listen for them on _desktop_ causes a crash. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
+When `own_window_type` is `"desktop"`, mouse events won't be reported by conky as trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
 
 ### Wayland
 
