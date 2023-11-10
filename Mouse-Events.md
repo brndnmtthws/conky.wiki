@@ -1,6 +1,6 @@
 # Mouse Events
 
-Conky has support for handling mouse events when compiled with `MOUSE_EVENTS` option. Given the nature of the feature, support varies between X11 and Wayland implementations (see [differences](#implementation-differences)).
+Conky has support for handling mouse events when compiled with `BUILD_MOUSE_EVENTS` option. Given the nature of the feature, support varies between X11 and Wayland implementations (see [differences](#implementation-differences)).
 
 In order to use the mouse events, add a `lua_mouse_hook` to your conky.conf file:
 ```lua
@@ -99,7 +99,9 @@ This section describes differences in how mouse events behave between different 
 
 ### X11
 
-When `own_window_type` is `"desktop"`, mouse events won't be reported by conky as trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
+When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, mouse events won't be reported by conky as trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
+
+Enabling `BUILD_XINPUT` (which requires [`libXi`](https://gitlab.freedesktop.org/xorg/lib/libxi)) provides much better cursor tracking at the cost of additional CPU usage.
 
 ### Wayland
 
