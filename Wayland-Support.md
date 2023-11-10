@@ -1,6 +1,6 @@
 This is a tracking page for Wayland support. Initial work is done, but there's a lot left.
 
-Feel free to add to the list.
+Feel free to add to the list or update status of the features.
 
 # Features
 
