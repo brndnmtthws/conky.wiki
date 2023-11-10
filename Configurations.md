@@ -12,6 +12,8 @@ Settings are used to configure the way Conky looks and behaves.
 See `man -P "less -p 'CONFIGURATION SETTINGS'" conky` for a complete list of
 Conky settings. You can read manual in your browser too: `man -H conky`.
 
+A complete list of settings can be found [here](https://conky.cc/config_settings).
+
 ### Variables
 
 Variables are used to make Conky display information.
