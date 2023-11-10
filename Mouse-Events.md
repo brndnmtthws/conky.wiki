@@ -64,24 +64,18 @@ You'll have to test out your own specific build and hardware configuration if yo
 
 ### Modifiers
 
-When the `event.type` is `button_down`, `button_up` or `button_scroll`, the `event` table contains a `mods` entry which is a nested table containing information on held down modifier buttons (e.g. <kbd>Ctrl</kbd>, <kbd>Shift</kbd>).
+When the `event.type` is `button_down`, `button_up` or `button_scroll`, the `event` table contains a `mods` entry which is a nested table containing information on held down modifier buttons.
 
 The following modifiers are supported by X11:
 - `shift` - <kbd>Shift</kbd>
-- `lock`
 - `control` - <kbd>Ctrl</kbd>
-- `mod1` - <kbd>⊞ Win</kbd> or <kbd>⌘ Cmd</kbd>
+- `super` - <kbd>⊞ Win</kbd> or <kbd>⌘ Cmd</kbd>
+- `caps_lock` - <kbd>Caps Lock</kbd>
 - `num_lock` - <kbd>Num Lock</kbd>
-- `mod3`
-- `mod4`
-- `mod5`
-- `mouse_left` - indicates the left mouse button is held (as well)
-- `mouse_right` - indicates the right mouse button is held (as well)
-- `mouse_middle` - indicates the middle mouse button (scroll wheel) is held (as well)
-- `scroll_up` - indicates upward scroll direction
-- `scroll_down` - indicates downward scroll direction
 
 **NOTE:** Some modifier keys aren't annotated as there's no documentation specifying their meaning/purpose or how they map to the keyboard. Feel free to improve this section if you know what they are.
+
+On **Wayland** this table is always empty as Wayland doesn't provide modifier key information with events and they have to be handled separately.
 
 ### Scroll direction
 
@@ -105,4 +99,4 @@ Enabling `BUILD_XINPUT` (which requires [`libXi`](https://gitlab.freedesktop.org
 
 ### Wayland
 
-Keyboard modifiers aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully processed (including keyboard layouts). Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
+Keyboard modifiers aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully processed (including keyboard layouts) and keyboard state managed by the application. Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
