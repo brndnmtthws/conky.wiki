@@ -99,9 +99,9 @@ This section describes differences in how mouse events behave between different 
 
 ### X11
 
-When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, mouse events won't be reported by conky as trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
+When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, mouse events **won't be reported** by conky as trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
 
-Enabling `BUILD_XINPUT` (which requires [`libXi`](https://gitlab.freedesktop.org/xorg/lib/libxi)) provides much better cursor tracking at the cost of additional CPU usage.
+Enabling `BUILD_XINPUT` (which requires [`libXi`](https://gitlab.freedesktop.org/xorg/lib/libxi)) provides much better cursor tracking at the cost of additional CPU usage as it's processing mouse events outside conky as well.
 
 ### Wayland
 
