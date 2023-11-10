@@ -53,14 +53,18 @@ These `event` fields are common to all events.
 
 ### Mouse button
 
-When the `event.type` is `button_down`, `button_up`, the `event` table contains a `button` field indicating which mouse button was pressed.
+When the `event.type` is `button_down`, `button_up`, the `event` table contains a `button` field containing name of pressed mouse button.
 
-Value of `event.button` is input library dependent, but common values are:
-- Left button: 1
-- Right button: 2
-- Middle button: 3
+Value of `event.button` can be:
+- `left`
+- `right`
+- `middle`
+- `back`
+- `forward`
 
-You'll have to test out your own specific build and hardware configuration if you'd like to use other button keys.
+`middle` button corresponds to mouse wheel press. `back` and `forward` are buttons present on some mice that allow quick browser navigation.
+
+`event.button_code` field provides numeric event codes of pressed buttons which allows checking for other mouse buttons, though they won't be reported in X11.
 
 ### Modifiers
 
@@ -97,6 +101,10 @@ When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, mouse events
 
 Enabling `BUILD_XINPUT` (which requires [`libXi`](https://gitlab.freedesktop.org/xorg/lib/libxi)) provides much better cursor tracking at the cost of additional CPU usage as it's processing mouse events outside conky as well.
 
+Mouse buttons are limited to the ones described in [mouse button section](#Mouse-button). Reported event codes are inferred from system files so their accuracy is worse than named values (though they should be correctly mapped).
+
 ### Wayland
 
 Keyboard modifiers aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully processed (including keyboard layouts) and keyboard state managed by the application. Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
+
+Wayland provides event codes for [mouse buttons](#Mouse-button). Reported names are inferred from system files so their accuracy is worse than event codes (though they should be correctly mapped). `event.button` will be `nil` for buttons other than the ones listed here - if your mouse has more buttons you can use `event.button_code` to check for them.
