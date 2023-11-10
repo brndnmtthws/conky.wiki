@@ -16,13 +16,6 @@ Feel free to add to the list or update status of the features.
 
 This section lists inconsistencies that were introduced through supporting X11 first.
 
-## Pointless feature gates
-
-Features listed here should be 
-
-- [ ] BUILD_ARGB
-  - Disables color and transparency variables which are supported by default on Wayland.
-
 ## Compatibility
 
 - [ ] BUILD_NVIDIA
