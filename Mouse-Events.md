@@ -77,9 +77,7 @@ The following modifiers are supported by X11:
 - `caps_lock` - <kbd>Caps Lock</kbd>
 - `num_lock` - <kbd>Num Lock</kbd>
 
-**NOTE:** Some modifier keys aren't annotated as there's no documentation specifying their meaning/purpose or how they map to the keyboard. Feel free to improve this section if you know what they are.
-
-On **Wayland** this table is always empty as Wayland doesn't provide modifier key information with events and they have to be handled separately.
+On **Wayland** this table is always empty as Wayland doesn't provide modifier key information with events and they require special handling.
 
 ### Scroll direction
 
