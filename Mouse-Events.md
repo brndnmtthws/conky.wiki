@@ -95,14 +95,14 @@ This section describes differences in how mouse events behave between different 
 
 ### X11
 
-When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, mouse events **won't be reported** by conky as trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
+When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, **mouse events won't be reported** by conky. Those features require `OWN_WINDOW` build flag. Trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
 
-Enabling `BUILD_XINPUT` (which requires [`libXi`](https://gitlab.freedesktop.org/xorg/lib/libxi)) provides much better cursor tracking at the cost of additional CPU usage as it's processing mouse events outside conky as well.
+`BUILD_XINPUT` build flag is required (which requires [`libXi`](https://gitlab.freedesktop.org/xorg/lib/libxi)) for better **`mouse_enter` & `mouse_leave` event tracking** at the cost of additional CPU usage as it's processing mouse events outside conky as well (and manually checking for cursor overlap).
 
-Mouse buttons are limited to the ones described in [mouse button section](#Mouse-button). Reported event codes are inferred from system files so their accuracy is worse than named values (though they should be correctly mapped).
+**Mouse buttons** are limited to the ones described in [mouse button section](#Mouse-button). Reported event codes are inferred from system files so their accuracy is worse than named values (though they should be correctly mapped).
 
 ### Wayland
 
-Keyboard modifiers aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully processed (including keyboard layouts) and keyboard state managed by the application. Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
+**Keyboard modifiers** aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully processed (including keyboard layouts) and keyboard state managed by the application. Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
 
-Wayland provides event codes for [mouse buttons](#Mouse-button). Reported names are inferred from system files so their accuracy is worse than event codes (though they should be correctly mapped). `event.button` will be `nil` for buttons other than the ones listed here - if your mouse has more buttons you can use `event.button_code` to check for them.
+Wayland provides event codes for [**mouse buttons**](#Mouse-button). Reported names are inferred from system files so their accuracy is worse than event codes (though they should be correctly mapped). `event.button` will be `nil` for buttons other than the ones listed here - if your mouse has more buttons you can use `event.button_code` to check for them.
