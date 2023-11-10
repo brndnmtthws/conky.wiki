@@ -23,7 +23,7 @@ Features listed here should be
 - [ ] BUILD_ARGB
   - Disables color and transparency variables which are supported by default on Wayland.
 
-# Compatibility
+## Compatibility
 
 - [ ] BUILD_NVIDIA
   - Doesn't compile with only Wayland enabled
