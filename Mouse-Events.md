@@ -53,7 +53,7 @@ These `event` fields are common to all events.
 
 ### Mouse button
 
-When the `event.type` is `button_down`, `button_up`, the `event` table contains a `button` field containing name of pressed mouse button.
+When the `event.type` is `button_down` or `button_up`, the `event` table contains a `button` field containing name of pressed mouse button.
 
 Value of `event.button` can be:
 - `left`
@@ -64,7 +64,7 @@ Value of `event.button` can be:
 
 `middle` button corresponds to mouse wheel press. `back` and `forward` are buttons present on some mice that allow quick browser navigation.
 
-`event.button_code` field provides numeric event codes of pressed buttons which allows checking for other mouse buttons, though they won't be reported in X11.
+Additionally, `event.button_code` field provides numeric event codes of pressed buttons which allows checking for other mouse buttons, though buttons other than the ones listed in this section won't be reported in X11.
 
 ### Modifiers
 
