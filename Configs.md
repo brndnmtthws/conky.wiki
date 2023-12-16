@@ -252,4 +252,4 @@ usage : nano /etc/conky/conky.conf  ,   overwrite conky.conf
 
 ### NAKConky
 ![Screenshot with desktop and gkrellm](https://private-user-images.githubusercontent.com/11047967/291013395-d1eb2cbb-5feb-42c7-9ed8-75c57c4ee35b.png)
-# [Gist](https://gist.github.com/gstalnaker/e6d6b02e2db5ee3db566644a008b8918)
+* [Gist](https://gist.github.com/gstalnaker/e6d6b02e2db5ee3db566644a008b8918)
