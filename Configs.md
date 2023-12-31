@@ -32,7 +32,9 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ![screenshot](https://private-user-images.githubusercontent.com/47180867/293518935-af6a244a-7c9e-47f0-bf52-7aed25f2d3d8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDQwNDc2OTYsIm5iZiI6MTcwNDA0NzM5NiwicGF0aCI6Ii80NzE4MDg2Ny8yOTM1MTg5MzUtYWY2YTI0NGEtN2M5ZS00N2YwLWJmNTItN2FlZDI1ZjJkM2Q4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyMzEyMzElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjMxMjMxVDE4Mjk1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVhNmU3ZDE4NDI5YTY4NzJlYTFiZGQwNzk0MTg1YzczMzgwOTFlZWYwN2JlM2U3Y2Y4ODU2MGI0ZjRkMTZkNGImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.bXbPjj2KO1oitBf0CLgtkZShPAVWdithxjWXDV9Kveo)
 
-* Simple, readable, minimal dependencies. Designed for 4K displays. Place the two files inside .conky directory and enjoy.
+* Simple, readable, minimal dependencies
+* Designed for 4K displays
+* Place the two files inside .conky directory and enjoy.
 * [conky.conf](https://gist.github.com/nbicocchi/6a356e87a1543abb15e6855edf7c9826#file-conky-conf)
 * [start-conky.sh](https://gist.github.com/nbicocchi/6a356e87a1543abb15e6855edf7c9826#file-start-conky-sh)
 
