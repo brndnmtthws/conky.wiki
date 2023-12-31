@@ -34,7 +34,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 * Simple, readable, minimal dependencies
 * Designed for 4K displays
-* Place the two files inside .conky directory and enjoy.
+* Place the two files inside .conky directory and enjoy
 * [conky.conf](https://gist.github.com/nbicocchi/6a356e87a1543abb15e6855edf7c9826#file-conky-conf)
 * [start-conky.sh](https://gist.github.com/nbicocchi/6a356e87a1543abb15e6855edf7c9826#file-start-conky-sh)
 
