@@ -61,7 +61,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky.conf](https://github.com/MarkMcCoskey/ZorinConky/blob/main/conky.config)
 
 ### Glass dock
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.gif)
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/glass.jpg)
 * conky configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/glass/sidebar), [system](https://github.com/ernesto1/monochrome/blob/master/glass/system), [music player](https://github.com/ernesto1/monochrome/blob/master/glass/musicPlayer), [torrents + package updates](https://github.com/ernesto1/monochrome/blob/master/glass/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
