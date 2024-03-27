@@ -41,9 +41,9 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 
 ### Compact dock
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.gif)
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.jpg)
 * conky sidebar configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph), [temperature](https://github.com/ernesto1/monochrome/blob/master/compact/temperature)
-* other conky configurations: [music player](https://github.com/ernesto1/monochrome/blob/master/compact/musicPlayer), [package udpates](https://github.com/ernesto1/monochrome/blob/master/compact/packages), [transmission](https://github.com/ernesto1/monochrome/blob/master/compact/transmission)
+* right sidebar configuration: [applications](https://github.com/ernesto1/monochrome/blob/master/compact/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Lean Conky Config
