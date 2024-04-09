@@ -1,4 +1,6 @@
-# [tint2](https://gitlab.com/o9000/tint2)
+This page describes known compatibility issues that can't be properly addressed from our side.
+
+## [tint2](https://gitlab.com/o9000/tint2)
 
 Tint2 listens for desktop/root events in order to detect window focus changes. When conky forwards some events (like cursor movement) to the desktop, it makes `tint2` crash. This happens because `tint2` tries handling those events like they were aimed from a window, but as they weren't, a bad memory read occurs which crashes it.
 
