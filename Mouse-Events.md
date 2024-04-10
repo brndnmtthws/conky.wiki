@@ -12,13 +12,13 @@ conky.config = {
 }
 ```
 
-In the example above, `my_event_handler` is a name of a function that will receive mouse event information. The hook function should **take in a single parameter** (a table containing event information), and **return a boolean** to tell conky whether the event was consumed.
+In the example above, `conky_my_event_handler` is a name of a function that will receive mouse event information. The hook function should **take in a single parameter** (a table containing event information), and **return a boolean** to tell conky whether the event was consumed.
 
 A minimal example of how it should look is:
 
 ```lua
 -- ~/.config/conky/conky.lua
-function my_event_handler(event)
+function conky_my_event_handler(event)
   return false
 end
 ```
@@ -76,6 +76,8 @@ The following modifiers are supported by X11:
 - `super` - <kbd>⊞ Win</kbd> or <kbd>⌘ Cmd</kbd>
 - `caps_lock` - <kbd>Caps Lock</kbd>
 - `num_lock` - <kbd>Num Lock</kbd>
+
+These values depend on `xkb` configuration, they're assuming the defaults, but those [can be changed](https://wiki.archlinux.org/title/X_keyboard_extension#Editing_the_layout).
 
 On **Wayland** this table is always empty as Wayland doesn't provide modifier key information with events and they require special handling.
 
