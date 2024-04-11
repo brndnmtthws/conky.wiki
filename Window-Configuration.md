@@ -101,7 +101,7 @@ Possible issues:
 
 ### MATE
 
-Requires `own_window_type = 'normal'` as `own_window_type = 'desktop'` hides conky when desktop is clicked (see [issue](https://github.com/brndnmtthws/conky/issues/1107)). This happens because MATE uses caja to draw desktop icons, and caja does so in a similar manner as conky which means that clicking on caja (i.e. desktop) reorders windows and makes conky invisible.
+Requires `own_window_type = 'normal'` because `desktop` window type hides conky when desktop is clicked (see [issue](https://github.com/brndnmtthws/conky/issues/1107)). This happens because MATE uses caja to draw desktop icons, and caja does so in a similar manner to conky - which means that clicking on caja (i.e. desktop) reorders windows and makes conky invisible.
 
 Use `own_window_hints` setting to make conky render below other windows:
 ```
