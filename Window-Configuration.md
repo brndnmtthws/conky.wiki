@@ -108,6 +108,10 @@ Use `own_window_hints` setting to make conky render below other windows:
 own_window_hints = 'undecorated,sticky,below,skip_taskbar,skip_pager',
 ```
 
+### LXDE & LXQt
+
+Both LXDE & LXQt DEs use desktop panels ([LXPanel](https://github.com/lxde/lxpanel) & [lxqt-panel](https://github.com/lxqt/lxqt-panel), respectively). Same rules as in MATE apply - `desktop` window type hides conky when desktop is clicked and as such, `desktop` window type is not a good fit for these DEs. Use `'normal'` instead.
+
 ### Awesome 4.0
 
 Awesome-wm doesn't draw other windows over Conky, which then takes a lot of
