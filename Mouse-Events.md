@@ -81,15 +81,42 @@ These values depend on `xkb` configuration, they're assuming the defaults, but t
 
 On **Wayland** this table is always empty as Wayland doesn't provide modifier key information with events and they require special handling.
 
-### Scroll direction
+### Movement delta
 
-When the `event.type` is `button_scroll`, a `direction` field is provided in the `event` table. The value of the `direction` is either an `up` or `down` string indicating corresponding scroll direction.
+Mouse move events also have a `move_delta`, and `move_delta_x`, `move_delta_y` values which contain information about movement delta. (NYI)
 
-**NOTE:** There's no scroll delta as scroll distance isn't supported by Xorg. Handle scroll amount manually.
+### Scroll information
 
-## Computing movement delta for `mouse_move`
+When the `event.type` is `button_scroll`, a `direction` field is provided in the `event` table.
 
-Movement delta computation isn't handled by conky, but it can be done by declaring a previous position variable in your configuration and then computing the distance between previous `event.x`/`event.y` and the current.
+The value of the `direction` can be one of following strings: `up`, `down`, `left` or `right`.<br/>
+Scroll events also have a `scroll_delta`, and `scroll_delta_x`, `scroll_delta_y` values which contain information about scroll amount and direction. (NYI)
+
+**NOTE:** Scroll delta is always in range `-1` to `1` if `BUILD_XINPUT` is disabled.
+
+## Fixing quirks
+
+### X11
+
+On X11, some devices might have unexpected valuator indices or produce incorrect information about whether motion events are relative or absolute.
+
+The first manifests as cursor motion behaving as if it were scroll, and vice versa. This can be fixed by setting conky specific xinput properties for that device:
+```sh
+xinput set-prop "My Mouse Device" --type=atom "ConkyValuatorMoveX" "0"
+xinput set-prop "My Mouse Device" --type=atom "ConkyValuatorMoveY" "1"
+xinput set-prop "My Mouse Device" --type=atom "ConkyValuatorScrollX" "2"
+xinput set-prop "My Mouse Device" --type=atom "ConkyValuatorScrollY" "3"
+```
+To find your device name or id number (id is easier to use), use `xinput list` command.
+To figure out correct valuator indices, use `xinput list "My Mouse Device"` command and check the valuator names. Movement valuators are commonly labeled "Rel X" and "Rel Y", while scroll ones are called "Rel Horiz Scroll" and "Rel Vert Scroll". Those labels might be different for your device. If you're not sure (or the labels are blank/missing), you can use `xinput test-xi2` command and observe generated events when you move your cursor and scroll for information. Note that scroll events also generate button events (backwards compatibility reasons), so you might need to check last 3/4 events.
+
+The second issue manifests as forwarding behaving as if you're constantly scrolling the same direction, and (more clearly) reported event values being wrong. To fix this, set the following properties:
+```sh
+xinput set-prop "My Mouse Device" --type=atom "ConkyValuatorScrollMode" "relative"   
+xinput set-prop "My Mouse Device" --type=atom "ConkyValuatorMoveMode" "relative"
+```
+
+You can add those commands to your `.xinitrc` file in order to make them persist between sessions.
 
 ## Implementation differences
 
@@ -97,7 +124,7 @@ This section describes differences in how mouse events behave between different 
 
 ### X11
 
-When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, **mouse events won't be reported** by conky. Those features require `OWN_WINDOW` build flag. Trying to listen for them on _desktop_ causes a crash on most WMs because only one X11 client can listen for `ButtonPress` events. Use any other window type that works well for your WM (see [Window Configuration](./Window-Configuration) section).
+If `BUILD_XINPUT` flag is disabled and `own_window_type` is `"desktop"`, **mouse events won't be reported** by conky.
 
 `BUILD_XINPUT` build flag is required (which requires [`libXi`](https://gitlab.freedesktop.org/xorg/lib/libxi)) for better **`mouse_enter` & `mouse_leave` event tracking** at the cost of additional CPU usage as it's processing mouse events outside conky as well (and manually checking for cursor overlap).
 
@@ -105,6 +132,6 @@ When `own_window` is `false` _or_ `own_window_type` is `"desktop"`, **mouse even
 
 ### Wayland
 
-**Keyboard modifiers** aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be fully processed (including keyboard layouts) and keyboard state managed by the application. Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
+**Keyboard modifiers** aren't reported by the Wayland implementation. This is due to the fact that in order to support that feature, keyboard events have to be processed (including keyboard layouts) and keyboard state managed by the application. Keyboard modifiers on X11 are already contained in mouse events, on Wayland that requires special handling.
 
 Wayland provides event codes for [**mouse buttons**](#Mouse-button). Reported names are inferred from system files so their accuracy is worse than event codes (though they should be correctly mapped). `event.button` will be `nil` for buttons other than the ones listed here - if your mouse has more buttons you can use `event.button_code` to check for them.
