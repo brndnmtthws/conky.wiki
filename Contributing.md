@@ -146,7 +146,7 @@ Issue state allows hiding issues that are waiting on reporter (`need details`), 
 
 ## Xlib Error Opcodes
 
-Xlib **always** gives weird and obscure errors. If built without xcb error utils, conky will only print major and minor error opcode: major opcode describes the protocol that's failing, minor opcode describes the request which caused the issue.
+Xlib _always_ gives weird and obscure errors. If built without `xcb-util-errors` present on the system, conky will only print major and minor error opcode: **major opcode** describes the protocol that's failing, while the **minor opcode** describes the request which caused the issue.
 
 Conky already resolves error codes in accordance with [X11 spec](https://www.x.org/releases/X11R7.6/doc/xproto/x11protocol.html#errors_encoding). Extension protocols have a dynamic **major opcodes** so they're platform dependent, these include any **major opcodes** larger than `125`.
 **Minor opcodes** vary from protocol to protocol, they're not found in documentation, but they can be grepped from X11 header files and are consistent across platforms.
