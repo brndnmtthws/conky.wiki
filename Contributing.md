@@ -110,7 +110,7 @@ Labels are color coded in a way which communicates their purpose:
 - `#fbca04` (yellow) - indicates issue priority
 - `#0010A0` (navy) - indicates affected backend or output (X11/Wayland/HTTP server/ncurses/...)
 
-Only one label from each of those categories is appropriate, except for scope.
+Only one label from each of those categories is appropriate, except for scope. Sometimes people cram in several issues and/or questions in a single ticket, in those cases it's appropriate to use multiple issue kind labels.
 
 There's also some labels with unique colors that don't fit into any of the above categories:
 - `#90f4b3` (green) - good first issue - **simple** issues that can be fixed by first time contributors
@@ -141,3 +141,14 @@ Issue state allows hiding issues that are waiting on reporter (`need details`), 
 - **Lack of priority label** means "normal" priority, i.e. a problem which causes unexpected behavior, but isn't common, can be avoided or affects only part of conky functionality.
 
 <sub>TODO: Add more examples</sub>
+
+# Guides
+
+## Xlib Error Opcodes
+
+Xlib **always** gives weird and obscure errors. If built without xcb error utils, conky will only print major and minor error opcode: major opcode describes the protocol that's failing, minor opcode describes the request which caused the issue.
+
+Conky already resolves error codes in accordance with [X11 spec](https://www.x.org/releases/X11R7.6/doc/xproto/x11protocol.html#errors_encoding). Extension protocols have a dynamic **major opcodes** so they're platform dependent, these include any **major opcodes** larger than `125`.
+**Minor opcodes** vary from protocol to protocol, they're not found in documentation, but they can be grepped from X11 header files and are consistent across platforms.
+
+In case you're really struggling to figure out what major and minor mean, you can ask the reporter to build conky with `HAVE_XCB_ERRORS` by installing [`xcb-util-errors`](https://gitlab.freedesktop.org/xorg/lib/libxcb-errors) package before building conky. When this feature is enabled, the library in question should generate descriptive error messages in place of opcodes.
