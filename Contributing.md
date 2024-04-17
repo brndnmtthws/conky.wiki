@@ -134,8 +134,10 @@ Issue state allows hiding issues that are waiting on reporter (`need details`), 
 
 ## Issue priority
 
-- `severe` - is used for _severe_ problems which make conky downright unusable make it consistently crash. (Examples: []())
+- `severe` - is used for _severe_ problems which make conky downright unusable make it consistently crash.
   - Priority should only be `high` if the issue is very rare or caused by very specific/unique user setup. For instance, if the crash only occurs with some specific hardware and will be experienced by 0.001% of users.
 - `high` - is used for problems which greatly ruin user experience with conky, or crash conky under specific conditions. (Examples: [1](https://github.com/brndnmtthws/conky/issues/1746))
 - `low` - is used for problems that are rarely noticed and don't affect functionality, performance, etc. Example of this is conky incorrectly giving a warning message in the console. (Examples: [1](https://github.com/brndnmtthws/conky/issues/1806))
 - **Lack of priority label** means "normal" priority, i.e. a problem which causes unexpected behavior, but isn't common, can be avoided or affects only part of conky functionality.
+
+<sub>TODO: Add more examples</sub>
