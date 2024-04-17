@@ -108,7 +108,7 @@ Labels are color coded in a way which communicates their purpose:
 - `#d93f0b` (peach) - indicates issue kind
   - `#ff0000` (red) - used for bugs
 - `#fbca04` (yellow) - indicates issue priority
-- `#0010A0` (navy) - indicates affected backend (X11/Wayland)
+- `#0010A0` (navy) - indicates affected backend or output (X11/Wayland/HTTP server/ncurses/...)
 
 Only one label from each of those categories is appropriate, except for scope.
 
