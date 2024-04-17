@@ -60,6 +60,15 @@ conky.config = {
 
 ## X11
 
+### GNOME (Ubuntu)
+
+Requires `own_window_type = 'normal'` because GNOME has its own `desktop` window.
+
+Use `own_window_hints` setting to make conky render below other windows:
+```
+own_window_hints = 'undecorated,sticky,below,skip_taskbar,skip_pager',
+```
+
 ### XFCE (Cinnamon)
 
 The following settings should work to enable transparency.
@@ -101,16 +110,11 @@ Possible issues:
 
 ### MATE
 
-Requires `own_window_type = 'normal'` because `desktop` window type hides conky when desktop is clicked (see [issue](https://github.com/brndnmtthws/conky/issues/1107)). This happens because MATE uses caja to draw desktop icons, and caja does so in a similar manner to conky - which means that clicking on caja (i.e. desktop) reorders windows and makes conky invisible.
-
-Use `own_window_hints` setting to make conky render below other windows:
-```
-own_window_hints = 'undecorated,sticky,below,skip_taskbar,skip_pager',
-```
+Due to `caja` being used for desktop rendering (see related [issue](https://github.com/brndnmtthws/conky/issues/1107)), MATE requires `own_window_type = 'normal'` same as [GNOME](#gnome-ubuntu).
 
 ### LXDE & LXQt
 
-Both LXDE & LXQt DEs use desktop panels ([LXPanel](https://github.com/lxde/lxpanel) & [lxqt-panel](https://github.com/lxqt/lxqt-panel), respectively). Same rules as in MATE apply - `desktop` window type hides conky when desktop is clicked and as such, `desktop` window type is not a good fit for these DEs. Use `'normal'` instead.
+Both LXDE & LXQt DEs use desktop panels ([LXPanel](https://github.com/lxde/lxpanel) & [lxqt-panel](https://github.com/lxqt/lxqt-panel), respectively). Same rules as in [GNOME](#gnome-ubuntu) apply - `desktop` window type hides conky when desktop is clicked and as such, `desktop` window type is not a good fit for these DEs. Use `'normal'` instead.
 
 ### Awesome 4.0
 
