@@ -142,6 +142,12 @@ Issue state allows hiding issues that are waiting on reporter (`need details`), 
 
 <sub>TODO: Add more examples</sub>
 
+## Assigning issues
+
+You're welcome to assign yourself to issues you're currently working on, but it's better to simply create a development branch for the issue and link the PR. Linking a PR communicates the same sentiment, but it also allows others to continue where you left off in case you're unable to finish your work.
+
+Don't assign issues to other contributors, assignment of issues to others communicates authority or established protocol. As conky is a non-commercial project, everyone is free to work on whichever part of the project they're interested in. There's also no pre-established roles, so it's better to just mention someone if you believe an issue is especially suited for them to solve.
+
 # Guides
 
 ## Xlib Error Opcodes
