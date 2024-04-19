@@ -82,9 +82,9 @@ The [official git website](https://git-scm.com) contains a lot of [documentation
 ## Document changes
 
 If your PR adds or changes configuration options, Lua API, or `conky.text` variables, make sure to apply appropriate modifications to the existing documentation. The documentation for those is tracked through YAML config files:
-- [configuration options](https://github.com/brndnmtthws/conky/blob/main/doc/config_settings.yaml)
-- [Lua API](https://github.com/brndnmtthws/conky/blob/main/doc/lua.yaml)
-- [`conky.text` variables](https://github.com/brndnmtthws/conky/blob/main/doc/variables.yaml)
+- [configuration options](https://github.com/brndnmtthws/conky/blob/main/doc/config_settings.yaml) (`doc/config_settings.yaml`)
+- [Lua API](https://github.com/brndnmtthws/conky/blob/main/doc/lua.yaml) (`doc/lua.yaml`)
+- [`conky.text` variables](https://github.com/brndnmtthws/conky/blob/main/doc/variables.yaml) (`doc/variables.yaml`)
 
 These are important resource for conky users and helps them discover functionality without digging through piles of code.
 
@@ -94,13 +94,30 @@ If your contribution requires a more in-depth explanation, you should add a guid
 
 Labels are an important tool for tracking changes in the source code. If you're adding new files which fall into one of [known categories](https://github.com/brndnmtthws/conky/labels), please add those files to [`labeler.yml`](https://github.com/brndnmtthws/conky/blob/main/.github/labeler.yml) file.
 
+Besides just making PRs easy to navigate, that file serves the purpose of helping future contributors navigate the sources they're not yet familiar with based on issue labels.
+
+## Prevent regression
+
+If your contribution can be tested (e.g. parsing color names), by adding a [test](https://github.com/brndnmtthws/conky/tree/main/tests) to conky you ensure other contributors' changes won't break your code in the future. Conky uses [Catch2](https://github.com/catchorg/Catch2) for testing, check out their README for a quick example and links to more resources.
+
+Some features, like those affecting the UI, can't be (easily) tested though, and in those cases it's fine to skip writing tests. Just make sure to test the changes locally before requesting a review.
+
 ## Reduce PR footprint
 
 In order to make it easier to track down bugs, keep the PRs as simple as possible. They should ideally address only a single item/issue and not contain any changes to the rest of the code base, especially those which might affect behavior of unrelated code. It might be a bit cumbersome to create multiple PRs when you've already checked out the code and see something else that you can fix or improve, but keeping commits to main granular helps everyone by making it easier to track down bugs.
 
-It's really difficult to figure out what exactly is causing the issue in merged code if the problematic commit touched 10+ files.
+Please, keep the following in mind:
+- It takes up a lot of reviewer's time if they have to go though a lot of unrelated code.
+- Keeping track of a lot of moving parts it difficult and prone to errors, both while writing code _and_ to review.
+- It's also really difficult to figure out what exactly is causing the issue in merged code if the problematic commit touched 10+ files.
 
 When you're done with making changes, take a look at the resulting diff and see if there's any obvious ways you could reduce its size. Examples of doing this are removing unnecessary includes, functions you wrote but didn't end up using, extra empty lines or variable name changes, etc.
+
+## Request a review
+
+Conky repository settings require at least one approval in order for you to merge your code. You can request a review from someone specific if you've modified their code - you can see this through git blame and they're also automatically suggested to you by GitHub. Most of the code is reviewed by Brandon (brndnmtthws) as he's the owner of the repo, but it might be a good idea to ask for others to review your code if you aren't completely sure about your changes.
+
+After a review, you'll be able to merge your code. If you notice you've missed something, you can still perform changes without having to go through another review, but be careful not to break something while doing so and get that merged into `main` as some people build from sources.
 
 # Issue triage
 
