@@ -171,6 +171,8 @@ brew install --force \
   pkg-config
 ```
 
+You might need to install [XQuartz](https://www.xquartz.org/index.html) to get conky working.
+
 ```bash
 mkdir build
 cd build
