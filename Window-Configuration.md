@@ -46,7 +46,7 @@ getting started with conky!
 Conky works on any Wayland WMs that support [`wlr-layer-shell`](https://wayland.app/protocols/wlr-layer-shell-unstable-v1) extension. Wayland has no concept of "background" (root window), so if a WM doesn't support layers, conky can only open as a window (not yet implemented). If a WM has a custom layering extension, conky welcomes contributions for those.
 
 That means that Conky can't run in the background in following window managers:
-- Mutter (Gnome) - [WON'T FIX](https://gitlab.gnome.org/GNOME/mutter/-/issues/973)
+- Mutter (Gnome) - [WON'T FIX](https://gitlab.gnome.org/GNOME/mutter/-/issues/973) (see below for details)
 - Weston
 
 To make conky create a Wayland window, set the `out_to_x` property to `false`, and `out_to_wayland` to `true`:
@@ -57,6 +57,10 @@ conky.config = {
     out_to_wayland = true,
 };
 ```
+
+### GNOME
+
+The path GNOME devs seem to be taking is making it possible for compositors based on mutter to define their own protocols ([issue](https://gitlab.gnome.org/GNOME/mutter/-/issues/1053)), and then they will probably add their own protocol for window layers. When that happens, conky can be made to support that protocol (likely without feature gates), iff the protocol can support functionality needed by conky (drawing above desktop and behind other apps).
 
 ## X11
 
