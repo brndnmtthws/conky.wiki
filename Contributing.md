@@ -90,6 +90,10 @@ These are important resource for conky users and helps them discover functionali
 
 If your contribution requires a more in-depth explanation, you should add a guide to this wiki.
 
+### Labels
+
+Labels are an important tool for tracking changes in the source code. If you're adding new files which fall into one of [known categories](https://github.com/brndnmtthws/conky/labels), please add those files to [`labeler.yml`](https://github.com/brndnmtthws/conky/blob/main/.github/labeler.yml) file.
+
 ## Reduce PR footprint
 
 In order to make it easier to track down bugs, keep the PRs as simple as possible. They should ideally address only a single item/issue and not contain any changes to the rest of the code base, especially those which might affect behavior of unrelated code. It might be a bit cumbersome to create multiple PRs when you've already checked out the code and see something else that you can fix or improve, but keeping commits to main granular helps everyone by making it easier to track down bugs.
