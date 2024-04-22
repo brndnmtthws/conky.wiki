@@ -225,7 +225,15 @@ Here are some resources that you might find useful:
 
 The only rule about changes to backends is that they should be somewhat WM/DE agnostic, i.e. code shouldn't explicitly check for the current WM/DE in order to make use of very specific characteristics only supported by a single target. It _can_ if there's no generic way to achieve the same functionality, but generic methods should always be preferred. The only exception to this is the case where a certain (or few) WM/DE supports some extra functionality that isn't at all supported by any other (e.g. scrollable desktop), in which case support for such a feature should be guarded with [build flags](#build-flags).
 
-## Xlib Error Opcodes
+### Debugging
+
+Sometimes you might need to examine window trees and properties for specific WMs. In those cases `xwininfo` is a useful tool for examining windows, their hierarchy and some other information (see `man xwininfo`).
+
+In case you want to print out a list of atoms/properties that are defined on conky in a specific WM, you can use `xprop` (see `man xprop`).
+
+For examining mouse events, you can use the `xinput test-xi2` command.
+
+### Xlib Error Opcodes
 
 Xlib _always_ gives weird and obscure errors. If built without `xcb-util-errors` present on the system, conky will only print major and minor error opcode: **major opcode** describes the protocol that's failing, while the **minor opcode** describes the request which caused the issue.
 
