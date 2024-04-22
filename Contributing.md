@@ -64,6 +64,8 @@ Unless you explicitly state otherwise, your contributions will be licensed under
 
 Some parts of the project use different licenses ([BSD](https://en.wikipedia.org/wiki/BSD_licenses)), but due to the nature of the GPLv3 license, it's safest to treat the project as a whole as if it's licensed solely under GPLv3. If you're contributing to conky on company time and/or hope to use parts of its code for commercial purposes, please consult your legal team or supervisor about doing so safely.
 
+In case you're making personal contributions, you don't need to worry about the license too much, just know that other people _can_ use your code outside of conky. Parts of your code might even end up in some commercial code (though that's rare). Most importantly though, the no warranties part of the license means you can't be blamed or sued for making a "bad contribution" so don't worry about that - if conky contributors believe your PR is in the best interest of the project, they will accept your changes.
+
 # Your First Contribution
 
 If you're not sure where to start with contributing to conky, there might be some issues marked with [gfi](https://github.com/brndnmtthws/conky/issues?q=is%3Aopen+is%3Aissue+-label%3Atriage+label%3A%22good+first+issue%22+) label, these should be straightforward to fix and as such are best suited for people who aren't yet familiar with the project or not as savvy with C++. Alternatively, you can also take a look at currently open [bugs](https://github.com/brndnmtthws/conky/issues?q=is%3Aopen+is%3Aissue+label%3Abug+-label%3Atriage+-label%3A%22need+details%22+) to see whether you could help with any of those.
@@ -170,6 +172,16 @@ You're welcome to assign yourself to issues you're currently working on, but it'
 Don't assign issues to other contributors, assignment of issues to others communicates authority or established protocol. As conky is a non-commercial project, everyone is free to work on whichever part of the project they're interested in. There's also no pre-established roles, so it's better to just mention someone if you believe an issue is especially suited for them to solve.
 
 # Guides
+
+## X11
+
+X11 is notorious for its hard to follow documentation, weird edge cases, variable names, side effects, legacy, etc. It might seem daunting trying to work with it, and you'll _likely_ end up making a mistake. That's how things have always been and that's why Wayland was created. Don't be discouraged by it though, conky was built over a long period of time by many people tweaking and adjusting other contributors' code to make it work just right for everyone (and it's still not perfect). Make sure to test your changes with at least two different WMs and if something doesn't work right off the bat, it can be fixed in one of subsequent versions.
+
+Here are some resources that you might find useful:
+- [X11 Manual](https://tronche.com/gui/x/xlib/)
+- [X11 Developer Documentation](https://www.x.org/releases/current/doc/index.html)
+- [WM Specification](https://specifications.freedesktop.org/wm-spec/latest/)
+- [Xorg Wiki](https://www.x.org/wiki/)
 
 ## Xlib Error Opcodes
 
