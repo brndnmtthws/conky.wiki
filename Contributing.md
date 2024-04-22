@@ -173,6 +173,46 @@ Don't assign issues to other contributors, assignment of issues to others commun
 
 # Guides
 
+## Build flags
+
+Conky supports _a lot_ of different features, many of which aren't used by everyone (or even _many_ people). Some features depend on specific kernel options, hardware, installed software, etc. and as such it would break conky for people who don't meet the appropriate environment requirements. In order to deal with this, conky has an extensive list of build flags which can be used to tweak support for such features.
+
+If you're contributing a change which might not work for everyone, or you're adding a new module which queries specific system data, you can easily add new build options in [`cmake/ConkyBuildOptions.cmake`](https://github.com/brndnmtthws/conky/blob/main/cmake/ConkyBuildOptions.cmake) file. There's two ways of doing so:
+```cmake
+option(BUILD_WAYLAND "Build Wayland support" true)
+
+dependent_option(OWN_WINDOW "Enable running conky in a dedicated window" true
+  "BUILD_X11" false
+  "Dedicated window mode only works on X11")
+```
+
+- `option` - an option that doesn't depend on any other
+  - 1st argument is compile flag name, usually prefixed with `BUILD_`
+  - 2nd argument is a human readable (short) description
+  - 3rd argument is the _default value_
+
+- `dependent_option` - an option that checks for criteria/dependencies
+  - first three arguments are the same as for `option`
+  - 4th argument is a semicolon (;) separated list of `predicates`
+  - 5th argument is the value set if `predicates` aren't satisfied
+  - 6th argument is a human readable warning that CMake will report in case `predicates` aren't satisfied
+
+**NOTE:** `predicates` can be any valid [CMake boolean expression](https://cmake.org/cmake/help/latest/command/if.html) and don't have to necessarily be previously declared options.
+
+Order of option declaration doesn't matter, they're evaluated by [`run_dependency_check()`](https://github.com/brndnmtthws/conky/blob/c51fbe66f63b365dcf4918a6d282c4a6af42225d/cmake/ConkyBuildOptions.cmake#L267C1-L267C24) at the end of the file and will work so long as there's no dependency cycles between them. Due to implementation details, this entails that option dependency chain can be the length of 10 dependencies at most ([can be tweaked if needed](https://github.com/brndnmtthws/conky/blob/c51fbe66f63b365dcf4918a6d282c4a6af42225d/cmake/DependentOption.cmake#L54)).
+
+### System requirements
+
+If the feature you've added requires some additional system dependencies, those can be included in [`cmake/ConkyPlatformChecks.cmake`](https://github.com/brndnmtthws/conky/blob/main/cmake/ConkyPlatformChecks.cmake) file. In case of dependent options, guards around platform checks (and rest of the build script) **shouldn't** check for `predicates` as those have been previously checked by `ConkyBuildOptions.cmake` - if they're not met, the _build flag_ is already _the value set if `predicates` aren't satisfied_.
+
+<sub>TODO: Expand section?</sub>
+
+### Conky sources
+
+Finally, if your feature requires some additional source files to be included in the binary, you can add them to [`src/CMakeLists.txt`](https://github.com/brndnmtthws/conky/blob/main/src/CMakeLists.txt). Make sure to apply your build flag to these as well. See the rest of the file and existing build flags for reference.
+
+<sub>TODO: Expand section?</sub>
+
 ## X11
 
 X11 is notorious for its hard to follow documentation, weird edge cases, variable names, side effects, legacy, etc. It might seem daunting trying to work with it, and you'll _likely_ end up making a mistake. That's how things have always been and that's why Wayland was created. Don't be discouraged by it though, conky was built over a long period of time by many people tweaking and adjusting other contributors' code to make it work just right for everyone (and it's still not perfect). Make sure to test your changes with at least two different WMs and if something doesn't work right off the bat, it can be fixed in one of subsequent versions.
@@ -182,6 +222,8 @@ Here are some resources that you might find useful:
 - [X11 Developer Documentation](https://www.x.org/releases/current/doc/index.html)
 - [WM Specification](https://specifications.freedesktop.org/wm-spec/latest/)
 - [Xorg Wiki](https://www.x.org/wiki/)
+
+The only rule about changes to backends is that they should be somewhat WM/DE agnostic, i.e. code shouldn't explicitly check for the current WM/DE in order to make use of very specific characteristics only supported by a single target. It _can_ if there's no generic way to achieve the same functionality, but generic methods should always be preferred. The only exception to this is the case where a certain (or few) WM/DE supports some extra functionality that isn't at all supported by any other (e.g. scrollable desktop), in which case support for such a feature should be guarded with [build flags](#build-flags).
 
 ## Xlib Error Opcodes
 
