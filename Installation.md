@@ -68,12 +68,12 @@ cmake-gui -S . -B build --fresh
 
 Or **alternatively**, you can use an ncurses based TUI:
 ```bash
-# ccmake -S . -B build --fresh
+ccmake -S . -B build --fresh
 ```
 
 If you wish you can also generate make files with default options:
 ```bash
-# cmake -S . -B build --fresh
+cmake -S . -B build --fresh
 ```
 
 ### Building the project
