@@ -90,7 +90,6 @@ Otherwise, see the following section.
 
 To install conky on your system, run:
 ```bash
-# To install, run:
 cmake --install build
 ```
 
