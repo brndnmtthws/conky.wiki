@@ -79,6 +79,18 @@ If you're new to git and have never made a contribution to another project, GitH
 
 The [official git website](https://git-scm.com) contains a lot of [documentation](https://git-scm.com/docs) and a free [book](https://git-scm.com/book/en/v2) on how to use git. We recommend these as they're _official_, really well written (and maintained), and completely free.
 
+# Code Structure
+
+## Avoid Adding to Global State
+
+State (and side effects) are unavoidable in software development and they can greatly simplify logic in _some_ cases. On the flip side, it also introduces invisible and hard-to-reason-about entanglement between different parts of code.
+
+It makes sense to add global state if that state is only going to be accessed from a single place (i.e. class/function) across multiple instantiations or calls (e.g. cache, registry), but if you'll have to access that same information from multiple places in code, please consider wrapping the data in a struct/class, or adding it to an already existing one, and passing it through via function arguments.
+
+Depending on state from other headers makes the code very sensitive to order of `#include`s, and makes the compilation very slow and memory expensive, as well as complicating subsequent changes.
+
+If at all possible, instead of adding separate globals, try incorporating them into already existing global structs (e.g. `window`).
+
 # Submitting a PR
 
 ## Document changes
@@ -98,13 +110,13 @@ Labels are an important tool for tracking changes in the source code. If you're 
 
 Besides just making PRs easy to navigate, that file serves the purpose of helping future contributors navigate the sources they're not yet familiar with based on issue labels.
 
-## Prevent regression
+## Prevent Regression
 
 If your contribution can be tested (e.g. parsing color names), by adding a [test](https://github.com/brndnmtthws/conky/tree/main/tests) to conky you ensure other contributors' changes won't break your code in the future. Conky uses [Catch2](https://github.com/catchorg/Catch2) for testing, check out their README for a quick example and links to more resources.
 
 Some features, like those affecting the UI, can't be (easily) tested though, and in those cases it's fine to skip writing tests. Just make sure to test the changes locally before requesting a review.
 
-## Reduce PR footprint
+## Reduce PR Footprint
 
 In order to make it easier to track down bugs, keep the PRs as simple as possible. They should ideally address only a single item/issue and not contain any changes to the rest of the code base, especially those which might affect behavior of unrelated code. It might be a bit cumbersome to create multiple PRs when you've already checked out the code and see something else that you can fix or improve, but keeping commits to main granular helps everyone by making it easier to track down bugs.
 
@@ -115,13 +127,13 @@ Please, keep the following in mind:
 
 When you're done with making changes, take a look at the resulting diff and see if there's any obvious ways you could reduce its size. Examples of doing this are removing unnecessary includes, functions you wrote but didn't end up using, extra empty lines or variable name changes, etc.
 
-## Request a review
+## Request a Review
 
 Conky repository settings require at least one approval in order for you to merge your code. You can request a review from someone specific if you've modified their code - you can see this through git blame and they're also automatically suggested to you by GitHub. Most of the code is reviewed by Brandon (brndnmtthws) as he's the owner of the repo, but it might be a good idea to ask for others to review your code if you aren't completely sure about your changes.
 
 After a review, you'll be able to merge your code. If you notice you've missed something, you can still perform changes without having to go through another review, but be careful not to break something while doing so and get that merged into `main` as some people build from sources.
 
-# Issue triage
+# Issue Triage
 
 During triage, issues should be labeled with appropriate labels in order to make them visible to the right people at the right time. Adding too many labels to an issue is equally useful as adding none as that makes the issue appear in searches when it shouldn't - so be conservative, but not squeamish about adding them.
 
@@ -141,7 +153,7 @@ There's also some labels with unique colors that don't fit into any of the above
 
 <sub>TODO: Create a simple SVG font for color codes because GH wiki sanitizes styles out...</sub>
 
-## Issue state
+## Issue State
 
 Issue state allows hiding issues that are waiting on reporter (`need details`), or showing those requiring special attention. It indicates what (if anything) has to be done to progress an issue. Namely:
 - `triage` - means the issue hasn't been looked at yet. This means that it's unknown whether the issue is actually valid, what its scope is, what backends have been affected, etc.
@@ -155,7 +167,7 @@ Issue state allows hiding issues that are waiting on reporter (`need details`), 
   - Can't be fixed due to external limitations - e.g. X11/Wayland doesn't support certain functionality.
 - **Lack of state label** means the issue can be assigned and worked on.
 
-## Issue priority
+## Issue Priority
 
 - `severe` - is used for _severe_ problems which make conky downright unusable make it consistently crash.
   - Priority should only be `high` if the issue is very rare or caused by very specific/unique user setup. For instance, if the crash only occurs with some specific hardware and will be experienced by 0.001% of users.
@@ -165,7 +177,7 @@ Issue state allows hiding issues that are waiting on reporter (`need details`), 
 
 <sub>TODO: Add more examples</sub>
 
-## Assigning issues
+## Assigning Issues
 
 You're welcome to assign yourself to issues you're currently working on, but it's better to simply create a development branch for the issue and link the PR. Linking a PR communicates the same sentiment, but it also allows others to continue where you left off in case you're unable to finish your work.
 
@@ -173,7 +185,7 @@ Don't assign issues to other contributors, assignment of issues to others commun
 
 # Guides
 
-## Build flags
+## Build Flags
 
 Conky supports _a lot_ of different features, many of which aren't used by everyone (or even _many_ people). Some features depend on specific kernel options, hardware, installed software, etc. and as such it would break conky for people who don't meet the appropriate environment requirements. In order to deal with this, conky has an extensive list of build flags which can be used to tweak support for such features.
 
@@ -201,13 +213,13 @@ dependent_option(OWN_WINDOW "Enable running conky in a dedicated window" true
 
 Order of option declaration doesn't matter, they're evaluated by [`run_dependency_check()`](https://github.com/brndnmtthws/conky/blob/c51fbe66f63b365dcf4918a6d282c4a6af42225d/cmake/ConkyBuildOptions.cmake#L267C1-L267C24) at the end of the file and will work so long as there's no dependency cycles between them. Due to implementation details, this entails that option dependency chain can be the length of 10 dependencies at most ([can be tweaked if needed](https://github.com/brndnmtthws/conky/blob/c51fbe66f63b365dcf4918a6d282c4a6af42225d/cmake/DependentOption.cmake#L54)).
 
-### System requirements
+### System Requirements
 
 If the feature you've added requires some additional system dependencies, those can be included in [`cmake/ConkyPlatformChecks.cmake`](https://github.com/brndnmtthws/conky/blob/main/cmake/ConkyPlatformChecks.cmake) file. In case of dependent options, guards around platform checks (and rest of the build script) **shouldn't** check for `predicates` as those have been previously checked by `ConkyBuildOptions.cmake` - if they're not met, the _build flag_ is already _the value set if `predicates` aren't satisfied_.
 
 <sub>TODO: Expand section?</sub>
 
-### Conky sources
+### Conky Sources
 
 Finally, if your feature requires some additional source files to be included in the binary, you can add them to [`src/CMakeLists.txt`](https://github.com/brndnmtthws/conky/blob/main/src/CMakeLists.txt). Make sure to apply your build flag to these as well. See the rest of the file and existing build flags for reference.
 
