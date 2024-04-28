@@ -21,6 +21,7 @@ sudo dnf install conky
 cd /usr/ports/sysutils/conky
 make install clean
 ```
+
 ```bash
 # Alternatively, install the binary package.
 pkg install conky
@@ -49,11 +50,13 @@ nix-env -i conky
 Conky makes use CMake, ensure it's installed on your system.
 
 You'll need the following development packages if you keep the default CMake configuration:
+
 ```bash
 apt-get install cmake libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev libxft-dev libxinerama-dev libxml2-dev libxext-dev libcurl4-openssl-dev liblua5.3-dev
 ```
 
 **NOTES:**
+
 - Used version of CMake must support C++17, which means it must be >=3.8.
 - Specific libcurl4-*-dev package that will be required will depend on what flavor of libcurl you have installed (openssl is the default).
 
@@ -62,16 +65,19 @@ apt-get install cmake libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev li
 However you choose to configure conky build flags, you'll be able to see their description by hovering in GUI or while they're selected in ncurses TUI. You may also want to list all options with descriptions in advance and you can do so using `cmake -LH -S . -B build`.
 
 You can use GUI to configure different build options:
+
 ```bash
 cmake-gui -S . -B build --fresh
 ```
 
 Or **alternatively**, you can use an ncurses based TUI:
+
 ```bash
 ccmake -S . -B build --fresh
 ```
 
 If you wish you can also generate make files with default options:
+
 ```bash
 cmake -S . -B build --fresh
 ```
@@ -79,6 +85,7 @@ cmake -S . -B build --fresh
 ### Building the project
 
 To build conky in `build/src` subdirectory, run:
+
 ```bash
 cmake --build build
 ```
@@ -89,6 +96,7 @@ Otherwise, see the following section.
 ### Installation
 
 To install conky on your system, run:
+
 ```bash
 cmake --install build
 ```
@@ -118,25 +126,31 @@ you want it on a more 'sane' place, run `make install` as root.
 
 You'll need to first Install Xcode & Xcode command-line tools:
 
-To install Xcode command-line tools run 
+To install Xcode command-line tools run
+
 ```bash
 xcode-select --install
 ```
 
 Additionally, you will need to install some libraries depending on the features you enable. This can be done using [Homebrew](https://brew.sh/) as follows:
+
 ```bash
 brew install --force \
-  cmake \
-  freetype \
-  gettext \
-  imlib2 \
-  lcov \
-  librsvg \
-  libxft \
-  libxinerama \
-  libxfixes \
-  libxi \
-  lua \
+  cmake              \
+  curl               \
+  freetype           \
+  gettext            \
+  gperf              \
+  imlib2             \
+  lcov               \
+  librsvg            \
+  libxfixes          \
+  libxft             \
+  libxi              \
+  libxinerama        \
+  libxml2            \
+  lua                \
+  ninja              \
   pkg-config
 ```
 
@@ -145,7 +159,7 @@ You might need to install [XQuartz](https://www.xquartz.org/index.html) to get c
 ```bash
 mkdir build
 cd build
-cmake ..
+cmake -G Ninja ..
 cmake --build .
 ```
 
