@@ -37,7 +37,7 @@ So in our loop above:
 - The loop starts, "i" is set to a value of 1 inside the loop.
 
 - The code within the loop is executed and we print 1 to the terminal.
-  **because i = 1 and we are printing i **. (i is a just like other
+  **because i = 1 and we are printing i**. (i is a just like other
   strings we have set values to).
 
 - The loop repeats, "i" is set to a value of 2 inside the loop, the
@@ -50,6 +50,7 @@ So in our loop above:
 And so on until i = 10 and then the loop is done.
 
 So in the terminal we see
+
 ```lua
 1
 2
@@ -227,7 +228,9 @@ entries = #datatable
 
 print (entries) --> 4 is printed to the terminal.
 ```
+
 then we can do this
+
 ```lua
 for i = 1, entries do
     print (datatable[i] )
@@ -268,6 +271,7 @@ bits of code.  We already saw this in the setup lines required by the
 Conky main function.
 
 We used the line
+
 ```lua
 if updates > 5 then
 	-- All the code stuff.
@@ -315,6 +319,7 @@ is set up blank only once and not blanked each time the lua script is
 executed.
 
 Something like this will do it
+
 ```lua
 function conky_main ()
 -- Main Conky function setup lines.
@@ -338,6 +343,7 @@ But the next problem is that we are writing (and then overwriting) the
 current cpu% to position1 in the table each cycle!
 
 ### Part 2
+
 ***
 
 So we have a persistent table in which we can store our cpu values so
@@ -348,6 +354,7 @@ we wanted to record 10 readings of cpu data, the value now plus the
 previous 9 values ...
 
 It may have been:
+
 ```lua
 5 -- 9 seconds ago
 6
@@ -400,6 +407,7 @@ for i = 1, tonumber (table_length) do
 	end
 end
 ```
+
 This cutting the number of code lines by many hundreds :D
 
 **NOTE**: Code indenting can help you keep track of whats going on in
@@ -412,8 +420,9 @@ But whether I do it or not is hit or miss.
 **So lets look at what the code is doing bit by bit**.
 
 `for i = 1, tonumber (table_length) do`: here we are opening the for loop,
-* setting the number of repeats for the loop
-* setting where the loop starts and ends
+
+- setting the number of repeats for the loop
+- setting where the loop starts and ends
 
 I'm using `tonumber (`table_length`)` to make sure that there is no
 error given.
@@ -453,14 +462,14 @@ so our loop starts, i = 1. We read position 2 of `cpu_table` and check
 to see if it is nil (`if cpu_table[i + 1] == nil`). If it is nil (which
 it will be at the start) then we set it to a value of 0 (`then
 cpu_table[i + 1] = 0 end`) we set position 1 of `cpu_table (cpu_table[
-i ])` to the same value found at position 2 (` = cpu_table[i + 1]`)
+i ])` to the same value found at position 2 (`= cpu_table[i + 1]`)
 position 1 in the table = 0.
 
 Our loop continues, i = 2. We read position 3 of `cpu_table` and check
 to see if it is nil (`if cpu_table[i + 1] == nil`). It will be nil to
 start, so we set it to a value of 0 (`then cpu_table[i + 1] = 0 end`). We
 set position 2 of `cpu_table` (`cpu_table[i]`) to the same value
-found at position 3 (` = cpu_table[i + 1]`); position 2 in the table =
+found at position 3 (`= cpu_table[i + 1]`); position 2 in the table =
 0.
 
 The loop continues in the same fashion, setting up our table on the
@@ -519,15 +528,22 @@ a comment here and there.
 ```lua
 -- This script draws history graphs.
 
-require 'cairo'
+require("cairo")
+require("cairo_xlib")
 
-function conky_main ()
-	if conky_window == nil then return end
-	local cs = cairo_xlib_surface_create (conky_window.display,
-		conky_window.drawable, conky_window.visual, conky_window.width,
-				conky_window.height)
-	cr = cairo_create (cs)
-	local updates = tonumber (conky_parse ('${updates}'))
+function conky_main()
+	if conky_window == nil then
+		return
+	end
+	local cs = cairo_xlib_surface_create(
+		conky_window.display,
+		conky_window.drawable,
+		conky_window.visual,
+		conky_window.width,
+		conky_window.height
+	)
+	cr = cairo_create(cs)
+	local updates = tonumber(conky_parse("${updates}"))
 
 	-- Set up tables, need one table for each graph to be drawn.
 	if updates == 4 then
@@ -535,35 +551,35 @@ function conky_main ()
 	end
 	-- End of table setup.
 	if updates > 5 then
-
 		-- You will need to copy and paste this section for each different
 		-- 		graph you want to draw.
 
 		-- set table length, ie how many values you want recorded.
 		table_length = 10
-		for i = 1, tonumber (table_length) do
-			if cpu_table[i + 1] == nil then cpu_table[i + 1] = 0 end
+		for i = 1, tonumber(table_length) do
+			if cpu_table[i + 1] == nil then
+				cpu_table[i + 1] = 0
+			end
 			cpu_table[i] = cpu_table[i + 1]
 			if i == table_length then
-				cpu_table[table_length] = tonumber (conky_parse ('${cpu}'))
+				cpu_table[table_length] = tonumber(conky_parse("${cpu}"))
 			end
-		end 
+		end
 
 		-- Call graph drawing function.
-		draw_graph (cpu_table, table_length)
+		draw_graph(cpu_table, table_length)
 		-- End of graph setup.
 	end
-	cairo_destroy (cr)
-	cairo_surface_destroy (cs)
+	cairo_destroy(cr)
+	cairo_surface_destroy(cs)
 	cr = nil
 end
 
-function draw_graph (data, table_length)
-    for i = 1, table_length do
-		print (data[i])
-    end
+function draw_graph(data, table_length)
+	for i = 1, table_length do
+		print(data[i])
+	end
 end
-
 ```
 
 I have started to think about writing a separate function to do the
@@ -674,7 +690,7 @@ draw_graph (cpu_table, max_value, table_length, blx, bly, red, green,
 
 And in the drawing function:
 
-```lua 
+```lua
 function draw_graph (data, max_value, table_length, blx, bly, red,
 		green, blue, alpha, width, cheight) 
     for i = 1, #data do
@@ -712,7 +728,7 @@ We can go ahead and set up out colors and line width commands we have
 our loop set up, and we can start to think about how we will get the
 lines drawn ...
 
-```lua 
+```lua
 function draw_graph (data, max_value, table_length, blx, bly, red,
 		green, blue, alpha, width, cheight) 
 cairo_set_source_rgba (cr, red, green, blue, alpha)
@@ -793,7 +809,7 @@ the first bar.
 And since we are using `i = 1, table_length`, the first number "i"
 will be is 1. **So** to keep out first start point as it is we would do
 something like this: `cairo_move_to (cr, blx + (width / 2)+((i -
-1) * width), bly)`.
+-) * width), bly)`.
 
 "Why not just use `for i = 0, 9`? you ask. "Then we could just
 `cairo_move_to (cr, blx + (width / 2) + (i * width), bly)`".
@@ -808,7 +824,7 @@ different number.
 
 So in our code so far we can put:
 
-```lua 
+```lua
 function draw_graph (data, max_value, table_length, blx, bly, red,
 		green, blue, alpha, width, cheight) 
 cairo_set_source_rgba (cr, red, green, blue, alpha)
@@ -827,8 +843,8 @@ In this case, however, the values are in the table "data", so we need
 to get then out inside the for loop, like this: `bar_height = (cheight
 / max_value) * data[i]`.
 
-* We have a start position for each bar
-* We know how tall to draw each bar
+- We have a start position for each bar
+- We know how tall to draw each bar
 
 We just need to actually draw the lines, and in this case I'm going to
 use `cairo_rel_line_to`.

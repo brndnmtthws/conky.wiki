@@ -61,7 +61,7 @@ look at line 24 which in my script is this `cairo_arc (clock_centerx,
 clock_centery, clock_radius, 0, 2 * math, pi)`.
 
 And the error tells me it has something to do with the "math" part. I
-put in a comma math**, ** pi when it should have been a period
+put in a comma math**,** pi when it should have been a period
 math**.**pi.
 
 Ok ... fixed, fire it up again! ...
@@ -81,6 +81,7 @@ clock_centery, clock_radius, 0, 2 * math.pi)`.
 Fixed ... fire it up! Success! I have a white circle.
 
 The amended code ...
+
 ```lua
 function conky_main
 	-- Main function setup lines.
@@ -165,6 +166,7 @@ In our drawing code section we can start doing some calculations
 -- Calculate mark outer radius.
 m_end_rad = clock_radius - b_to_m
 ```
+
 m_end_rad = 60 - 5 = 55 and that is the radius of where all our marks will end.
 
 To calculate the radius of the circle from which the lines will start we can do this:
@@ -260,8 +262,8 @@ around the circle from the previous mark.
 Inside our for loop we will apply "i" like this: `point = (math.pi /
 180) * ((i - 1) * 30)`.
 
-So when i = 1, degrees will be 0 * 30 = 0, our 12 oclock. When
-i = 2, degrees will be 1 * 30 = 30, our 1 oclock. When i
+So when i = 1, degrees will be 0 _30 = 0, our 12 oclock. When
+i = 2, degrees will be 1_ 30 = 30, our 1 oclock. When i
 = 3, degrees will be 2 * 30 = 60 our 2 oclock mark. And so
 on ...
 
@@ -472,6 +474,7 @@ adjust till it looks how you want it.
 **FINALLY**, the hours hand!
 
 settings
+
 ```lua
 -- Hour hand setup.
 -- Set length of hour hand.
@@ -490,7 +493,7 @@ hhr, hhg, hhb, hha = 1, 1, 1, 1 -- Fully opaque white.
 We want our hour hand to transition nice and smoothly, moving every
 second.
 
-**Math**: 60 * 60 * 12 = number of seconds in 12 hours = 43 200.
+**Math**: 60 _60_ 12 = number of seconds in 12 hours = 43 200.
 
 360 / 43200 = 0.00833333333, and this is how many degrees our hour
 hand will move every second!
@@ -556,16 +559,23 @@ TEXT
 
 ]]
 
-require 'cairo'
+require("cairo")
+require("cairo_xlib")
 
-function conky_main ()
-	if conky_window == nil then return end
+function conky_main()
+	if conky_window == nil then
+		return
+	end
 
-	local cs = cairo_xlib_surface_create (conky_window.display,
-			conky_window.drawable, conky_window.visual, conky_window.width,
-			conky_window.height)
+	local cs = cairo_xlib_surface_create(
+		conky_window.display,
+		conky_window.drawable,
+		conky_window.visual,
+		conky_window.width,
+		conky_window.height
+	)
 
-	cr = cairo_create (cs)
+	cr = cairo_create(cs)
 
 	-- CLOCK SETTINGS
 	clock_radius = 60
@@ -576,7 +586,7 @@ function conky_main ()
 	clock_border_width = 2
 
 	-- Set color and alpha for clock border.
-	cbr, cbg, cbb, cba = 1, 1, 1, 1-- Full opaque white.
+	cbr, cbg, cbb, cba = 1, 1, 1, 1 -- Full opaque white.
 
 	-- Gap from clock border to hour marks.
 	b_to_m = 5
@@ -591,7 +601,7 @@ function conky_main ()
 	m_cap = CAIRO_LINE_CAP_ROUND
 
 	-- Set mark color and alpha, red blue green alpha.
-	mr, mg, mb, ma = 1, 1, 1, 1-- Opaque white.
+	mr, mg, mb, ma = 1, 1, 1, 1 -- Opaque white.
 
 	-- Seconds hand setup.
 	-- Set length of seconds hand.
@@ -604,7 +614,7 @@ function conky_main ()
 	sh_cap = CAIRO_LINE_CAP_ROUND
 
 	-- Set seconds hand color.
-	shr, shg, shb, sha = 1, 0, 0, 1-- Fully opaque red.
+	shr, shg, shb, sha = 1, 0, 0, 1 -- Fully opaque red.
 
 	-- Minues hand setup.
 	-- Set length of minutes hand.
@@ -617,7 +627,7 @@ function conky_main ()
 	mh_cap = CAIRO_LINE_CAP_ROUND
 
 	-- Set minute hand color.
-	mhr, mhg, mhb, mha = 1, 1, 1, 1-- Fully opaque white.
+	mhr, mhg, mhb, mha = 1, 1, 1, 1 -- Fully opaque white.
 
 	-- Hour hand setup.
 	-- Set length of hour hand.
@@ -630,14 +640,14 @@ function conky_main ()
 	hh_cap = CAIRO_LINE_CAP_ROUND
 
 	-- Set hour hand color.
-	hhr, hhg, hhb, hha = 1, 1, 1, 1-- Fully opaque white.
+	hhr, hhg, hhb, hha = 1, 1, 1, 1 -- Fully opaque white.
 
 	-- DRAWING CODE
 	-- Draw border.
-	cairo_set_source_rgba (cr, cbr, cbg, cbb, cba)
-	cairo_set_line_width (cr, clock_border_width)
-	cairo_arc (cr, clock_centerx, clock_centery, clock_radius, 0, 2 * math.pi)
-	cairo_stroke (cr)
+	cairo_set_source_rgba(cr, cbr, cbg, cbb, cba)
+	cairo_set_line_width(cr, clock_border_width)
+	cairo_arc(cr, clock_centerx, clock_centery, clock_radius, 0, 2 * math.pi)
+	cairo_stroke(cr)
 
 	-- Draw marks.
 	-- Stuff that can be moved outside of the loop, needs only be set once.
@@ -646,82 +656,81 @@ function conky_main ()
 	m_start_rad = m_end_rad - m_length
 
 	-- Set line cap type.
-	cairo_set_line_cap  (cr, m_cap)
+	cairo_set_line_cap(cr, m_cap)
 
 	-- Set line width.
-	cairo_set_line_width (cr, m_width)
+	cairo_set_line_width(cr, m_width)
 
 	-- Set color and alpha for marks.
-	cairo_set_source_rgba (cr, mr, mg, mb, ma)
+	cairo_set_source_rgba(cr, mr, mg, mb, ma)
 
 	-- Start for loop.
 	for i = 1, 12 do
+		-- Drawing code uisng the value of i to calculate degrees.
+		-- Calculate start point for 12 oclock mark.
+		radius = m_start_rad
+		point = (math.pi / 180) * ((i - 1) * 30)
+		x = 0 + radius * (math.sin(point))
+		y = 0 - radius * (math.cos(point))
 
-	-- Drawing code uisng the value of i to calculate degrees.
-	-- Calculate start point for 12 oclock mark.
-	radius = m_start_rad
-	point = (math.pi / 180) * ((i - 1) * 30)
-	x = 0 + radius * (math.sin (point))
-	y = 0 - radius * (math.cos (point))
+		-- Set start point for line.
+		cairo_move_to(cr, clock_centerx + x, clock_centery + y)
 
-	-- Set start point for line.
-	cairo_move_to (cr, clock_centerx + x, clock_centery + y)
+		-- Calculate end point for 12 oclock mark.
+		radius = m_end_rad
+		point = (math.pi / 180) * ((i - 1) * 30)
+		x = 0 + radius * (math.sin(point))
+		y = 0 - radius * (math.cos(point))
 
-	-- Calculate end point for 12 oclock mark.
-	radius = m_end_rad
-	point = (math.pi / 180) * ((i - 1) * 30)
-	x = 0 + radius * (math.sin (point))
-	y = 0 - radius * (math.cos (point))
+		-- Set path for line.
+		cairo_line_to(cr, clock_centerx + x, clock_centery + y)
 
-	-- Set path for line.
-	cairo_line_to (cr, clock_centerx + x, clock_centery + y)
-
-	-- Draw the line.
-	cairo_stroke (cr)
+		-- Draw the line.
+		cairo_stroke(cr)
 	end -- of for loop.
 
 	-- time calculations
-	hours = tonumber (os.date ("%I")) -- 12 hour clock.
+	hours = tonumber(os.date("%I")) -- 12 hour clock.
 
 	-- Convert hours to seconds.
 	h_to_s = hours * 60 * 60
-	minutes = tonumber (os.date ("%M"))
+	minutes = tonumber(os.date("%M"))
 
 	-- Convert minutes to seconds.
 	m_to_s = minutes * 60
 
 	-- Get current seconds.
-	seconds = tonumber (os.date ("%S"))
+	seconds = tonumber(os.date("%S"))
 
-	-- draw hours hand 
+	-- draw hours hand
 	-- get hours minutes seconds as just seconds
 	hsecs = h_to_s + m_to_s + seconds
 
 	-- Calculate degrees for the hand each second.
 
 	-- I'm using an equation instead of typing the calculation straight in
-	-- 		because the result of 360 / 43200 gave us decimal places. 
+	-- 		because the result of 360 / 43200 gave us decimal places.
 	hsec_degs = hsecs * (360 / (60 * 60 * 12))
 
 	-- Set radius we will use to calculate hand points.
 	radius = hh_length
 
 	-- Set our starting line coordinates, the center of the circle.
-	cairo_move_to (cr, clock_centerx, clock_centery)
+	cairo_move_to(cr, clock_centerx, clock_centery)
 
 	-- Calculate coordinates for end of minutes hand.
 	point = (math.pi / 180) * hsec_degs
-	x = 0 + radius * (math.sin (point))
-	y = 0 - radius * (math.cos (point))
+	x = 0 + radius * (math.sin(point))
+	y = 0 - radius * (math.cos(point))
 
 	-- Describe the line we will draw.
-	cairo_line_to (cr, clock_centerx + x, clock_centery + y)
+	cairo_line_to(cr, clock_centerx + x, clock_centery + y)
 
 	-- Set up line attributes and draw line.
-	cairo_set_line_width (cr, hh_width)
-	cairo_set_source_rgba (cr, hhr, hhg, hhb, hha)
-	cairo_set_line_cap  (cr, hh_cap)
-	cairo_stroke (cr)
+	cairo_set_line_width(cr, hh_width)
+	cairo_set_source_rgba(cr, hhr, hhg, hhb, hha)
+	cairo_set_line_cap(cr, hh_cap)
+	cairo_stroke(cr)
 
 	-- Draw minutes hand.
 	-- Get minutes and seconds just as seconds.
@@ -734,23 +743,23 @@ function conky_main ()
 	radius = mh_length
 
 	-- Set our starting line coordinates, the center of the circle.
-	cairo_move_to (cr, clock_centerx, clock_centery)
+	cairo_move_to(cr, clock_centerx, clock_centery)
 
 	-- Calculate coordinates for end of minutes hand.
 	point = (math.pi / 180) * msec_degs
-	x = 0 + radius * (math.sin (point))
-	y = 0 - radius * (math.cos (point))
+	x = 0 + radius * (math.sin(point))
+	y = 0 - radius * (math.cos(point))
 
 	-- Describe the line we will draw.
-	cairo_line_to (cr, clock_centerx + x, clock_centery + y)
+	cairo_line_to(cr, clock_centerx + x, clock_centery + y)
 
 	-- Set up line attributes and draw line.
-	cairo_set_line_width (cr, mh_width)
-	cairo_set_source_rgba (cr, mhr, mhg, mhb, mha)
-	cairo_set_line_cap  (cr, mh_cap)
-	cairo_stroke (cr)
+	cairo_set_line_width(cr, mh_width)
+	cairo_set_source_rgba(cr, mhr, mhg, mhb, mha)
+	cairo_set_line_cap(cr, mh_cap)
+	cairo_stroke(cr)
 
-	-- Draw seconds hand 
+	-- Draw seconds hand
 	-- Calculate degrees for the hand each second.
 	sec_degs = seconds * 6
 
@@ -758,24 +767,24 @@ function conky_main ()
 	radius = sh_length
 
 	-- Set our starting line coordinates, the center of the circle.
-	cairo_move_to (cr, clock_centerx, clock_centery)
+	cairo_move_to(cr, clock_centerx, clock_centery)
 
 	-- Calculate coordinates for end of seconds hand.
 	point = (math.pi / 180) * sec_degs
-	x = 0 + radius * (math.sin (point))
-	y = 0 - radius * (math.cos (point))
+	x = 0 + radius * (math.sin(point))
+	y = 0 - radius * (math.cos(point))
 
 	-- Describe the line we will draw.
-	cairo_line_to (cr, clock_centerx + x, clock_centery + y)
+	cairo_line_to(cr, clock_centerx + x, clock_centery + y)
 
 	-- Set up line attributes.
-	cairo_set_line_width (cr, sh_width)
-	cairo_set_source_rgba (cr, shr, shg, shb, sha)
-	cairo_set_line_cap  (cr, sh_cap)
-	cairo_stroke (cr)
+	cairo_set_line_width(cr, sh_width)
+	cairo_set_source_rgba(cr, shr, shg, shb, sha)
+	cairo_set_line_cap(cr, sh_cap)
+	cairo_stroke(cr)
 
-	Cairo_destroy (cr)
-	cairo_surface_destroy (cs)
+	Cairo_destroy(cr)
+	cairo_surface_destroy(cs)
 	cr = nil
 end
 ```
@@ -784,7 +793,7 @@ end
 
 I'm not using the `if updates > 5` check, as I'm not anticipating using
 `conky_parse ("${cpu}")` in this script. So when you run the script the
-clock will pop up immediately as Conky starts. 
+clock will pop up immediately as Conky starts.
 
 **Also**, I've changed the code around a little bit. Instead of having
 multiple lines getting the data for minutes and seconds, I pulled

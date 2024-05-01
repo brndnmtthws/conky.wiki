@@ -16,7 +16,7 @@ want to learn Lua itself.
 
 # i: How does a Lua script work?
 
-In Conky there are several Lua-related settings and objects. 
+In Conky there are several Lua-related settings and objects.
 Two of them are necessary for a Lua script to work:
 
 ```lua
@@ -30,12 +30,13 @@ have an example conky.conf in /etc/conky/conky.conf.
 
 The value of `lua_load` is the location of the script you will write.
 So `lua_load = '/home/username/scripts/script.lua'` means Conky will
-load that script at runtime. 
+load that script at runtime.
 
 The second line, `lua_draw_hook_xxx` tells Conky
-which function to run from the Lua script that was loaded.  Please note 
+which function to run from the Lua script that was loaded.  Please note
 there are two kinds of `lua_draw_hook`s:
-* `lua_draw_hook_pre`: loads your function *before any* drawing to Conky's window 
+
+* `lua_draw_hook_pre`: loads your function *before any* drawing to Conky's window
 * `lua_draw_hook_post`: loads your function *after drawing* to Conky's window
 Most Conky users call their main function, guess what? `main`
 
@@ -44,35 +45,42 @@ Most Conky users call their main function, guess what? `main`
 ---
 
 A bare-bones Lua script for use in Conky might look like this.
+
 ```lua
 -- This is a lua script for use in Conky.
-require 'cairo'
+require("cairo")
+require("cairo_xlib")
 
-function conky_main ()
-    if conky_window == nil then
-        return
-    end
-    local cs = cairo_xlib_surface_create (conky_window.display,
-                                         conky_window.drawable,
-                                         conky_window.visual,
-                                         conky_window.width,
-                                         conky_window.height)
-    cr = cairo_create (cs)
-    local updates = tonumber (conky_parse ('${updates}'))
-    if updates > 5 then
-        print ("conky_main counted >5 updates to its window")
-    end
-    cairo_destroy (cr)
-    cairo_surface_destroy (cs)
-    cr = nil
+function conky_main()
+	if conky_window == nil then
+		return
+	end
+	local cs = cairo_xlib_surface_create(
+		conky_window.display,
+		conky_window.drawable,
+		conky_window.visual,
+		conky_window.width,
+		conky_window.height
+	)
+	cr = cairo_create(cs)
+	local updates = tonumber(conky_parse("${updates}"))
+	if updates > 5 then
+		print("conky_main counted >5 updates to its window")
+	end
+	cairo_destroy(cr)
+	cairo_surface_destroy(cs)
+	cr = nil
 end
 ```
-To test this lua script add these lines into Conky configuration file inside the 
+
+To test this lua script add these lines into Conky configuration file inside the
 `conky.config = { ... }` section:
-```
+
+```lua
 lua_load = "/path/to/luascript",
-lua_draw_hook_post = "main"
+lua_draw_hook_post = "main",
 ```
+
 ---
 
 Line by line we have:
@@ -89,23 +97,25 @@ with `]]` like so:
 and it can span multiple
 lines until you end it with ]]
 ```
+
 ---
 
 Next we have:
 
-```lua 
-require 'cairo'
+```lua
+require("cairo")
+require("cairo_xlib")
 ```
 
 This line loads `cairo`, which is a popular graphics library designed
 to draw graphical vectors to a screen. We use them in Conky to write
 anything (text, drawings, etc) via Lua scripts. Have a look at the
 [Cairo samples](https://cairographics.org/samples/) for usage
-examples.
-
+examples. We also need to separately load `cairo_xlib` to draw to the Conky
+window with Xlib.
 
 ```lua
-function conky_main ()
+function conky_main()
 ```
 
 This is our main function and the one we will set in our conky.conf file for
@@ -119,14 +129,17 @@ The next lines are standard setup lines and are ONLY required for the
 main function that will be called in the conky.conf:
 
 ```lua
-if conky_window == nil then
-	return
-end
-local cs = cairo_xlib_surface_create ( conky_window.display,										conky_window.drawable,
-conky_window.visual,
-conky_window.width,
-										conky_window.height)
-cr = cairo_create (cs)
+	if conky_window == nil then
+		return
+	end
+	local cs = cairo_xlib_surface_create(
+		conky_window.display,
+		conky_window.drawable,
+		conky_window.visual,
+		conky_window.width,
+		conky_window.height
+	)
+	cr = cairo_create(cs)
 ```
 
 The first three lines give a taste of Lua syntax. There are no brackets
@@ -139,11 +152,12 @@ In this case the surface will be the Conky window itself.
 
 ---
 Lua scripts can also make use of Conky objects:
+
 ```lua
-    local updates = tonumber (conky_parse ('${updates}'))
-    if updates > 5 then
-        print ("conky_main counted >5 updates to its window")
-    end
+	local updates = tonumber(conky_parse("${updates}"))
+	if updates > 5 then
+		print("conky_main counted >5 updates to its window")
+	end
 ```
 
 The function `conky_parse` does what it says it does: it parses a Conky object into our
@@ -157,7 +171,7 @@ seconds, if 2, it will take 2*5=10, and so on.
 **NOTE:** The print function prints to the terminal, not the Conky
 window, which makes it useful as a debugging tool. You can use `print`
 to check what your Lua script is really doing by executing your
-conky.conf in the terminal, like `conky -c [conky.conf]` and looking at 
+conky.conf in the terminal, like `conky -c [conky.conf]` and looking at
 the output in the terminal.
 
 In the next tutorial we will see how to print to the Conky Window.
@@ -178,21 +192,24 @@ cpu = conky_parse ("${cpu}")
 memory = conky_parse ("${memperc}")
 home_used = conky_parse ("${fs_used /home}")
 ```
+
 You can even use things like `if_` objects from Conky using `conky_parse`,
 which can be useful as switches:
 
 ```lua
 internet = conky_parse ("${if_up wlan0}1${else}0${endif}")
 ```
+
 Now `internet` will have a value of 1 or 0 depending on the outcome of `if_up`.
 
 ---
 
 Then we come to closing out the function
+
 ```lua
-cairo_destroy (cr)
-cairo_surface_destroy (cs)
-cr = nil
+	cairo_destroy(cr)
+	cairo_surface_destroy(cs)
+	cr = nil
 ```
 
 These lines do some cleanup. One thing that Lua can do is to eat up

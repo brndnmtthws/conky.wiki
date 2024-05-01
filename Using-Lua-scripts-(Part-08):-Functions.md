@@ -6,27 +6,33 @@ and the entire Lua script might look something like this:
 ```lua
 --[[This Lua script draws vertical bar indicators]]
 
-require 'cairo'
+require("cairo")
+require("cairo_xlib")
 
-function conky_main ()
-	if conky_window == nil then return end
+function conky_main()
+	if conky_window == nil then
+		return
+	end
 
-	local cs = cairo_xlib_surface_create (conky_window.display,
-			conky_window.drawable, conky_window.visual, conky_window.width,
-			conky_window.height)
+	local cs = cairo_xlib_surface_create(
+		conky_window.display,
+		conky_window.drawable,
+		conky_window.visual,
+		conky_window.width,
+		conky_window.height
+	)
 
-	cr = cairo_create (cs)
+	cr = cairo_create(cs)
 
-	local updates = tonumber (conky_parse ('${updates}'))
+	local updates = tonumber(conky_parse("${updates}"))
 
 	if updates > 5 then
-
 		-- SETTINGS FOR INDICATOR BAR
 		bar_bottom_left_x = 100
 		bar_bottom_left_y = 100
 		bar_width = 30
 		bar_height = 100
-		bar_value = tonumber (conky_parse ("${cpu}"))
+		bar_value = tonumber(conky_parse("${cpu}"))
 		bar_max_value = 100
 
 		-- Set bar background colors, 0.5, 0.5, 0.5, 1 = fully opaque grey.
@@ -69,44 +75,38 @@ function conky_main ()
 
 		-- Draw bar.
 		-- Draw background.
-		cairo_set_source_rgba (cr, bar_bg_red, bar_bg_green, bar_bg_blue,
-			bar_bg_alpha)
-		cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y,
-			bar_width, -bar_height)
-		cairo_fill (cr)
+		cairo_set_source_rgba(cr, bar_bg_red, bar_bg_green, bar_bg_blue, bar_bg_alpha)
+		cairo_rectangle(cr, bar_bottom_left_x, bar_bottom_left_y, bar_width, -bar_height)
+		cairo_fill(cr)
 		-- Draw indicator.
 		if bar_value >= alarm_value then -- ie if value is greater or equal to 50.
-			cairo_set_source_rgba (cr, ar, ag, ab, aa) -- Yellow.
+			cairo_set_source_rgba(cr, ar, ag, ab, aa) -- Yellow.
 		elseif bar_value >= mid_value then -- if bar_value is greater or equal to 80
-			cairo_set_source_rgba (cr, mr, mg, mb, ma) -- Red.
+			cairo_set_source_rgba(cr, mr, mg, mb, ma) -- Red.
 		else
-			cairo_set_source_rgba (cr, lr, lg, lb, la) -- Green.
+			cairo_set_source_rgba(cr, lr, lg, lb, la) -- Green.
 		end
 		scale = bar_height / bar_max_value
 		indicator_height = scale * bar_value
-		cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y, bar_width,
-			-indicator_height)
-		cairo_fill (cr)
+		cairo_rectangle(cr, bar_bottom_left_x, bar_bottom_left_y, bar_width, -indicator_height)
+		cairo_fill(cr)
 		-- Draw border.
-		cairo_set_source_rgba (cr, border_red, border_green, border_blue,
-			border_alpha)
-		cairo_set_line_width (cr, border_width)
-		border_bottom_left_x = bar_bottom_left_x-(border_width / 2)
-		border_bottom_left_y = bar_bottom_left_y+(border_width / 2)
+		cairo_set_source_rgba(cr, border_red, border_green, border_blue, border_alpha)
+		cairo_set_line_width(cr, border_width)
+		border_bottom_left_x = bar_bottom_left_x - (border_width / 2)
+		border_bottom_left_y = bar_bottom_left_y + (border_width / 2)
 		brec_width = bar_width + border_width
 
 		-- Remember that we need to make this value negative at some point because
 		-- we are drawing up.
-		brec_height = bar_height + border_width 
-		cairo_rectangle (cr, border_bottom_left_x, border_bottom_left_y,
-			brec_width, -brec_height)
-		cairo_stroke (cr)
+		brec_height = bar_height + border_width
+		cairo_rectangle(cr, border_bottom_left_x, border_bottom_left_y, brec_width, -brec_height)
+		cairo_stroke(cr)
 	end
 
-	cairo_destroy (cr)
-	cairo_surface_destroy (cs)
+	cairo_destroy(cr)
+	cairo_surface_destroy(cs)
 	cr = nil
-
 end
 ```
 
@@ -277,15 +277,15 @@ and paste it into the `indicator_bar` function.
 Once separated, the code would look something like this:
 
 ```lua
-function conky_main ()
+function conky_main()
 	-- *Setup lines*
 
 	-- SETTINGS FOR INDICATOR BAR
-	bar_bottom_left_x= 100
-	bar_bottom_left_y= 100
-	bar_width= 30
-	bar_height= 100
-	bar_value = tonumber (conky_parse ("${cpu}"))
+	bar_bottom_left_x = 100
+	bar_bottom_left_y = 100
+	bar_width = 30
+	bar_height = 100
+	bar_value = tonumber(conky_parse("${cpu}"))
 	bar_max_value = 100
 
 	-- Set bar background colors, 0.5, 0.5, 0.5, 1 = fully opaque grey.
@@ -316,7 +316,7 @@ function conky_main ()
 	lr, lg, lb, la = 0, 1, 0, 1
 
 	-- Set "mid" cpu usage color, between 50 and 79 - 1, 1, 0, 1 = fully
-	-- 		opaque yellow. 
+	-- 		opaque yellow.
 	mr, mg, mb, ma = 1, 1, 0, 1
 
 	-- Set alarm value, this is the value at which bar color will change.
@@ -328,41 +328,35 @@ function conky_main ()
 	-- End of settings.
 end
 
-
-function indicator_bar ()
-
+function indicator_bar()
 	-- Draw bar.
 	-- Draw background.
-	cairo_set_source_rgba (cr, bar_bg_red, bar_bg_green, bar_bg_blue,
-			bar_bg_alpha)
-	cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y, bar_width,
-			-bar_height)
-	cairo_fill (cr)
+	cairo_set_source_rgba(cr, bar_bg_red, bar_bg_green, bar_bg_blue, bar_bg_alpha)
+	cairo_rectangle(cr, bar_bottom_left_x, bar_bottom_left_y, bar_width, -bar_height)
+	cairo_fill(cr)
 
 	-- Draw indicator.
 	if bar_value >= alarm_value then -- ie if value is greater or equal to 50.
-		cairo_set_source_rgba (cr, ar, ag, ab, aa)-- Yellow.
-	elseif bar_value >= mid_value then 	-- ie if bar_value is greater or equal
-										-- 		to 80.
-		cairo_set_source_rgba (cr, mr, mg, mb, ma) -- Red.
+		cairo_set_source_rgba(cr, ar, ag, ab, aa) -- Yellow.
+	elseif bar_value >= mid_value then -- ie if bar_value is greater or equal
+		-- 		to 80.
+		cairo_set_source_rgba(cr, mr, mg, mb, ma) -- Red.
 	else
-		cairo_set_source_rgba (cr, lr, lg, lb, la) -- Green.
+		cairo_set_source_rgba(cr, lr, lg, lb, la) -- Green.
 	end
 
 	scale = bar_height / bar_max_value
 	indicator_height = scale * bar_value
 
-	cairo_rectangle (cr, bar_bottom_left_x, bar_bottom_left_y,
-			bar_width, -indicator_height)
+	cairo_rectangle(cr, bar_bottom_left_x, bar_bottom_left_y, bar_width, -indicator_height)
 
-	cairo_fill (cr)
+	cairo_fill(cr)
 
 	-- Draw border.
 
-	cairo_set_source_rgba (cr, border_red, border_green, border_blue,
-			border_alpha)
+	cairo_set_source_rgba(cr, border_red, border_green, border_blue, border_alpha)
 
-	cairo_set_line_width (cr, border_width)
+	cairo_set_line_width(cr, border_width)
 	border_bottom_left_x = bar_bottom_left_x - (border_width / 2)
 	border_bottom_left_y = bar_bottom_left_y + (border_width / 2)
 	brec_width = bar_width + border_width
@@ -370,10 +364,9 @@ function indicator_bar ()
 	-- Remember that we need to make this value negative at some point because
 	-- we are drawing up.
 	brec_height = bar_height + border_width
-	cairo_rectangle (cr, border_bottom_left_x, border_bottom_left_y,
-			brec_width,-brec_height)
-	cairo_stroke (cr)
-end 
+	cairo_rectangle(cr, border_bottom_left_x, border_bottom_left_y, brec_width, -brec_height)
+	cairo_stroke(cr)
+end
 ```
 
 The next thing is to think about how we get the settings information
@@ -434,7 +427,7 @@ indicator_bar (bar_bottom_left_x, bar_bottom_left_y, bar_width, bar_height,
 **NOTE**: when sending the information in the function call above
 there are several ways we can go about it:
 
-*  We can input our values directly into the function call like so:
+* We can input our values directly into the function call like so:
    `indicator_bar (100, 100, 30, 100, tonumber (conky_parse
    ("${cpu}")), 100, 0.5, 0.5, 0.5, 1, 1, 0, 1, 1, 1, 10, 50, 0, 1, 0,
    1, 1, 1, 0, 1, 80, 1, 0, 0, 1)`.
@@ -442,7 +435,7 @@ there are several ways we can go about it:
 It takes the first string in its "string list" (the list inside the
 curly brackets following the function's name) and sets that string to
 the value of the first thing in the "received list", which is the list
-of values received from the function call: `bar_bottom_left_x = 100 `.
+of values received from the function call: `bar_bottom_left_x = 100`.
 
 Then it sets each subsequent string in its "string list" to each
 subsequent value the "received list" next, 2nd entry in "string list"

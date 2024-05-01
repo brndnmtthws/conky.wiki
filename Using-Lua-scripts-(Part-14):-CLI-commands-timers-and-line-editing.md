@@ -96,29 +96,38 @@ restart after saving the conky.conf).  To get around this we have to
 think about how the Lua script is being run by the conky.conf.
 
 A simple example Lua script
+
 ```lua
-require 'cairo'
+require("cairo")
+require("cairo_xlib")
 
-print ("This is outside of the function")
+print("This is outside of the function")
 
-function conky_main ()
-	if conky_window == nil then return end
+function conky_main()
+	if conky_window == nil then
+		return
+	end
 
-	local cs = cairo_xlib_surface_create (conky_window.display,
-			conky_window.drawable, conky_window.visual, conky_window.width,
-			conky_window.height)
+	local cs = cairo_xlib_surface_create(
+		conky_window.display,
+		conky_window.drawable,
+		conky_window.visual,
+		conky_window.width,
+		conky_window.height
+	)
 
-	cr = cairo_create (cs)
+	cr = cairo_create(cs)
 	--
-	print ("This is inside the function")
+	print("This is inside the function")
 	--
-	cairo_destroy (cr)
-	cairo_surface_destroy (cs)
+	cairo_destroy(cr)
+	cairo_surface_destroy(cs)
 	cr = nil
 end
 ```
 
 Run that code in the Conky.conf like this:
+
 ```lua
 conky.config = {
 	-- Conky settings above.
@@ -160,31 +169,39 @@ inside the function" repeated every Conky cycle.
 We can use this to our advantage to activate Lua code on Conky start
 
 **NOTE**: this feature can be used for lots of other things too.
+
 ```lua
-require 'cairo'
+require("cairo")
+require("cairo_xlib")
 
 conky_start = 1
 
-function conky_main ()
-	if conky_window == nil then return end
+function conky_main()
+	if conky_window == nil then
+		return
+	end
 
-	local cs = cairo_xlib_surface_create (conky_window.display,
-			conky_window.drawable, conky_window.visual, conky_window.width,
-			conky_window.height)
+	local cs = cairo_xlib_surface_create(
+		conky_window.display,
+		conky_window.drawable,
+		conky_window.visual,
+		conky_window.width,
+		conky_window.height
+	)
 
-	cr = cairo_create (cs)
+	cr = cairo_create(cs)
 
-	updates = tonumber (conky_parse ("${updates}"))
+	updates = tonumber(conky_parse("${updates}"))
 	interval = 10
 	timer = (updates % interval)
 	if timer == 0 or conky_start == 1 then
-		print ("update number= "..updates)
-		print ("You will see this at Conky start and then at 10 cycle intervals")
+		print("update number= " .. updates)
+		print("You will see this at Conky start and then at 10 cycle intervals")
 		conky_start = nil
 	end
 
-	cairo_destroy (cr)
-	cairo_surface_destroy (cs)
+	cairo_destroy(cr)
+	cairo_surface_destroy(cs)
 	cr = nil
 end
 ```
@@ -335,7 +352,7 @@ complement of the class, eg `%U` represents everything except
 uppercase letters, `%D` represents everything except digits.
 
 There are some "magic characters" (such as %) that have special
-meanings. These are: `^ $ ( ) % . [ ] * + - ? `
+meanings. These are: `^ $ ( ) % . [ ] * + - ?`
 
 If you want to use those in a pattern (as themselves) you must precede
 them by a `%` symbol, eg. %% would match a single %.
@@ -756,6 +773,7 @@ Indefinite Hang on Reboot/Shutdown
 ```
 
 These lines ...
+
 ```
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
