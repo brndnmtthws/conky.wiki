@@ -24,3 +24,4 @@
     14) [CLI commands timers and line editing](./Using-Lua-scripts-(Part-14)%3A-CLI-commands-timers-and-line-editing)
     15) [Mouse events](./Mouse-Events)
 - [Contributing](./Contributing)
+- [Issue Reporting](./Issue-reporting-instructions)
