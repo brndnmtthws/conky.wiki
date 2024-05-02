@@ -2,7 +2,7 @@ Some issues are easy to identify and fix, but in a lot of cases the fault in the
 
 ## Performance issues
 
-- Make sure you have `git`, `cmake` and `valgrind` installed (I think you might just need to install valgrind)
+- Make sure you have `valgrind` installed, as well as other needed [build dependencies](https://github.com/brndnmtthws/conky/wiki/Installation#compiling-from-source).
 - Clone conky with `git clone https://github.com/brndnmtthws/conky.git conky-perf-debugging`
 - Enter temporary build directory: `cd conky-perf-debugging`
 - Configure project: `cmake -S . -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo --fresh`
