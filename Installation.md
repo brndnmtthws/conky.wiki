@@ -52,7 +52,7 @@ Conky makes use CMake, ensure it's installed on your system.
 You'll need the following development packages if you keep the default CMake configuration:
 
 ```bash
-apt-get install cmake libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev libxft-dev libxinerama-dev libxml2-dev libxext-dev libcurl4-openssl-dev liblua5.3-dev
+apt-get install cmake libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev libxft-dev libxinerama-dev libxml2-dev libxext-dev libcurl4-openssl-dev liblua5.3-dev gperf
 ```
 
 **NOTES:**
