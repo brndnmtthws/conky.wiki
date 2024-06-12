@@ -66,7 +66,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
 ### Widgets dock
-![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.gif)
+![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.jpg)
 * sidebar conky configuration: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [temperatures panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebarPanel)
 * other conky configuration: [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system), [music player](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/musicPlayer), [torrents + package updates](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
