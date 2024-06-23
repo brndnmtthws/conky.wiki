@@ -42,7 +42,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Compact dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/compact.jpg)
-* conky sidebar configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph), [temperature](https://github.com/ernesto1/monochrome/blob/master/compact/temperature)
+* left conky sidebar configurations: [sidebar](https://github.com/ernesto1/monochrome/blob/master/compact/sidebar), [memoryGraph](https://github.com/ernesto1/monochrome/blob/master/compact/memoryGraph), [temperature](https://github.com/ernesto1/monochrome/blob/master/compact/temperature)
 * right sidebar configuration: [applications](https://github.com/ernesto1/monochrome/blob/master/compact/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 
@@ -67,8 +67,8 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Widgets dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.jpg)
-* sidebar conky configuration: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [temperatures panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebarPanel)
-* other conky configuration: [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system), [music player](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/musicPlayer), [torrents + package updates](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/applications)
+* left sidebar conky configuration: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [temperatures panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebarPanel), [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system)
+* right sidebar conky configuration: [applications](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
 * fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
 
