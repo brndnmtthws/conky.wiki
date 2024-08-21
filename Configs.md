@@ -67,10 +67,10 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### Widgets dock
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets-dock.jpg)
-* left sidebar conky configuration: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [temperatures panel](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebarPanel), [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system)
+* left sidebar conky configuration: [sidebar](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/sidebar), [temperatures](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/temperature), [system](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/system)
 * right sidebar conky configuration: [applications](https://github.com/ernesto1/monochrome/blob/master/widgets-dock/applications)
 * [github repository](https://github.com/ernesto1/monochrome) for images and supporting scripts
-* fonts: [Promenade de la Croisette](https://www.fontspace.com/promenade-de-la-croisette-font-f23769), Noto Sans CJK JP Thin
+* fonts: Noto Sans CJK JP Thin
 
 ### Widgets
 ![screenshot](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/widgets.jpg)
