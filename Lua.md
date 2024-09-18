@@ -33,7 +33,7 @@ by spaces.
 
 You can load multiple scripts, just make sure the `conky_` functions within the
 Lua scripts have a unique name. Do you want to get started? See [Lua
-Tutorial](./Using-Lua-scripts-in-conky-(Part-01):-How-does-a-lua-script-work).
+Tutorial](./Using-Lua-scripts-(Part-01)%3A-How-does-a-lua-script-work).
 
 ## Tips and Tricks
 
