@@ -86,7 +86,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [conky.conf](https://gist.github.com/jdromero88/0ff146c55061d42cc59d4d7e4636fb60)
 
 ### Conky Simple Clock
-![screenshot](https://user-images.githubusercontent.com/67067737/135631645-85322557-e248-4d97-8371-910aae7ccf00.png)
+![screenshot](https://user-images.githubusercontent.com/67067737/135631645-85322557248-4d97-8371-910aae7ccf00.png)
 * [GitHub repo](https://github.com/DawidWK/conky-simple-clock)
 
 ### Custom Conky
@@ -104,7 +104,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 
 ### justLearning2
 [![screenshot](https://user-images.githubusercontent.com/10855264/32119467-33bf58ec-bb0a-11e7-8288-e6751e6d3588.png)](https://user-images.githubusercontent.com/10855264/32119507-59b6e9de-bb0a-11e7-96d5-710da3584fa6.png)
-[![screenshot](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f-e8a3749bb24c.png)](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f-e8a3749bb24c.png)
+[![screenshot](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f-e8a3749bb24c.png)](https://user-images.githubusercontent.com/10855264/32120723-9085ac3a-bb0e-11e7-8f3f8a3749bb24c.png)
 * [4k orange conky.conf](https://gist.github.com/anonymous/fa08c4e430e5ef8db76e5c78c77211a6#file-conkyrc_orange_4k)
 * [4k orange script.lua](https://gist.github.com/anonymous/fa08c4e430e5ef8db76e5c78c77211a6#file-conky_orange_4k-lua)
 
@@ -184,6 +184,17 @@ Kind of based on [severindupouy's config](https://github.com/severindupouy/conky
 
 ![screenshot](https://github.com/ChrisPVille/aux-display/raw/main/example.png)
 * [Github repo](https://github.com/ChrisPVille/aux-display)
+
+### JayBeeDe's Conky config
+
+- 100% lua
+- all static informations are only loaded once at conky startup
+- internet-dependent caching of information
+- modular: everything is configurable in configuration file without editing lua code
+- is a good starting point for a new config
+
+![screenshot](https://github.com/JayBeeDe/conky-config/raw/main/screenshot.png)
+* [Github repo](https://github.com/JayBeeDe/conky-config)
 
 ## Contributed configs (old conkyrc format)
 
