@@ -89,6 +89,8 @@ conky.config = {
 }
 ```
 
+Window type of `normal` is required because XFCE uses a [`xfdesktop`](https://github.com/xfce-mirror/xfdesktop) [desktop](https://github.com/xfce-mirror/xfdesktop/blob/ce658d2dfca23c1a9816b82135b5017af4d9b763/src/xfce-desktop.c#L554) window to show the background, so using the same type might cause conky to get layered behind it.
+
 By changing `own_window_argb_value`, you can alter the transparency. This does
 not offer click through behaviour (icons behind conky windows can not be
 selected/opened). To enable this feature your have to build conky with build
