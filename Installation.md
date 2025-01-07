@@ -47,7 +47,7 @@ nix-env -i conky
 
 ## Compiling from source
 
-Conky makes use CMake, ensure it's installed on your system.
+Conky uses [CMake](https://cmake.org/) to simplify otherwise very complicated build process and configuration, ensure it's installed on your system.
 
 You'll need the following development packages if you keep the default CMake configuration:
 
