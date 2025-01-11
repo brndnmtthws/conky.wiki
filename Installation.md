@@ -55,7 +55,7 @@ You'll need the following development packages if you keep the default CMake con
 apt-get install cmake libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev libxft-dev libxinerama-dev libxml2-dev libxext-dev libcurl4-openssl-dev liblua5.3-dev gperf
 ```
 
-If you get errors saying some dependency is missing, search for "<distro name> <dependency> package" using your search engine of choice. For [debian based distros](https://upload.wikimedia.org/wikipedia/commons/a/ad/2023_Linux_Distributions_Timeline.svg) such as Ubuntu, it's common that these development dependencies have a `-dev` suffix as you can see above, so narrow down your search by looking up "<distro name> <distro version> <dependency> dev package" instead. It's very likely the first result that pops up will be the thing you need to install using your package manager.
+If you get errors saying some dependency is missing, search for "<distro name> <dependency> package" using your search engine of choice. For [debian based distros](https://upload.wikimedia.org/wikipedia/commons/a/ad/2023_Linux_Distributions_Timeline.svg) such as Ubuntu, it's common for these development dependencies to have a `-dev` suffix as you can see above, so narrow down your search by looking up "<distro name> <distro version> <dependency> dev package" instead. It's very likely the first result that pops up will be the thing you need to install using your package manager.
 
 **NOTES:**
 
@@ -80,7 +80,7 @@ From project root directory (i.e. not the `build` directory), you can use:
 cmake-gui -S . -B build --fresh
 ```
 
-This command will generate appropriate make files (and the `build` directory that contains them) that should work well for your system. In some cases you might get errors or warnings - read though those as they are intended for non-developers who aren't familiar with the project and should help you resolve most issues that can arise in this phase. In most cases they will either tell you you're missing some build dependency, have a version of the dependency that's too old, or warn you when you're doing something wrong. If your terminal (emulator) supports colors, they will be colored red and yellow (respectively). The produced output is quite verbose to make it easier for others to help you if you run into issues, so just look out for errors and warnings (there should generally be none).
+This command will generate appropriate make files (and the `build` directory that contains them) that should work well for your system. In some cases you might get **errors or warnings** - **pay attention to those** as they are intended for non-developers who aren't familiar with the project and should help you resolve most issues that can arise in this phase. In most cases they will either tell you you're missing some build dependency, have a version of the dependency that's too old, or warn you when you're doing something wrong. If your terminal (emulator) supports colors, they will be colored red and yellow (respectively). The produced output is quite verbose to make it easier for others to help you if you run into issues, so just look out for errors and warnings (there should generally be none).
 
 <details>
 <summary>You can specify configuration flags in advance</summary>
@@ -92,7 +92,6 @@ You can list all available build options with descriptions in advance by running
 </details>
 
 The `--fresh` flag is used to reset any previous configuration, 
-
 
 <details>
 <summary>Alternatively, you can make the build directory yourself and then after entering it use a relative path to source tree</summary>
@@ -107,7 +106,7 @@ cmake-gui .. --fresh
 
 See ["Generate a Project Buildsystem"](https://cmake.org/cmake/help/latest/manual/cmake.1.html#generate-a-project-buildsystem) section of CMake manual for a more in-depth explanation of this step, there's a dozen ways you can run it, but running the first command from the project root is probably the simplest option.
 
-After that's done, you can always perform additional tweaks to the build options with `cmake-gui build` (or `cmake-gui .` from the build directory). You can do this even after building the executable, but you'll need to re-build (and re-install) it.
+After that's done, you can always go back and perform **additional tuning of build options** with `cmake-gui build` (or `cmake-gui .` from the build directory). You can do this even after building the executable, but you'll need to re-build (and re-install) it.
 
 Having a separate build directory is a good practice because just deleting that one directory leaves you with a fresh project you can update with git when the need arises. It also allows you to create multiple flavors of conky in differently named build directories - you can substitute `build` with `conky_cli`, `conky_wayland` or `conky_x11`; just keep in mind you'll still need to tweak the appropriate flags to achieve wanted functionality for each binary, build directory name is not used/recognized/important.
 
