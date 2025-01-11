@@ -105,7 +105,7 @@ cmake-gui .. --fresh
 
 </details>
 
-See [CMake documentation](https://cmake.org/cmake/help/latest/manual/cmake.1.html#generate-a-project-buildsystem) for a more in-depth explanation of this step, there's a dozen ways you can run it, but running the first command from the project root is probably the simplest option.
+See ["Generate a Project Buildsystem"](https://cmake.org/cmake/help/latest/manual/cmake.1.html#generate-a-project-buildsystem) section of CMake manual for a more in-depth explanation of this step, there's a dozen ways you can run it, but running the first command from the project root is probably the simplest option.
 
 After that's done, you can always perform additional tweaks to the build options with `cmake-gui build` (or `cmake-gui .` from the build directory). You can do this even after building the executable, but you'll need to re-build (and re-install) it.
 
@@ -132,8 +132,6 @@ cmake --build
 
 If you did the build for debugging purposes, you can now run conky with `./build/src/conky` without installing it.
 Otherwise, see the following section.
-
-If you get stuck, take a look at ["Generate a Project Buildsystem"](https://cmake.org/cmake/help/latest/manual/cmake.1.html#generate-a-project-buildsystem) section of CMake manual, it contains a lot more in-depth examples.
 
 ### Installation
 
