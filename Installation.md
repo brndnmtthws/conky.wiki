@@ -55,51 +55,102 @@ You'll need the following development packages if you keep the default CMake con
 apt-get install cmake libimlib2-dev libncurses5-dev libx11-dev libxdamage-dev libxft-dev libxinerama-dev libxml2-dev libxext-dev libcurl4-openssl-dev liblua5.3-dev gperf
 ```
 
+If you get errors saying some dependency is missing, search for "<distro name> <dependency> package" using your search engine of choice. For [debian based distros](https://upload.wikimedia.org/wikipedia/commons/a/ad/2023_Linux_Distributions_Timeline.svg) such as Ubuntu, it's common that these development dependencies have a `-dev` suffix as you can see above, so narrow down your search by looking up "<distro name> <distro version> <dependency> dev package" instead. It's very likely the first result that pops up will be the thing you need to install using your package manager.
+
 **NOTES:**
 
-- Used version of CMake must support C++17, which means it must be >=3.8.
+- Targeted version of CMake is usually at least a year old one, so you don't need to worry about that. If you get a warning that your CMake version is too old, look up how to install a newer version of CMake for your linux distribution.
 - Specific libcurl4-*-dev package that will be required will depend on what flavor of libcurl you have installed (openssl is the default).
 
 ### Generating make files
 
-However you choose to configure conky build flags, you'll be able to see their description by hovering in GUI or while they're selected in ncurses TUI. You may also want to list all options with descriptions in advance and you can do so using `cmake -LH -S . -B build`.
+If you're new to building projects with CMake, take 10min to read through its [introduction](https://cmake.org/cmake/help/latest/manual/cmake.1.html#introduction-to-cmake-buildsystems) which explains the core concepts well. That's all you'll need to understand.
 
-You can use GUI to configure different build options:
+However you choose to configure conky build flags, you'll be able to see their description by hovering in GUI or while they're selected in ncurses TUI. You'll be able to configure the project even after initial configuration step, so you don't need to worry about getting things perfect on the first try.
 
+You can choose between `cmake`, `ccmake` and `cmake-gui` for generating the [build tree](https://cmake.org/cmake/help/latest/manual/cmake.1.html#introduction-to-cmake-buildsystems).
+- `cmake` does things without interactive configuration
+- `ccmake` allows configuration from a terminal TUI
+- `cmake-gui` allows configuration from a graphical user interface
+
+This section will use `cmake-gui` as it's most beginner friendly, but you can substitute it with your preference.
+
+From project root directory (i.e. not the `build` directory), you can use:
 ```bash
 cmake-gui -S . -B build --fresh
 ```
 
-Or **alternatively**, you can use an ncurses based TUI:
+This command will generate appropriate make files (and the `build` directory that contains them) that should work well for your system. In some cases you might get errors or warnings - read though those as they are intended for non-developers who aren't familiar with the project and should help you resolve most issues that can arise in this phase. In most cases they will either tell you you're missing some build dependency, have a version of the dependency that's too old, or warn you when you're doing something wrong. If your terminal (emulator) supports colors, they will be colored red and yellow (respectively). The produced output is quite verbose to make it easier for others to help you if you run into issues, so just look out for errors and warnings (there should generally be none).
+
+<details>
+<summary>You can specify configuration flags in advance</summary>
+
+CMake (via all three commands above) allows you to set configuration flags directly using `-D<NAME>=<VALUE>` argument. This is especially useful if you're running the `cmake` command and don't wish to configure the project in a separate step.
+
+You can list all available build options with descriptions in advance by running `cmake -LH -S . -B build | less` in the project root directory (source tree).
+
+</details>
+
+The `--fresh` flag is used to reset any previous configuration, 
+
+
+<details>
+<summary>Alternatively, you can make the build directory yourself and then after entering it use a relative path to source tree</summary>
 
 ```bash
-ccmake -S . -B build --fresh
+mkdir build
+cd build
+cmake-gui .. --fresh
 ```
 
-If you wish you can also generate make files with default options:
+</details>
 
-```bash
-cmake -S . -B build --fresh
-```
+See [CMake documentation](https://cmake.org/cmake/help/latest/manual/cmake.1.html#generate-a-project-buildsystem) for a more in-depth explanation of this step, there's a dozen ways you can run it, but running the first command from the project root is probably the simplest option.
+
+After that's done, you can always perform additional tweaks to the build options with `cmake-gui build` (or `cmake-gui .` from the build directory). You can do this even after building the executable, but you'll need to re-build (and re-install) it.
+
+Having a separate build directory is a good practice because just deleting that one directory leaves you with a fresh project you can update with git when the need arises. It also allows you to create multiple flavors of conky in differently named build directories - you can substitute `build` with `conky_cli`, `conky_wayland` or `conky_x11`; just keep in mind you'll still need to tweak the appropriate flags to achieve wanted functionality for each binary, build directory name is not used/recognized/important.
 
 ### Building the project
 
-To build conky in `build/src` subdirectory, run:
+To build the project, you need to (remain in the project root directory/source tree and) run:
 
 ```bash
 cmake --build build
 ```
+This will produce the `conky` binary in the `build/src` subdirectory.
+
+<details>
+<summary>You can also enter the build directory and run cmake from there</summary>
+
+```bash
+cd build
+cmake --build
+```
+
+</details>
 
 If you did the build for debugging purposes, you can now run conky with `./build/src/conky` without installing it.
 Otherwise, see the following section.
 
+If you get stuck, take a look at ["Generate a Project Buildsystem"](https://cmake.org/cmake/help/latest/manual/cmake.1.html#generate-a-project-buildsystem) section of CMake manual, it contains a lot more in-depth examples.
+
 ### Installation
 
-To install conky on your system, run:
-
+To install conky on your system, you need to (remain in the project root directory/source tree and) run:
 ```bash
 cmake --install build
 ```
+
+<details>
+<summary>You can also enter the build directory and install cmake from there</summary>
+
+```bash
+cd build
+cmake --install
+```
+
+</details>
 
 ### Version \<1.9
 
