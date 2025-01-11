@@ -80,7 +80,7 @@ From project root directory (i.e. not the `build` directory), you can use:
 cmake-gui -S . -B build --fresh
 ```
 
-This command will generate appropriate make files (and the `build` directory that contains them) that should work well for your system. In some cases you might get **errors or warnings** - **pay attention to those** as they are intended for non-developers who aren't familiar with the project and should help you resolve most issues that can arise in this phase. In most cases they will either tell you you're missing some build dependency, have a version of the dependency that's too old, or warn you when you're doing something wrong. If your terminal (emulator) supports colors, they will be colored red and yellow (respectively). The produced output is quite verbose to make it easier for others to help you if you run into issues, so just look out for errors and warnings (there should generally be none).
+This command will generate appropriate make files (and the `build` directory that contains them) that should work well for your system. In some cases you might get **errors or warnings** - **pay attention to those** as they are intended for non-developers who aren't familiar with the project and should help you resolve most issues that can arise in this phase.
 
 <details>
 <summary>You can specify configuration flags in advance</summary>
