@@ -6,7 +6,6 @@ require("cairo_xlib")
 require("rsvg")
 
 function conky_draw_svg_file(path, x, y, w, h)
-  print(path, x, y, w, h)
   if conky_window == nil then
     return
   end
