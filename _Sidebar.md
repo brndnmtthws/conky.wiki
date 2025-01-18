@@ -23,5 +23,6 @@
     13) [Useful functions and code](./Using-Lua-scripts-(Part-13)%3A-Useful-functions-and-code)
     14) [CLI commands timers and line editing](./Using-Lua-scripts-(Part-14)%3A-CLI-commands-timers-and-line-editing)
     15) [Mouse events](./Mouse-Events)
+    16) [Rendering an SVG with librsvg and Cairo](./Rendering-an-SVG-with-librsvg-and-Cairo)
 - [Contributing](./Contributing)
 - [Issue Reporting](./Issue-reporting-instructions)
