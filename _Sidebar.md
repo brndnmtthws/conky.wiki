@@ -9,7 +9,7 @@
 - [Compatibility](./Compatibility)
 - Using Lua scripts
     1) [How does a Lua script work](./Using-Lua-scripts-(Part-01)%3A-How-does-a-lua-script-work)
-    2) [Displaying stuff in conky](./Using-Lua-scripts-(Part-02)%3A-Displaying-stuff-in-conky)
+    2) [Essentials of drawing](./Drawing-from-Lua)
     3) [Drawing lines](./Using-Lua-scripts-(Part-03)%3A-Drawing-lines)
     4) [Drawing rectangles, circles and arcs](./Using-Lua-scripts-(Part-04)%3A-Drawing-rectangles,-circles-and-arcs)
     5) [Making a bar meter and a circle meter](./Using-Lua-scripts-(Part-05)%3A-Making-a-bar-meter-and-a-circle-meter)
