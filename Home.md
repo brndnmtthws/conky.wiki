@@ -20,12 +20,12 @@ Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
 ![Conky](images/conkylogosmall.png)
 
 ### Main
-  * [Installation](wiki/Installation) - Getting **Conky** on your system
-  * [Configurations](wiki/Configurations) - **Conky**'s settings / variables
-  * [Window Configuration](wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
-  * [Configs](wiki/Configs) - Default configs / User-submitted configs
-  * [FAQ](wiki/FAQ) - Frequently Asked Questions
-  * [Lua](wiki/Lua) - **Conky**'s Lua APIs / Tips and tricks
+  * [Installation](https://github.com/brndnmtthws/conky/wiki/Installation) - Getting **Conky** on your system
+  * [Configurations](https://github.com/brndnmtthws/conky/wiki/Configurations) - **Conky**'s settings / variables
+  * [Window Configuration](https://github.com/brndnmtthws/conky/wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
+  * [Configs](https://github.com/brndnmtthws/conky/wiki/Configs) - Default configs / User-submitted configs
+  * [FAQ](https://github.com/brndnmtthws/conky/wiki/FAQ) - Frequently Asked Questions
+  * [Lua](https://github.com/brndnmtthws/conky/wiki/Lua) - **Conky**'s Lua APIs / Tips and tricks
 
 ### Support
   * Open an issue or pull request.
