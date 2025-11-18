@@ -127,6 +127,21 @@ Please, keep the following in mind:
 
 When you're done with making changes, take a look at the resulting diff and see if there's any obvious ways you could reduce its size. Examples of doing this are removing unnecessary includes, functions you wrote but didn't end up using, extra empty lines or variable name changes, etc.
 
+## Style Guide & Naming Conventions
+
+Contributions to Conky code should follow a consistent style. As hinted by the `.clang-format` file, the project follows [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for the most part. There's a lot of discrepancies because large portions of older code come from C, not all accepted PRs were even locally consistent with styling, etc.
+
+Unlike Google style, conky mirrors C++ standard library and Boost when it comes to naming conventions:
+- Classes and Types: `lower_snake_case` (e.g., `my_class`, `input_iterator`)
+- Functions: `lower_snake_case` (e.g., `my_method`, `calculate_value`)
+- Variables: `lower_snake_case` (e.g., `my_variable`, `buffer_index`)
+- Constants and Macros: `UPPER_SNAKE_CASE` (e.g., `MAX_BUFFER_SIZE`, `INT_MAX`)
+- Template Parameters: `PascalCase` (e.g., `InputIterator`).
+
+Rest of the Google Style Guide applies verbatim, so you can refer to it if you're unsure how to style something. It's a very large document and difficult to adhere to consistently - it's not important you follow it to the letter, if something is terribly wrong you'll be asked to fix it before merging, but correct naming and running clang format should be enough in most scenarios.
+
+There are/will be some exceptions made for very specific names, mostly when weird things are done, like assigning a constructor to a global static function. In this example you'd name it using `lower_snake_case` so it appears as if it's a class even though it's a constant, but that's about it - follow the guidelines outlined above for everything else.
+
 ## Request a Review
 
 Conky repository settings require at least one approval in order for you to merge your code. You can request a review from someone specific if you've modified their code - you can see this through git blame and they're also automatically suggested to you by GitHub. Most of the code is reviewed by Brandon (brndnmtthws) as he's the owner of the repo, but it might be a good idea to ask for others to review your code if you aren't completely sure about your changes.
