@@ -137,6 +137,7 @@ Unlike Google style, conky mirrors C++ standard library and Boost when it comes 
 - Variables: `lower_snake_case` (e.g., `my_variable`, `buffer_index`)
 - Constants and Macros: `UPPER_SNAKE_CASE` (e.g., `MAX_BUFFER_SIZE`, `INT_MAX`)
 - Template Parameters: `PascalCase` (e.g., `InputIterator`).
+- File names: `kebab-case.cc/h` (e.g. `my-header.h`, `my-source.cc`)
 
 Rest of the Google Style Guide applies verbatim, so you can refer to it if you're unsure how to style something. It's a very large document and difficult to adhere to consistently - it's not important you follow it to the letter, if something is terribly wrong you'll be asked to fix it before merging, but correct naming and running clang format should be enough in most scenarios.
 
