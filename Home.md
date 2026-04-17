@@ -1,3 +1,5 @@
+![Conky logo](https://raw.githubusercontent.com/brndnmtthws/conky/main/data/logo/conky-logotype-horizontal-violet.png)
+
 **Conky** is a free, light-weight system monitor for X, that displays any kind of
 information on your desktop. Conky is free software and runs in X on Linux and
 BSD. Originally a fork of Torsmo, Conky's torsmo-based code is BSD licensed.
@@ -5,9 +7,9 @@ New code in Conky has been licensed under the GPL 3.0.
 
 Since its inception, Conky has changed significantly from its predecessor,
 while maintaining simplicity and configurability. Conky can display just about
-    anything, either on your root desktop, in its own window. Not only does
-    Conky have many built-in objects, it can also display just about any piece
-    of information by using scripts and other external programs.
+anything, either on your root desktop, in its own window. Not only does
+Conky have many built-in objects, it can also display just about any piece
+of information by using scripts and other external programs.
 
 Although Conky was originally designed for **X**, newer versions can also be used
 in **Wayland** window managers that support [wlr-layer-shell](https://wayland.app/protocols/wlr-layer-shell-unstable-v1) protocol,
@@ -17,15 +19,15 @@ write to **log files**, or display in [**GNU Screen**](Window-Configuration#gnu-
 The name Conky comes from a character in a Canadian TV show [_Trailer
 Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
 
-![Conky](images/conkylogosmall.png)
+![Conky](images/conky_character.png)
 
 ### Main
-  * [Installation](https://github.com/brndnmtthws/conky/wiki/Installation) - Getting **Conky** on your system
-  * [Configurations](https://github.com/brndnmtthws/conky/wiki/Configurations) - **Conky**'s settings / variables
-  * [Window Configuration](https://github.com/brndnmtthws/conky/wiki/Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
-  * [Configs](https://github.com/brndnmtthws/conky/wiki/Configs) - Default configs / User-submitted configs
-  * [FAQ](https://github.com/brndnmtthws/conky/wiki/FAQ) - Frequently Asked Questions
-  * [Lua](https://github.com/brndnmtthws/conky/wiki/Lua) - **Conky**'s Lua APIs / Tips and tricks
+  * [Installation](./Installation) - Getting **Conky** on your system
+  * [Configurations](./Configurations) - **Conky**'s settings / variables
+  * [Window Configuration](./Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
+  * [Configs](./Configs) - Default configs / User-submitted configs
+  * [FAQ](./FAQ) - Frequently Asked Questions
+  * [Lua](./Lua:-Introduction) - **Conky**'s Lua APIs / Tips and tricks
 
 ### Support
   * Open an issue or pull request.
