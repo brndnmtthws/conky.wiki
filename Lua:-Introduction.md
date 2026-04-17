@@ -13,8 +13,8 @@ conky -v
 The relevant build flags are `BUILD_LUA_CAIRO`, `BUILD_LUA_RSVG`, and
 `BUILD_LUA_IMLIB2`.
 
-This part of the wiki was originally based on a cleaned up series of blog posts
-by mrpeachy on [Crunchbang](http://crunchbang.org/forums/viewtopic.php?id=17246).
+This part of the wiki was originally based on a cleaned up series of
+[blog posts by mrpeachy on Crunchbang](https://web.archive.org/web/20220518035956/https://crunchbang.org/forums/viewtopic.php?id=17246).
 
 While Lua syntax is backwards compatible with older Conky versions, the
 configuration structure evolves over time as new functionality is added and
