@@ -1,28 +1,52 @@
 # Window Configuration Settings
 
-This page is not meant as a full on documentation but provides some general
-tips and default settings for popular WM/DE.
+Minimal conky configuration file can be completely empty. However, you'll likely
+want to configure conky to be properly drawn on your system. Running `conky -C`
+will output a [basic
+configuration](https://github.com/brndnmtthws/conky/blob/main/data/conky.conf)
+with settings you'll likely want to tweak to get the results you're happy with.
 
-Generally black flickering may occur, Conky is designed to draw to the root
-desktop window. However, there are several other applications which like
-drawing to the root desktop window. Because of this, Conky has two options
-available to get around this problem:
+For exhaustive list of all settings, take a look at the [web
+documentation](https://conky.cc/config_settings). This page serves as an
+addendum - covering system specific options for popular WM/DE.
 
- * You can try enabling double-buffer. Conky's double-buffer option uses the X
-   double-buffer extension to provide a flicker-free Conky. This can be done by
-   adding `double_buffer = true` to your conky config file. If the double
-   buffer is not working you X11 installation is likely not loading the double
-   buffer extension. Open up the Xorg configuration file (usually
-   `/etc/X11/xorg.conf`) with your favourite text editor, and find the line
-   that says: `Section "Module"`. Then, after that line, add: `Load "dbe"`,
-   restart Xorg (my preferred method is the good-ole control+alt+backspace) and
-   enjoy.
- * Conky can run in windowed mode, meaning that instead of drawing the the root
-   window it draws to it's own window. You can move this window around and
-   resize it by right-clicking or left-clicking on the window while holding
-   down the Alt key. This can be accomplished by running Conky with the '-o'
-   parameter, or by adding the following to your conky config file: `own_window
-   = true`
+## Common issues
+
+### Black flicker
+
+This occurs when conky is drawing without double buffering. Compositors draw
+conky as a partly black window until next frame/update is fully drawn.
+
+This means you need to set `double_buffer = true`.
+
+> [!NOTE]
+>
+> On Wayland this is the default behavior because all windows must double
+> buffered by design. You don't need to specify this option - it will be
+> ignored.
+
+If the double buffer is not working you X11 installation is likely not loading
+the double buffer extension. Open up the Xorg configuration file (usually
+`/etc/X11/xorg.conf`) with your favourite text editor, and find the line that
+says: `Section "Module"`. Then, after that line, add: `Load "dbe"`, restart Xorg
+(my preferred method is the good-ole control+alt+backspace) and enjoy.
+
+### Conky is not shown
+
+This usually happens when there's another application drawing a window on top of
+conky. This is a very common issue in X11 WMs that have desktop icons or an
+application like feh for drawing the background.
+
+This means you should set `own_window = true` and use any window type other than
+`own_window = "override"` and `own_window = "desktop"`.
+
+> [!NOTE]
+>
+> On Wayland `own_window` is always `true`, and `own_window` does nothing
+> because all windows must either be `normal` or use a layer shell - allowing
+> them to be drawn in the background. Conky uses
+> [`bottom`](https://wayland.app/protocols/wlr-layer-shell-unstable-v1#zwlr_layer_shell_v1:enum:layer:entry:bottom)
+> value here, so it should always be drawn above backgrounds.
 
 # Window manager specific configuration
 
@@ -69,7 +93,7 @@ The path GNOME devs seem to be taking is making it possible for compositors base
 Requires `own_window_type = 'normal'` because GNOME has its own `desktop` window.
 
 Use `own_window_hints` setting to make conky render below other windows:
-```
+```lua
 own_window_hints = 'undecorated,sticky,below,skip_taskbar,skip_pager',
 ```
 
