@@ -1,19 +1,5 @@
 # Using Lua Scripts in Conky
 
-This tutorial was originally written by mrpeachy and posted on
-[Crunchbang](http://crunchbang.org/forums/viewtopic.php?id=17246). It has been
-updated and modified over time by various contributors. While Lua syntax is
-backwards compatible with older Conky versions, the configuration structure
-evolves over time as new functionality is added and things get rewritten. Most
-scripts will, however, continue working across versions — the only thing that
-might change are `require`s and some Conky-specific functions (in case variables
-are deprecated).
-
-If you spot areas that could use clearer explanations or improved formatting,
-feel free to contribute!
-
-## Introduction
-
 This guide covers how Conky loads and runs Lua scripts. It assumes basic
 familiarity with editing configuration files. If you're new to Lua itself, see
 [Lua Basics](./Lua:-Lua-Basics) for the language fundamentals. Lua also provides
@@ -23,8 +9,6 @@ Lua is one of the simplest scripting languages. It's got some minor quirks
 ([like 1-based array
 indexing](https://stackoverflow.com/questions/2785704/why-do-lua-arraystables-start-at-1-instead-of-0)),
 but it should be easy to understand for most digitally literate people.
-
----
 
 ## 1. Loading Lua Scripts
 

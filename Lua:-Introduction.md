@@ -13,6 +13,18 @@ conky -v
 The relevant build flags are `BUILD_LUA_CAIRO`, `BUILD_LUA_RSVG`, and
 `BUILD_LUA_IMLIB2`.
 
+This part of the wiki was originally based on a cleaned up series of blog posts
+by mrpeachy on [Crunchbang](http://crunchbang.org/forums/viewtopic.php?id=17246).
+
+While Lua syntax is backwards compatible with older Conky versions, the
+configuration structure evolves over time as new functionality is added and
+older code is improved on. Most scripts will, however, continue working across
+versions — the only thing that might change are `require`s and some
+Conky-specific functions (in case variables are deprecated and removed).
+
+If you spot areas that could use clearer explanations or improved formatting,
+feel free to contribute!
+
 ## Getting Started
 
 1. [Lua Integration](./Lua:-Evaluation) — loading scripts, hooks, and basic
