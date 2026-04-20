@@ -12,6 +12,5 @@
     5) [Image Rendering](./Lua:-Image-Rendering)
     6) [Mouse Events](./Lua:-Mouse-Events)
 - [Variables](https://conky.cc/variables)
-- [Compatibility](./Compatibility)
 - [Contributing](./Contributing)
 - [Issue Reporting](./Issue-reporting-instructions)
