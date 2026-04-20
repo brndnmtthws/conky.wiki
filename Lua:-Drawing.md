@@ -3,8 +3,8 @@
 Conky exposes [Cairo](https://www.cairographics.org/) drawing functions through
 Lua bindings. These bindings are nearly identical to the
 [Cairo C API](https://www.cairographics.org/manual/) — the only difference is
-how the drawing surface is created (using `conky_window` properties instead of
-a platform-specific surface constructor). Other than that, any Cairo
+how the drawing surface is obtained (`conky_surface()` instead of a
+platform-specific surface constructor). Other than that, any Cairo
 documentation, tutorial, or example translates directly to Conky's Lua
 environment.
 

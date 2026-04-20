@@ -34,13 +34,20 @@ require("imlib2")
 The basic workflow is: load an image, set it as the current context image, render
 it onto the Conky drawable, then free it.
 
+> [!IMPORTANT]
+>
+> Imlib2 renders directly to X11 drawables — it requires `conky_window` fields
+> that are **X11-specific** and does not work on Wayland. For cross-platform
+> image rendering, use `cairo_place_image()` from the
+> [Cairo integration helper](#cairo-integration-helper) instead.
+
 ```lua
 require("imlib2")
 
 function conky_main()
     if conky_window == nil then return end
 
-    -- Set up Imlib2 to draw on the Conky window
+    -- Set up Imlib2 to draw on the Conky window (X11 only)
     imlib_context_set_display(conky_window.display)
     imlib_context_set_visual(conky_window.visual)
     imlib_context_set_colormap(conky_window.colormap)
@@ -142,16 +149,12 @@ context, then clean up.
 
 ```lua
 require("cairo")
-require("cairo_xlib")
 require("rsvg")
 
 function conky_main()
-    if conky_window == nil then return end
-
-    local cs = cairo_xlib_surface_create(
-        conky_window.display, conky_window.drawable,
-        conky_window.visual, conky_window.width, conky_window.height)
-    local cr = cairo_create(cs)
+    local surface = conky_surface()
+    if not surface then return end
+    local cr = cairo_create(surface)
 
     -- Load the SVG
     local handle = rsvg_create_handle_from_file("/path/to/image.svg")
@@ -169,7 +172,6 @@ function conky_main()
     end
 
     cairo_destroy(cr)
-    cairo_surface_destroy(cs)
 end
 ```
 

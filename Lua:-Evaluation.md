@@ -129,15 +129,20 @@ At the top of the script, load the external libraries needed for drawing:
 
 ```lua
 require("cairo")
-require("cairo_xlib")
 ```
 
-`cairo` loads bindings from the [Cairo library](https://www.cairographics.org/)
-which is used for rendering in Conky. `cairo_xlib` is needed to create drawing
-surfaces on X11.
+This loads bindings from the [Cairo library](https://www.cairographics.org/)
+which is used for rendering in Conky.
 
-Other bindings like `rsvg` add their own libraries that can be `require`d from
-Lua. Check the appropriate wiki pages for those.
+Other bindings like `rsvg` and `imlib2` add their own libraries that can be
+`require`d from Lua. See [Image Rendering](./Lua:-Image-Rendering) for details on image rendering.
+
+> [!NOTE]
+>
+> During transition period, `require("cairo_xlib")` was used to import
+> X11-specific functions, this is no longer needed.
+> `conky_surface()` works for both X11 and Wayland and is provided by conky
+> directly. See [Creating the Drawing Surface](#34-creating-the-drawing-surface).
 
 ### 3.2. Defining the Main Function
 
@@ -151,42 +156,42 @@ function conky_main()
 end
 ```
 
-### 3.3. Ensuring Conky Window Exists
+### 3.3. Creating the Drawing Surface
 
-Conky might try updating window content before the window has been created
-because window management is handled by WMs. It's good practice to check
-whether a window currently exists at the start of draw hooks:
-
-```lua
-if conky_window == nil then
-    return
-end
-```
-
-### 3.4. Creating the Drawing Surface
-
-All drawing in Cairo happens on a surface. Now that we're certain
-`conky_window` exists, its values can be used for creation of a Cairo surface:
+All drawing in Cairo happens on a surface. `conky_surface()` returns the
+current Cairo surface for the active display output, or `nil` if no graphical
+surface is available:
 
 ```lua
-local cairo_surface = cairo_xlib_surface_create(
-    conky_window.display,
-    conky_window.drawable,
-    conky_window.visual,
-    conky_window.width,
-    conky_window.height
-)
-local cr = cairo_create(cairo_surface)
+local surface = conky_surface()
+if not surface then return end
+local cr = cairo_create(surface)
 ```
 
-`cairo_surface` is a handle to the surface — it's only needed for cleanup
-later. `cr` is the drawing context used for all rendering.
+The surface returned by `conky_surface()` is only valid for the current draw
+cycle. Call it each time your draw hook is invoked — do not cache it across
+frames.
+
+`cr` is the drawing context used for all rendering.
 
 > [!TIP]
 >
 > It's common to give the drawing context a short name like `cr` or `ctx`
 > because it appears in almost every drawing call. The examples in this wiki
 > use `cr` throughout.
+
+> [!NOTE]
+>
+> Older scripts created the surface manually using X11-specific functions:
+> ```lua
+> require("cairo_xlib")
+> local surface = cairo_xlib_surface_create(
+>     conky_window.display, conky_window.drawable,
+>     conky_window.visual, conky_window.width, conky_window.height)
+> ```
+> This still works on X11 but is **deprecated**. The `conky_window.display`,
+> `conky_window.drawable`, and `conky_window.visual` fields are X11-specific
+> and will be removed in a future release.
 
 ### 3.5. Using Conky Variables in Lua
 
@@ -222,18 +227,22 @@ Use `tonumber()` to convert the result when you need numeric values for
 calculations. See [Dynamic Content](./Lua:-Drawing#dynamic-content-with-conky_parse)
 in the drawing guide for practical examples.
 
-### 3.6. Cleaning Up Resources
+### 3.5. Cleaning Up Resources
 
-Most bindings require you to clean up resources at the end. Not doing so will
-cause Conky to consume more and more memory over time (a
-[memory leak](https://en.wikipedia.org/wiki/Memory_leak)):
+The drawing context created with `cairo_create()` must be destroyed at the end
+of each draw hook. Not doing so will cause Conky to consume more and more memory
+over time (a [memory leak](https://en.wikipedia.org/wiki/Memory_leak)):
 
 ```lua
 cairo_destroy(cr)
-cairo_surface_destroy(cairo_surface)
 ```
 
-These functions should be called at the end of draw hooks.
+> [!NOTE]
+>
+> The surface from `conky_surface()` is managed by Conky — do **not** call
+> `cairo_surface_destroy()` on it. Only destroy the `cairo_t` context you
+> created. Older scripts that create their own surface via
+> `cairo_xlib_surface_create()` do need to destroy it.
 
 ---
 
@@ -243,21 +252,11 @@ Now that each part is explained, here is the complete script:
 -- ~/.config/conky/script.lua
 
 require("cairo")
-require("cairo_xlib")
 
 function conky_main()
-    if conky_window == nil then
-        return
-    end
-
-    local cairo_surface = cairo_xlib_surface_create(
-        conky_window.display,
-        conky_window.drawable,
-        conky_window.visual,
-        conky_window.width,
-        conky_window.height
-    )
-    local cr = cairo_create(cairo_surface)
+    local surface = conky_surface()
+    if not surface then return end
+    local cr = cairo_create(surface)
 
     local updates = tonumber(conky_parse("${updates}"))
     if updates > 5 then
@@ -265,7 +264,6 @@ function conky_main()
     end
 
     cairo_destroy(cr)
-    cairo_surface_destroy(cairo_surface)
 end
 ```
 
