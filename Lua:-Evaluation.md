@@ -193,7 +193,7 @@ frames.
 > `conky_window.drawable`, and `conky_window.visual` fields are X11-specific
 > and will be removed in a future release.
 
-### 3.5. Using Conky Variables in Lua
+### 3.4. Using Conky Variables in Lua
 
 `conky_parse()` evaluates [Conky variables](https://conky.cc/variables) from
 Lua. It processes the same syntax used in `conky.text` and returns the fully
