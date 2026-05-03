@@ -1,4 +1,4 @@
-# Window Configuration Settings
+# Configuration
 
 Minimal conky configuration file can be completely empty. However, you'll likely
 want to configure conky to be properly drawn on your system. Running `conky -C`
@@ -8,50 +8,105 @@ with settings you'll likely want to tweak to get the results you're happy with.
 
 For exhaustive list of all settings, take a look at the [web
 documentation](https://conky.cc/config_settings). This page serves as an
-addendum - covering system specific options for popular WM/DE.
+addendum - covering basic syntax and system specific options for popular WMs/DEs.
 
-## Common issues
+## Configuration format
 
-### Black flicker
+Conky configuration uses [Lua](http://www.lua.org/) syntax (since version 1.10).
 
-This occurs when conky is drawing without double buffering. Compositors draw
-conky as a partly black window until next frame/update is fully drawn.
+See the [Lua introduction](./Lua:-Introduction) for a guide on using Lua with conky, including a [quick guide on Lua basics](./Lua:-Lua-Basics) and details on [how conky evaluates config files](./Lua:-Evaluation).
 
-This means you need to set `double_buffer = true`.
+Lua pages on this wiki focus on the basics needed to write conky scripts and on conky-specific integration (Cairo, shell commands, mouse events, etc.) that you won't find elsewhere. For deeper Lua knowledge — metatables, coroutines, advanced patterns — refer to the [official manual](https://www.lua.org/manual) and the many tutorials, blogs, and videos available online.
 
-> [!NOTE]
->
-> On Wayland this is the default behavior because all windows must double
-> buffered by design. You don't need to specify this option - it will be
-> ignored.
+### Settings
 
-If the double buffer is not working you X11 installation is likely not loading
-the double buffer extension. Open up the Xorg configuration file (usually
-`/etc/X11/xorg.conf`) with your favourite text editor, and find the line that
-says: `Section "Module"`. Then, after that line, add: `Load "dbe"`, restart Xorg
-(my preferred method is the good-ole control+alt+backspace) and enjoy.
+Settings control the way Conky looks and behaves. They go inside a `conky.config` block:
 
-### Conky is not shown
+```lua
+conky.config = {
+    update_interval = 10,
+    out_to_console = true,
+    out_to_stderr = false,
+    template0 = [[${top_mem name \1}${alignr}${top_mem mem \1}%]],
+};
+```
 
-This usually happens when there's another application drawing a window on top of
-conky. This is a very common issue in X11 WMs that have desktop icons or an
-application like feh for drawing the background.
+Setting values should be enclosed in quotes unless they are booleans or numbers. Settings are separated by commas — a trailing comma on the last setting is allowed. Template settings (`templateN`) use `[[ ]]` brackets for their values.
 
-This means you should set `own_window = true` and use any window type other than
-`own_window = "override"` and `own_window = "desktop"`.
+A complete list of settings can be found in the [web documentation](https://conky.cc/config_settings) or via `man -P "less -p 'CONFIGURATION SETTINGS'" conky`.
 
-> [!NOTE]
->
-> On Wayland `own_window` is always `true`, and `own_window` does nothing
-> because all windows must either be `normal` or use a layer shell - allowing
-> them to be drawn in the background. Conky uses
-> [`bottom`](https://wayland.app/protocols/wlr-layer-shell-unstable-v1#zwlr_layer_shell_v1:enum:layer:entry:bottom)
-> value here, so it should always be drawn above backgrounds.
+### Variables
+
+Variables make Conky display information. They go inside a `conky.text` block:
+
+```lua
+conky.text = [[
+I am on ${wireless_ap wlan0} and there
+are ${user_number} users on my system
+]]
+```
+
+- Variables without arguments: `$var` or `${var}`
+- Variables with arguments: `${var arg1 arg2}`
+
+A complete list of variables can be found in the [web documentation](https://conky.cc/variables) or via `man -P "less -p 'OBJECTS/VARIABLES'" conky`.
+
+### Comments
+
+```lua
+-- single line comment
+
+--[[
+multi-line
+comment
+]]
+```
+
+Comments starting with `#` can be used inside the `conky.text` block.
+
+### Colors
+
+Colors can be specified as hex values or named colors. The `#` prefix is optional.
+
+Supported hex formats:
+
+| Format | Example | Description |
+|:-------|:--------|:------------|
+| `RGB` | `#abc` or `abc` | Short hex, each nibble is doubled (`a`→`aa`) |
+| `ARGB` | `#8abc` or `8abc` | Short hex with alpha (`8`→`88`) |
+| `RRGGBB` | `#ff0000` or `ff0000` | Standard hex |
+| `AARRGGBB` | `#80ff0000` or `80ff0000` | Hex with alpha |
+
+Named colors (e.g. `white`, `grey`, `red`) are supported when conky is compiled with `BUILD_COLOUR_NAME_MAP` enabled. Use `conky -v` to check.
+
+```lua
+-- in settings
+default_color = 'white',
+color0 = '#DCDCDC',
+
+-- in conky.text
+${color grey}Some text${color}   -- switches to grey, then back to default
+${color #ff0000}Red text${color}
+${color0}Uses preset color0${color}
+```
+
+## Availability
+
+Depending on how your installation of Conky was compiled, not all options may be available. Use `conky -v` to see the enabled options. If you want to alter your options, you have to recompile Conky. If you installed Conky as a package, you can contact the maintainer and ask to add a build flag or [compile Conky from source](./Installation#compiling-from-source).
+
+## Converting old configs to 1.10
+
+If you have a configuration from Conky 1.9 or earlier, you can convert it using the [convert.lua](https://github.com/brndnmtthws/conky/blob/master/extras/convert.lua) script:
+
+1. Make a backup of your configuration first.
+2. Run `./convert.lua your_config.conf` in your terminal.
+
+The script handles the bulk of the syntax changes but is not always flawless — you may need to tweak the result manually.
 
 # Window manager specific configuration
 
 Some window managers (WMs) are very picky about window settings
-(e.g. `own_window_[foo]`, see [Configurations](https://github.com/brndnmtthws/conky/wiki/Configurations))
+(e.g. `own_window_[foo]`, see [Availability](#availability))
 that are required for Conky to render properly.
 
 Using the wrong settings may cause issues like: wrong window
@@ -70,7 +125,7 @@ getting started with conky!
 Conky works on any Wayland WMs that support [`wlr-layer-shell`](https://wayland.app/protocols/wlr-layer-shell-unstable-v1) extension. Wayland has no concept of "background" (root window), so if a WM doesn't support layers, conky can only open as a window (not yet implemented). If a WM has a custom layering extension, conky welcomes contributions for those.
 
 That means that Conky can't run in the background in following window managers:
-- Mutter (Gnome) - [WON'T FIX](https://gitlab.gnome.org/GNOME/mutter/-/issues/973) (see below for details)
+- Mutter (Gnome) - [WON'T FIX](https://gitlab.gnome.org/GNOME/mutter/-/issues/973); see below for details and a patch that adds `wlr-layer-shell` support if you're comfortable patching it
 - Weston
 
 To make conky create a Wayland window, set the `out_to_x` property to `false`, and `out_to_wayland` to `true`:
@@ -82,7 +137,7 @@ conky.config = {
 };
 ```
 
-### GNOME (adding wlr-layer-shell-v1 support)
+### GNOME (adding wlr-layer-shell-unstable-v1 support)
 
 GNOME desktop environment only allows extensions to draw below or on top of other windows. This is fundamentally incompatible with how conky works and requires us to either create a split in the program that's difficult and wouldn't produce the experience that's completely different to current one, or to re-write conky in JS. Neither of these options are realistic.
 
@@ -135,7 +190,7 @@ Restart your session if you can find the "Log out" button, but even that's optio
 
 As a convenience, you can download **pre-built binaries** from [GH Actions](https://github.com/Caellian/mutter-layer-shell/actions/workflows/build.yml). These target the _latest version_ and will likely only work for rolling distros. You can also download the binary and replace it on your system manually, but again, this will likely cause crashes on something like Ubuntu because it's the code directly from the official `main` branch and depends on newer system library versions you might not have installed. Users that use distros with slower version rollout should always patch manually and optionally freeze mutter from being updated (freezing it is not ideal for security/stability, though it's an unlikely attack vector, so it's safe-ish).
 
-If the patch doesn't work, create issues [there](https://github.com/Caellian/mutter-layer-shell/issues) - not on the conky project page.
+If the patch doesn't work, create issues [there](https://github.com/Caellian/mutter-layer-shell/issues) - not on the conky project page. Note, however, that I don't actually use Mutter, and you'll likely get quicker feedback asking an LLM for help on this than creating an issue. The patch is only provided as a convenience and hasn't been thoroughly tested.
 
 ## X11
 

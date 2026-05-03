@@ -13,7 +13,7 @@ of information by using scripts and other external programs.
 
 Although Conky was originally designed for **X**, newer versions can also be used
 in **Wayland** window managers that support [wlr-layer-shell](https://wayland.app/protocols/wlr-layer-shell-unstable-v1) protocol,
-write to **log files**, or display in [**GNU Screen**](Window-Configuration#gnu-screen),
+write to **log files**, or display in [**GNU Screen**](Configuration#gnu-screen),
 ...
 
 The name Conky comes from a character in a Canadian TV show [_Trailer
@@ -23,8 +23,7 @@ Park Boys_](http://en.wikipedia.org/wiki/Trailer_Park_Boys).
 
 ### Main
   * [Installation](./Installation) - Getting **Conky** on your system
-  * [Configurations](./Configurations) - **Conky**'s settings / variables
-  * [Window Configuration](./Window-Configuration) - **Conky** window configuration settings for different WM/DE like KDE/Unity/Cinnamon/GNU Screen/...
+  * [Configuration](./Configuration) - **Conky** configuration syntax, availability, and window settings for different WM/DE
   * [Configs](./Configs) - Default configs / User-submitted configs
   * [FAQ](./FAQ) - Frequently Asked Questions
   * [Lua](./Lua:-Introduction) - **Conky**'s Lua APIs / Tips and tricks

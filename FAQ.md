@@ -4,7 +4,7 @@
 
 Conky is a free, light-weight system monitor that displays information on your
 desktop. It runs on Linux and BSD, supporting both
-[X11 and Wayland](./Window-Configuration). Conky can show system stats, run
+[X11 and Wayland](./Configuration). Conky can show system stats, run
 custom scripts, and render graphics via [Lua and Cairo](./Lua:-Introduction).
 
 ## Where is conky.conf?
@@ -16,8 +16,8 @@ mkdir -p ~/.config/conky
 conky -C > ~/.config/conky/conky.conf
 ```
 
-See [Configurations](./Configurations) for syntax details and
-[Configs](./Configs) for user-submitted examples.
+See [Configuration](./Configuration#configuration-format) for syntax details and
+[Community Configs](./Configs) for user-submitted examples.
 
 ## Configuration syntax
 
@@ -28,25 +28,41 @@ bar with 6px height and 220px width. See the full
 
 ## Conky won't stop flickering (X11)
 
-This is an X11-specific issue caused by Conky and another application (e.g. a
-desktop manager) both drawing to the root window, resulting in z-fighting. Add
-`double_buffer = true` to your configuration. See
-[Window Configuration](./Window-Configuration#black-flicker) for details.
+This occurs when conky is drawing without double buffering. Compositors draw
+conky as a partly black window until next frame/update is fully drawn.
 
-This does not apply to Wayland, where all windows are double buffered by design.
+This means you need to set `double_buffer = true`.
+
+> [!NOTE]
+>
+> On Wayland this is the default behavior because all windows must double
+> buffered by design. You don't need to specify this option - it will be
+> ignored.
+
+If the double buffer is not working your X11 installation is likely not loading
+the double buffer extension. Open up the Xorg configuration file (usually
+`/etc/X11/xorg.conf`) with your favourite text editor, and find the line that
+says: `Section "Module"`. Then, after that line, add: `Load "dbe"`, restart Xorg
+and enjoy.
 
 ## Conky is not shown / disappears behind desktop
 
-This is primarily an X11 issue caused by another application (desktop icons,
-background managers) drawing a window on top of Conky. Set `own_window = true`
-and use a window type other than `override` or `desktop`. See
-[Window Configuration](./Window-Configuration#conky-is-not-shown) for
-WM-specific settings.
+This usually happens when there's another application drawing a window on top of
+conky. This is a very common issue in X11 WMs that have desktop icons or an
+application like feh for drawing the background.
 
-On Wayland this is rare — compositors using
-[wlr-layer-shell](https://wayland.app/protocols/wlr-layer-shell-unstable-v1)
-handle layering much more reliably, but misconfigured layer settings can still
-cause similar issues.
+This means you should set `own_window = true` and use any window type other than
+`own_window = "override"` and `own_window = "desktop"`. See
+[window manager specific configuration](./Configuration#window-manager-specific-configuration)
+for recommended settings per WM/DE.
+
+> [!NOTE]
+>
+> On Wayland `own_window` is always `true`, and `own_window` does nothing
+> because all windows must either be `normal` or use a layer shell - allowing
+> them to be drawn in the background. Conky uses
+> [`bottom`](https://wayland.app/protocols/wlr-layer-shell-unstable-v1#zwlr_layer_shell_v1:enum:layer:entry:bottom)
+> value here, so it should always be drawn above backgrounds.
 
 ## Transparency doesn't work
 
