@@ -82,9 +82,60 @@ conky.config = {
 };
 ```
 
-### GNOME
+### GNOME (adding wlr-layer-shell-v1 support)
 
-The path GNOME devs seem to be taking is making it possible for compositors based on mutter to define their own protocols ([issue](https://gitlab.gnome.org/GNOME/mutter/-/issues/1053)), and then they will probably add their own protocol for window layers. When that happens, conky can be made to support that protocol (likely without feature gates), iff the protocol can support functionality needed by conky (drawing above desktop and behind other apps).
+GNOME desktop environment only allows extensions to draw below or on top of other windows. This is fundamentally incompatible with how conky works and requires us to either create a split in the program that's difficult and wouldn't produce the experience that's completely different to current one, or to re-write conky in JS. Neither of these options are realistic.
+
+The only solution is that the user patches the version of Mutter they have manually. We provide an example [add-layer-shell.patch](https://raw.githubusercontent.com/Caellian/mutter-layer-shell/main/.github/patches/add-layer-shell.patch) patch that might save you some time. The process is relatively simple, though it will require you to install some build prerequisites (meson, libraries, etc.). It's preferred you're confident with building Mutter yourself, or you can ask **someone you trust** to help you out.
+
+Process is relatively simple:
+```sh
+# Figure out which version you have already.
+# It's important the replacement version matches or things might break/crash.
+# You don't want to end up having to recover your system from a tty or reinstalling.
+mutter --version
+
+# Clone mutter in local my-mutter directory.
+# Replace VERSION with the version mutter gave you: (e.g. 46.4, 48.1, 50.1)
+git clone --depth 1 --branch VERSION https://gitlab.gnome.org/GNOME/mutter.git my-mutter
+cd my-mutter
+
+# Download the patch file:
+curl -LO https://raw.githubusercontent.com/Caellian/mutter-layer-shell/main/.github/patches/add-layer-shell.patch
+
+# Apply the patch:
+git apply add-layer-shell.patch
+
+# Build:
+meson setup build \
+    --prefix /usr \
+    --buildtype release \
+    --wrap-mode nofallback \
+    -Dtests=disabled \
+    -Dprofiler=false \
+    -Ddocs=false \
+    -Dinstalled_tests=false
+meson compile -C build
+
+# 5. Install (overwrites system mutter)
+sudo meson install -C build
+```
+
+Then you'll have to do that every time mutter updates (recommended).
+
+Alternatively you can freeze the Mutter version:
+|Distro|Command|
+|:-|:-:|
+|Arch|add `IgnorePkg = mutter` in `/etc/pacman.conf`|
+|Fedora|`sudo dnf versionlock mutter`|
+|Ubuntu|`sudo apt-mark hold mutter`|
+|openSUSE|`sudo zypper addlock mutter`|
+
+Restart your session if you can find the "Log out" button, but even that's optional, so you might need to restart your computer.
+
+As a convenience, you can download **pre-built binaries** from [GH Actions](https://github.com/Caellian/mutter-layer-shell/actions/workflows/build.yml). These target the _latest version_ and will likely only work for rolling distros. You can also download the binary and replace it on your system manually, but again, this will likely cause crashes on something like Ubuntu because it's the code directly from the official `main` branch and depends on newer system library versions you might not have installed. Users that use distros with slower version rollout should always patch manually and optionally freeze mutter from being updated (freezing it is not ideal for security/stability, though it's an unlikely attack vector, so it's safe-ish).
+
+If the patch doesn't work, create issues [there](https://github.com/Caellian/mutter-layer-shell/issues) - not on the conky project page.
 
 ## X11
 
