@@ -97,7 +97,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 ### Custom Conky
 ![screenshot](https://github.com/xyphanajay/conky/blob/master/Screenshot4.png)
 * [conky.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc)
-* [conky2.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc1)
+* [conky2.conf](https://github.com/xyphanajay/conky/blob/master/.conkyrc1)2368
 
 ### Conky with Font Awesome
 [![screenshot](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)](https://raw.githubusercontent.com/severindupouy/conky.conf/master/conky_demo.gif)
@@ -139,7 +139,7 @@ Click "edit" in the top-right corner of this page, and add your config. Example:
 * [Conky Icons](https://github.com/antoniocarelli/conky/blob/master/Conky%20Icons%20by%20Carelli.ttf)
 
 ### doyousketch2
-[![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)
+[![screenshot](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot-thumb.png)](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/screenshot.png)2368
 * [WUtemp.py](https://gist.github.com/doyousketch2/17602c59cdd500888e7e89ab5a30237c)
 * [ScratchMessages.py](https://gist.github.com/doyousketch2/c25ee559dccd1dcfee0a4a0bba40b692)
 * [conky.conf](https://gist.githubusercontent.com/doyousketch2/c0088f3827025ee037735f156e2c903c/raw/272a10d9a2fd50ca2354773cb66642c0cfba4af6/conky.conf)
@@ -287,3 +287,11 @@ usage : nano /etc/conky/conky.conf  ,   overwrite conky.conf
 
 * [Discussion](https://github.com/brndnmtthws/conky/discussions/2293)
 * [Gist](https://gist.github.com/Caellian/ea8ed19b376ba1ceba7f56b96a9cc3a9)
+
+### claude-usage-conky
+
+![screenshot](configs/claude-usage-conky/screenshot.png)
+
+* [claude_usage_conky.conf](https://github.com/remotedots/claude-usage-conky/blob/main/claude_usage_conky.config)
+* [claude_usage_conky.py](https://github.com/remotedots/claude-usage-conky/blob/main/claude_usage_conky.py)
+
