@@ -292,6 +292,6 @@ usage : nano /etc/conky/conky.conf  ,   overwrite conky.conf
 
 ![screenshot](configs/claude-usage-conky/screenshot.png)
 
-* [claude_usage_conky.conf](https://github.com/remotedots/claude-usage-conky/blob/main/claude_usage_conky.config)
+* [claude_usage_conky.conf](https://github.com/remotedots/claude-usage-conky/blob/main/claude_usage_conky.conf)
 * [claude_usage_conky.py](https://github.com/remotedots/claude-usage-conky/blob/main/claude_usage_conky.py)
 
